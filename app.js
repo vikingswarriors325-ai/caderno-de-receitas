@@ -586,7 +586,14 @@ function homeHTML(){
  <div class="btn-row"><button type="button" class="btn soft small" data-action="tip-outra">Outra inspiração</button></div></div>
  <h2 class="section-title">🏆 Conquistas em destaque</h2>
  ${S.achievements.length?S.achievements.slice(0,3).map(a=>achievementCardHTML(a)).join(""):`<div class="card empty"><span class="big">🏆</span>Quando você registrar uma conquista em Favoritos, ela aparece aqui.</div>`}
- <button type="button" class="cover-link" data-action="open-cover">Ver a capa do caderno</button>`;
+ <button type="button" class="cover-link" data-action="open-cover">Ver a capa do caderno</button></div>`;
+}
+function updateRecipesArea(){
+ const area=$("#recipes-area");if(!area){render();return}
+ const y=window.scrollY;
+ area.outerHTML=recipesHTML();
+ bindSearches();hydratePhotos($("#recipes-area"));
+ if(Math.abs(window.scrollY-y)>2)window.scrollTo({top:y,behavior:"instant"});
 }
 const SEA_WORDS=["peixe","salmao","atum","tilapia","bacalhau","sardinha","pescada","robalo","dourado do mar","camarao","caranguejo","siri","lagosta","lula","polvo","marisco","ostra","mexilhao","vieira","frutos do mar","pescado","tucunare","pirarucu","tambaqui","surubim","pintado","anchova","cavala","garoupa","linguado","truta","merluza"];
 const FISH_WORDS=["peixe","salmao","atum","tilapia","bacalhau","sardinha","pescada","robalo","tucunare","pirarucu","tambaqui","surubim","pintado","anchova","cavala","garoupa","linguado","truta","merluza"];
@@ -625,7 +632,7 @@ function recipesHTML(){
  if(q)list=list.filter(r=>searchMatch(r.name+" "+r.category+" "+(r.ingredients||""),q)||(q==="pescado"&&categoryMatches("Pescado",r))||(q==="peixe"&&categoryMatches("Peixe",r)));
  const counts={};
  cats.forEach(c=>{counts[c]=c==="Todas"?S.recipes.length:builtins.includes(c)?S.recipes.filter(r=>r.category===c).length:S.recipes.filter(r=>categoryMatches(c,r)).length});
- return `${pageHead("Receitas",`Índice do caderno · ${S.recipes.length} de 200 páginas`)}
+ return `<div id="recipes-area">${pageHead("Receitas",`Índice do caderno · ${S.recipes.length} de 200 páginas`)}
  <div class="searchbar"><span>🔍</span><input id="recipe-search" type="search" placeholder="Buscar por nome ou ingrediente..." value="${esc(S.recipeSearch)}"></div>
  <div class="chips wrap">${cats.map(c=>`<button type="button" class="chip ${S.recipeFilter===c?"active":""}" data-action="recipe-filter" data-cat="${esc(c)}">${esc(c)} <span class="chip-count">${counts[c]}</span></button>`).join("")}
  <button type="button" class="chip ghost" data-action="new-category">＋ Nova categoria</button></div>
@@ -781,7 +788,7 @@ function techAreaHTML(){
    <h4 class="tech-h">SUA AVALIAÇÃO</h4>
    <div class="tech-rate" ${t===front?"":'aria-hidden="true"'}>${t===front?starsHTML(S.technique.ratings[t.id]||0,"tech-star"):starsHTML(S.technique.ratings[t.id]||0,"tech-star-behind")}<span class="tech-rate-label">${S.technique.ratings[t.id]?S.technique.ratings[t.id]+" de 5 estrelas":"Ainda sem avaliação"}</span></div>
    </div></article>`:"";
- return front?`<div class="tech-pos"><b>Carta ${idx+1} de ${deck.length}</b><span>${esc(front.cat)}</span><span class="tech-pos-right">Você avaliou ${rated} de ${all.length}</span></div>
+ return front?`<div class="tech-pos"><b>Carta ${idx+1} de ${deck.length}</b><span>${esc(front.cat)}</span><span class="tech-pos-right">Você avaliou <span data-tech-rated>${rated}</span> de ${all.length}</span></div>
  <div class="deck">${card(behind)}${card(front)}</div>
  <button type="button" class="btn whatsapp-btn" data-action="share-tech" data-id="${esc(front.id)}">✆ Enviar carta no WhatsApp</button>
  <div class="btn-row" style="justify-content:center">
@@ -841,22 +848,40 @@ function listsHTML(){
    <button type="button" class="trash-btn" data-action="delete-list" data-id="${l.id}" aria-label="Apagar lista">🗑️</button>
   </article>`).join("")}</div>`:`<div class="card empty fav-empty"><span class="big basket-big">🧺</span><b class="empty-title">Nenhuma lista ainda.</b><p>Abra uma das suas receitas e toque na cestinha redonda, ao lado da lixeira: ela cria a lista daquela receita aqui, separada das outras.</p><button type="button" class="btn" data-action="tab" data-tab="receitas">Ver minhas receitas</button></div>`}`;
 }
+function shopItemHTML(l,i){
+ return `<div class="shop-item ${i.mark==="bought"?"done":""}" data-shop-item="${i.id}">
+    <span class="prod">${productEmoji(i.buy)}</span>
+    <span class="txt"><b>${esc(i.buy)}</b>${i.recipe&&norm(i.recipe)!==norm(i.buy)?`<small>na receita: ${esc(i.recipe)}</small>`:""}</span>
+    <button type="button" class="mark-btn ${i.mark==="bought"?"bought":""}" data-action="mark-item" data-list="${l.id}" data-item="${i.id}" data-mark="bought" aria-label="Já comprei" aria-pressed="${i.mark==="bought"}">✓</button>
+    <button type="button" class="mark-btn ${i.mark==="missed"?"missed":""}" data-action="mark-item" data-list="${l.id}" data-item="${i.id}" data-mark="missed" aria-label="Não comprei" aria-pressed="${i.mark==="missed"}">✕</button>
+    <button type="button" class="mark-btn" data-action="remove-item" data-list="${l.id}" data-item="${i.id}" aria-label="Remover item" style="width:34px;height:34px;font-size:.8rem">🗑️</button>
+   </div>`;
+}
+function listCountText(l){
+ const bought=l.items.filter(i=>i.mark==="bought").length;
+ return `${l.items.length} ${l.items.length===1?"item":"itens"} · ${bought} comprado${bought===1?"":"s"}`;
+}
+/* Atualiza só os números da lista (folha aberta e card atrás), sem reabrir nada. */
+function syncListUI(l){
+ const count=$("#modal-root [data-list-count]");
+ if(count)count.textContent=listCountText(l);
+ const card=$(`#app [data-action="open-list"][data-id="${l.id}"] .meta`);
+ if(card)card.textContent=`${l.items.length} itens · ${l.items.filter(i=>i.mark==="bought").length} comprados${l.total?` · Total: R$ ${l.total}`:""}`;
+ const itemsBox=$("#modal-root [data-shop-items]");
+ if(itemsBox&&!l.items.length&&!itemsBox.querySelector(".shop-empty"))
+  itemsBox.innerHTML=`<p class="empty shop-empty">Lista vazia.</p>`;
+}
 function openList(id){
  const l=S.shoppingLists.find(x=>x.id===id);if(!l)return;
  const sheet=SHEETS.find(s=>s[0]===l.sheet)||SHEETS[0];
  const dark=l.sheet==="quadro";
  openModal(`
  <div class="modal-head"><h2>🧺 Lista</h2><button class="close-x" data-close aria-label="Fechar">✕</button></div>
- <article class="sheet" style="background:${sheet[2]};${dark?"color:#f3e9d7":""}">
+ <article class="sheet" data-shop-sheet style="background:${sheet[2]};${dark?"color:#f3e9d7":""}">
   ${l.photo?`<img class="recipe-circle" src="${esc(l.photo)}" alt="">`:`<div class="recipe-circle-emoji">${l.emoji||"🧺"}</div>`}
-  <h3 style="text-align:center;margin:4px 0 14px;font-size:1.4rem">${esc(l.name)}</h3>
-  ${l.items.map(i=>`<div class="shop-item ${i.mark==="bought"?"done":""}">
-    <span class="prod">${productEmoji(i.buy)}</span>
-    <span class="txt"><b>${esc(i.buy)}</b>${i.recipe&&norm(i.recipe)!==norm(i.buy)?`<small>na receita: ${esc(i.recipe)}</small>`:""}</span>
-    <button type="button" class="mark-btn ${i.mark==="bought"?"bought":""}" data-action="mark-item" data-list="${l.id}" data-item="${i.id}" data-mark="bought" aria-label="Já comprei">✓</button>
-    <button type="button" class="mark-btn ${i.mark==="missed"?"missed":""}" data-action="mark-item" data-list="${l.id}" data-item="${i.id}" data-mark="missed" aria-label="Não comprei">✕</button>
-    <button type="button" class="mark-btn" data-action="remove-item" data-list="${l.id}" data-item="${i.id}" aria-label="Remover item" style="width:34px;height:34px;font-size:.8rem">🗑️</button>
-   </div>`).join("")||`<p class="empty">Lista vazia.</p>`}
+  <h3 style="text-align:center;margin:4px 0 2px;font-size:1.4rem">${esc(l.name)}</h3>
+  <div data-list-count style="text-align:center;margin:0 0 12px;opacity:.75;font-size:.9rem">${listCountText(l)}</div>
+  <div data-shop-items>${l.items.map(i=>shopItemHTML(l,i)).join("")||`<p class="empty shop-empty">Lista vazia.</p>`}</div>
   <div class="total-box"><span>Total gasto: R$</span><input id="list-total" inputmode="decimal" placeholder="0,00" value="${esc(l.total||"")}"></div>
  </article>
  <label style="display:block;margin-top:16px">Adicionar item</label>
@@ -869,8 +894,9 @@ function openList(id){
   <button type="button" class="btn soft" data-action="clear-bought" data-id="${l.id}">Limpar os já comprados</button>
  </div>`);
  const total=$("#list-total");
- if(total)total.addEventListener("change",()=>{l.total=total.value.trim();save();render()});
+ if(total)total.addEventListener("change",()=>{l.total=total.value.trim();save();syncListUI(l)});
 }
+
 
 /* ---------- favoritos / conquistas / memórias ---------- */
 let favTab="favoritos",achFilter="todas",achSearch="",achSort="recentes";
@@ -897,7 +923,7 @@ function favoritesHTML(){
  if(achFilter!=="todas")ach=ach.filter(a=>a.status===achFilter);
  if(achSearch)ach=ach.filter(a=>searchMatch(a.name+" "+(a.story||""),achSearch));
  ach.sort((x,y)=>achSort==="nota"?achievementScore(y)-achievementScore(x):String(y.date||"").localeCompare(String(x.date||"")));
- return `${pageHead("Favoritos","")}
+ return `<div id="fav-area">${pageHead("Favoritos","")}
  <div class="tabs">
   <button type="button" class="${favTab==="favoritos"?"active":""}" data-action="fav-tab" data-tab="favoritos">♥ Favoritos <span class="chip-count">${favs.length}</span></button>
   <button type="button" class="${favTab==="conquistas"?"active":""}" data-action="fav-tab" data-tab="conquistas">🏆 Conquistas <span class="chip-count">${S.achievements.length}</span></button>
@@ -923,7 +949,14 @@ function favoritesHTML(){
      ${f.description?`<div class="small">${esc(f.description)}</div>`:""}</div>
     </button>
     <button type="button" class="trash-btn" data-action="delete-folder" data-id="${f.id}" aria-label="Apagar pasta">🗑️</button>
-   </article>`).join("")}</div>`:`<div class="card empty"><span class="big">🎄</span>Crie uma pasta para guardar as receitas de uma data especial, tipo “Natal 2026”.</div>`}`:""}`;
+   </article>`).join("")}</div>`:`<div class="card empty"><span class="big">🎄</span>Crie uma pasta para guardar as receitas de uma data especial, tipo “Natal 2026”.</div>`}`:""}</div>`;
+}
+function updateFavArea(){
+ const area=$("#fav-area");if(!area){render();return}
+ const y=window.scrollY;
+ area.outerHTML=favoritesHTML();
+ bindSearches();hydratePhotos($("#fav-area"));
+ if(Math.abs(window.scrollY-y)>2)window.scrollTo({top:y,behavior:"instant"});
 }
 function openAchievement(id){
  const a=S.achievements.find(x=>String(x.id)===String(id));if(!a)return;
@@ -1237,12 +1270,14 @@ function openFontMenu(){
  openModal(`<div class="modal-head"><h2>Fonte das letras</h2><button class="close-x" data-close aria-label="Fechar">✕</button></div>
  <p class="muted">Vale para o aplicativo todo. Cada receita, menu e carta também pode ter a sua fonte.</p>
  <div id="app-font">${fontOptions(S.settings.font)}</div>`);
- $$("#app-font [data-font-pick]").forEach(b=>b.addEventListener("click",()=>{S.settings.font=b.dataset.fontPick;save();applySettings();openFontMenu();render()}));
+ $$("#app-font [data-font-pick]").forEach(b=>b.addEventListener("click",()=>{S.settings.font=b.dataset.fontPick;save();applySettings();
+  $$("#app-font [data-font-pick]").forEach(x=>x.classList.toggle("selected",x===b))}));
 }
 function openColorMenu(){
  openModal(`<div class="modal-head"><h2>Cor do aplicativo</h2><button class="close-x" data-close aria-label="Fechar">✕</button></div>
  <div class="opt-grid">${APP_COLORS.map(([hex,name])=>`<button type="button" class="opt-card ${S.settings.color===hex?"selected":""}" data-color="${hex}"><span class="swatch" style="display:block;background:${hex}"></span>${name}</button>`).join("")}</div>`);
- $$("[data-color]").forEach(b=>b.addEventListener("click",()=>{S.settings.color=b.dataset.color;save();applySettings();openColorMenu();render()}));
+ $$("[data-color]").forEach(b=>b.addEventListener("click",()=>{S.settings.color=b.dataset.color;save();applySettings();
+  $$("[data-color]").forEach(x=>x.classList.toggle("selected",x===b))}));
 }
 function openWallpaperMenu(){
  openModal(`<div class="modal-head"><h2>Papel de fundo</h2><button class="close-x" data-close aria-label="Fechar">✕</button></div>
@@ -1251,11 +1286,16 @@ function openWallpaperMenu(){
  <div class="range-row"><span style="flex:1">Brilho</span><input type="range" id="wall-bright" min="40" max="130" value="${S.settings.wallBrightness}"><b id="wall-bright-v">${S.settings.wallBrightness}%</b></div>
  <div class="range-row"><span style="flex:1">Visibilidade</span><input type="range" id="wall-vis" min="0" max="100" value="${S.settings.wallVisibility}"><b id="wall-vis-v">${S.settings.wallVisibility}%</b></div>
  <button type="button" class="btn soft small" id="wall-reset">Voltar ao padrão</button>`);
- $$("[data-wall]").forEach(b=>b.addEventListener("click",()=>{S.settings.wallpaper=b.dataset.wall;save();applySettings();openWallpaperMenu()}));
- $("#wall-img").addEventListener("change",async e=>{if(e.target.files[0]){S.settings.wallpaperImg=await readPhoto(e.target.files[0],1200);S.settings.wallpaper="minha-foto";save();applySettings();openWallpaperMenu()}});
+ $$("[data-wall]").forEach(b=>b.addEventListener("click",()=>{S.settings.wallpaper=b.dataset.wall;save();applySettings();
+  $$("[data-wall]").forEach(x=>x.classList.toggle("selected",x===b))}));
+ $("#wall-img").addEventListener("change",async e=>{if(e.target.files[0]){S.settings.wallpaperImg=await readPhoto(e.target.files[0],1200);S.settings.wallpaper="minha-foto";save();applySettings();
+  $$("[data-wall]").forEach(x=>x.classList.remove("selected"))}});
  $("#wall-bright").addEventListener("input",e=>{S.settings.wallBrightness=+e.target.value;$("#wall-bright-v").textContent=e.target.value+"%";save();applySettings()});
  $("#wall-vis").addEventListener("input",e=>{S.settings.wallVisibility=+e.target.value;$("#wall-vis-v").textContent=e.target.value+"%";save();applySettings()});
- $("#wall-reset").addEventListener("click",()=>{S.settings.wallpaper="padrao";S.settings.wallBrightness=100;S.settings.wallVisibility=100;save();applySettings();openWallpaperMenu()});
+ $("#wall-reset").addEventListener("click",()=>{S.settings.wallpaper="padrao";S.settings.wallBrightness=100;S.settings.wallVisibility=100;save();applySettings();
+  $$("[data-wall]").forEach(x=>x.classList.toggle("selected",x.dataset.wall==="padrao"));
+  $("#wall-bright").value=100;$("#wall-bright-v").textContent="100%";
+  $("#wall-vis").value=100;$("#wall-vis-v").textContent="100%"});
 }
 function openCelebrationsMenu(){
  const year=new Date().getFullYear();
@@ -1675,18 +1715,21 @@ function render(){
   app.classList.remove("screen-enter");void app.offsetWidth;app.classList.add("screen-enter");
   [...app.children].forEach((el,i)=>{el.style.setProperty("--rise-delay",Math.min(i,14)*55+"ms");el.classList.add("rise-in")});
  }
- const search=$("#recipe-search");
- if(search)search.addEventListener("input",e=>{
-  S.recipeSearch=e.target.value;
-  const pos=e.target.selectionStart;render();
-  const again=$("#recipe-search");again.focus();again.setSelectionRange(pos,pos);
- });
- const achSearchEl=$("#ach-search");
- if(achSearchEl)achSearchEl.addEventListener("input",e=>{
-  achSearch=e.target.value;const pos=e.target.selectionStart;render();
-  const again=$("#ach-search");again.focus();again.setSelectionRange(pos,pos);
- });
+ bindSearches();
  bindTechDrag();hydratePhotos(app);
+}
+function bindSearches(){
+ const search=$("#recipe-search");
+ if(search&&!search.dataset.bound){search.dataset.bound="1";search.addEventListener("input",e=>{
+  S.recipeSearch=e.target.value;
+  const pos=e.target.selectionStart;updateRecipesArea();
+  const again=$("#recipe-search");again.focus();again.setSelectionRange(pos,pos);
+ });}
+ const achSearchEl=$("#ach-search");
+ if(achSearchEl&&!achSearchEl.dataset.bound){achSearchEl.dataset.bound="1";achSearchEl.addEventListener("input",e=>{
+  achSearch=e.target.value;const pos=e.target.selectionStart;updateFavArea();
+  const again=$("#ach-search");again.focus();again.setSelectionRange(pos,pos);
+ });}
 }
 function bindTechDrag(){
  const card=$("#tech-front");if(!card)return;
@@ -1740,10 +1783,11 @@ function openTechStyle(){
   <label style="display:block;margin-top:12px">Foto da galeria no fundo</label><input id="tech-bgimg" type="file" accept="image/*">
   <h3>Borda da carta</h3><div class="opt-grid">${TECH_BORDERS.map(([id,name,color])=>`<button type="button" class="opt-card ${st.border===id?"selected":""}" data-tech-border="${id}"><span class="swatch" style="display:block;background:#fffdf7;border:5px solid ${color}"></span>${name}</button>`).join("")}</div>
   <h3>Fonte das letras</h3><div id="tech-font">${fontOptions(st.font||"classica")}</div>`);
-  $$("[data-tech-bg]").forEach(b=>b.addEventListener("click",()=>{S.technique.style.background=b.dataset.techBg;S.technique.style.bgImg="";save();render();openTechStyle()}));
-  $$("[data-tech-border]").forEach(b=>b.addEventListener("click",()=>{S.technique.style.border=b.dataset.techBorder;save();render();openTechStyle()}));
-  $$("#tech-font [data-font-pick]").forEach(b=>b.addEventListener("click",()=>{S.technique.style.font=b.dataset.fontPick;save();render();openTechStyle()}));
-  $("#tech-bgimg").addEventListener("change",async e=>{if(e.target.files[0]){S.technique.style.bgImg=await readPhoto(e.target.files[0],1000);save();render();openTechStyle()}});
+  const pick=(sel,btn)=>$$(sel).forEach(x=>x.classList.toggle("selected",x===btn));
+  $$("[data-tech-bg]").forEach(b=>b.addEventListener("click",()=>{S.technique.style.background=b.dataset.techBg;S.technique.style.bgImg="";save();updateTechArea();pick("[data-tech-bg]",b)}));
+  $$("[data-tech-border]").forEach(b=>b.addEventListener("click",()=>{S.technique.style.border=b.dataset.techBorder;save();updateTechArea();pick("[data-tech-border]",b)}));
+  $$("#tech-font [data-font-pick]").forEach(b=>b.addEventListener("click",()=>{S.technique.style.font=b.dataset.fontPick;save();updateTechArea();pick("#tech-font [data-font-pick]",b)}));
+  $("#tech-bgimg").addEventListener("change",async e=>{if(e.target.files[0]){S.technique.style.bgImg=await readPhoto(e.target.files[0],1000);save();updateTechArea()}});
  }
 /* ---------- ações ---------- */
 document.addEventListener("click",async e=>{
@@ -1761,7 +1805,8 @@ document.addEventListener("click",async e=>{
  else if(action==="menu-theme"){S.settings.theme=S.settings.theme==="escuro"?"claro":"escuro";save();closeModal();render()}
  else if(action==="menu-celebrations")openCelebrationsMenu();
  else if(action==="menu-document")openDocument();
- else if(action==="toggle-celebrations"){S.settings.celebrationsOn=!S.settings.celebrationsOn;save();openCelebrationsMenu();render()}
+ else if(action==="toggle-celebrations"){S.settings.celebrationsOn=!S.settings.celebrationsOn;save();
+  el.classList.toggle("on",S.settings.celebrationsOn);renderLetter();applyCelebrationFx()}
  else if(action==="celeb-auto"){S.home.previewCeleb="";closeModal();S.tab="inicio";save();render()}
  else if(action==="celeb-preview"){S.home.previewCeleb=el.dataset.id;S.settings.celebrationsOn=true;closeModal();S.tab="inicio";save();render();scrollTo({top:0})}
  else if(action==="christmas-models"){openChristmasModels(activeCelebration())}
@@ -1792,12 +1837,23 @@ document.addEventListener("click",async e=>{
  }
  else if(action==="tip-outra"){S.home.tipIndex++;save();render()}
  /* receitas */
- else if(action==="recipe-filter"){S.recipeFilter=el.dataset.cat;save();render()}
+ else if(action==="recipe-filter"){S.recipeFilter=el.dataset.cat;save();updateRecipesArea()}
  else if(action==="open-recipe")openRecipe(page);
  else if(action==="edit-recipe"){const r=S.recipes.find(x=>x.page===page);if(r)recipeForm(r)}
  else if(action==="toggle-fav"){
   const r=S.recipes.find(x=>x.page===page);
-  if(r){r.favorite=!r.favorite;save();render();if($("#modal-root").innerHTML)openRecipe(page)}
+  if(r){r.favorite=!r.favorite;save();
+   $$("[data-action='toggle-fav']").forEach(b=>{
+    if(+b.dataset.page===page){b.textContent=r.favorite?"❤️":"🤍";b.setAttribute("aria-pressed",r.favorite)}
+   });
+   /* desfavoritou dentro de Favoritos: só o card sai, sem piscar a tela */
+   if(!r.favorite&&S.tab==="favoritos"&&favTab==="favoritos"&&!$("#modal-root").innerHTML){
+    const card=el.closest(".recipe-card");if(card)card.remove();
+    const count=$("#app [data-action='fav-tab'][data-tab='favoritos'] .chip-count");
+    if(count)count.textContent=S.recipes.filter(x=>x.favorite).length;
+    if(!S.recipes.some(x=>x.favorite))updateFavArea();
+   }
+  }
  }
  else if(action==="delete-recipe"){
   const r=S.recipes.find(x=>x.page===page);if(!r)return;
@@ -1885,7 +1941,16 @@ document.addEventListener("click",async e=>{
  }
  else if(action==="tech-star"){
   const deck=techDeck();const front=deck[((S.technique.index%deck.length)+deck.length)%deck.length];
-  if(front){S.technique.ratings[front.id]=+el.dataset.value;save();updateTechArea()}
+  if(front){S.technique.ratings[front.id]=+el.dataset.value;save();
+   const rate=el.closest(".tech-rate");
+   if(rate){rate.querySelectorAll("[data-action='tech-star']").forEach(b=>{
+     const on=+b.dataset.value<=+el.dataset.value;
+     b.classList.toggle("on",on);b.textContent=on?"★":"☆";});
+    const label=rate.querySelector(".tech-rate-label");
+    if(label)label.textContent=el.dataset.value+" de 5 estrelas";}
+   const rated=Object.keys(S.technique.ratings).length;
+   $$("[data-tech-rated]").forEach(n=>n.textContent=rated);
+  }
  }
  else if(action==="tech-style"){openTechStyle()} else if(action==="share-tech"){
   const t=(C.techniques||[]).find(x=>x.id===el.dataset.id);if(!t)return;
@@ -1905,25 +1970,53 @@ document.addEventListener("click",async e=>{
  else if(action==="mark-item"){
   const l=S.shoppingLists.find(x=>String(x.id)===String(el.dataset.list));
   const item=l&&l.items.find(i=>String(i.id)===String(el.dataset.item));
-  if(item){item.mark=item.mark===el.dataset.mark?"":el.dataset.mark;save();openList(l.id);renderNav()}
+  if(item){
+   item.mark=item.mark===el.dataset.mark?"":el.dataset.mark;save();
+   /* só este item muda no lugar: folha, rolagem e animações ficam como estão */
+   const row=el.closest("[data-shop-item]");
+   if(row){
+    row.classList.toggle("done",item.mark==="bought");
+    row.querySelectorAll("[data-action='mark-item']").forEach(b=>{
+     const on=item.mark===b.dataset.mark;
+     b.classList.toggle("bought",on&&b.dataset.mark==="bought");
+     b.classList.toggle("missed",on&&b.dataset.mark==="missed");
+     b.setAttribute("aria-pressed",on);
+    });
+   }
+   syncListUI(l);
+  }
  }
  else if(action==="remove-item"){
   const l=S.shoppingLists.find(x=>String(x.id)===String(el.dataset.list));
-  if(l){l.items=l.items.filter(i=>String(i.id)!==String(el.dataset.item));save();openList(l.id);renderNav()}
+  if(l){l.items=l.items.filter(i=>String(i.id)!==String(el.dataset.item));save();
+   const row=el.closest("[data-shop-item]");if(row)row.remove();syncListUI(l)}
  }
  else if(action==="add-item"){
   const l=S.shoppingLists.find(x=>String(x.id)===String(el.dataset.list));
-  const txt=$("#new-item").value.trim();
-  if(l&&txt){l.items.push({id:uid(),buy:txt,recipe:"",mark:"",manual:true});save();openList(l.id);renderNav()}
+  const input=$("#new-item");const txt=input.value.trim();
+  if(l&&txt){
+   const item={id:uid(),buy:txt,recipe:"",mark:"",manual:true};
+   l.items.push(item);save();
+   const box=$("#modal-root [data-shop-items]");
+   if(box){const empty=box.querySelector(".shop-empty");if(empty)empty.remove();
+    box.insertAdjacentHTML("beforeend",shopItemHTML(l,item));}
+   input.value="";input.focus();syncListUI(l);
+  }
   else toast("Escreva o item primeiro 🧺");
  }
  else if(action==="clear-bought"){
   const l=S.shoppingLists.find(x=>String(x.id)===String(el.dataset.id));
-  if(l){l.items=l.items.filter(i=>i.mark!=="bought");save();openList(l.id);renderNav();toast("Comprados limpos ✓")}
+  if(l){l.items=l.items.filter(i=>i.mark!=="bought");save();
+   $$("#modal-root .shop-item.done").forEach(row=>row.remove());syncListUI(l);toast("Comprados limpos ✓")}
  }
  else if(action==="list-sheet"){
   const l=S.shoppingLists.find(x=>String(x.id)===String(el.dataset.list));
-  if(l){l.sheet=el.dataset.sheet;save();openList(l.id)}
+  if(l){l.sheet=el.dataset.sheet;save();
+   const sheet=SHEETS.find(x=>x[0]===l.sheet)||SHEETS[0];
+   const art=$("#modal-root [data-shop-sheet]");
+   if(art){art.style.background=sheet[2];art.style.color=l.sheet==="quadro"?"#f3e9d7":""}
+   $$("#modal-root [data-action='list-sheet']").forEach(b=>b.classList.toggle("selected",b.dataset.sheet===l.sheet));
+  }
  }
  else if(action==="share-list"){
   const l=S.shoppingLists.find(x=>String(x.id)===String(el.dataset.id));if(!l)return;
@@ -1934,9 +2027,9 @@ document.addEventListener("click",async e=>{
   const l=S.shoppingLists.find(x=>String(x.id)===String(el.dataset.id));if(l)printCard(listPrintHTML(l));
  }
  /* favoritos / conquistas / memórias */
- else if(action==="fav-tab"){favTab=el.dataset.tab;render()}
- else if(action==="ach-filter"){achFilter=el.dataset.v;render()}
- else if(action==="ach-sort"){achSort=el.dataset.v;render()}
+ else if(action==="fav-tab"){favTab=el.dataset.tab;updateFavArea()}
+ else if(action==="ach-filter"){achFilter=el.dataset.v;updateFavArea()}
+ else if(action==="ach-sort"){achSort=el.dataset.v;updateFavArea()}
  else if(action==="new-achievement")achievementForm(null);
  else if(action==="edit-achievement")achievementForm(S.achievements.find(a=>String(a.id)===String(el.dataset.id)));
  else if(action==="open-achievement")openAchievement(el.dataset.id);
@@ -1949,7 +2042,7 @@ document.addEventListener("click",async e=>{
   const a=S.achievements.find(x=>String(x.id)===String(el.dataset.id));
   if(a){a.reactions=a.reactions||[];const e=el.dataset.emoji;
    a.reactions=a.reactions.includes(e)?a.reactions.filter(x=>x!==e):[...a.reactions,e];
-   save();render()}
+   save();el.classList.toggle("on",a.reactions.includes(e))}
  }
  else if(action==="share-achievement"){
   const a=S.achievements.find(x=>String(x.id)===String(el.dataset.id));if(!a)return;
