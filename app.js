@@ -977,6 +977,7 @@ function openAchievement(id){
  <div class="btn-row">
   <button type="button" class="btn" data-action="share-achievement" data-id="${a.id}">Enviar no WhatsApp</button>
   <button type="button" class="btn soft" data-action="print-achievement" data-id="${a.id}">🖨️ Imprimir</button>
+  <button type="button" class="btn soft" data-action="edit-achievement" data-id="${a.id}">📷 ${a.photo?"Trocar foto":"Adicionar foto"}</button>
   <button type="button" class="btn soft" data-action="edit-achievement" data-id="${a.id}">✏️ Editar</button>
   <button type="button" class="btn soft" data-action="delete-achievement" data-id="${a.id}">🗑️ Apagar</button>
  </div>`);
@@ -1353,8 +1354,10 @@ function achievementForm(a){
   <div><label>Data</label><input id="a-date" type="date" value="${esc(a.date||todayKey())}"></div>
   <div><label>Hora</label><input id="a-time" type="time" value="${esc(a.time||"")}"></div>
  </div>
- <label>Foto do momento</label><div id="a-photo-preview">${a.photo?`<img src="${esc(a.photo)}" style="width:150px;height:150px;object-fit:cover;border-radius:50%;margin-bottom:10px" alt="">`:""}</div>
- <input id="a-photo" type="file" accept="image/*">
+ <label>Foto do momento</label>
+ <div class="ach-photo-pick" id="a-photo-preview"></div>
+ <label class="btn soft editor-photo-btn" id="a-photo-btn">📷 <span id="a-photo-btn-txt">Adicionar foto da galeria</span><input id="a-photo" type="file" accept="image/*" hidden></label>
+ <div style="text-align:center;margin-top:8px"><button type="button" class="btn soft small" id="a-photo-remove" style="display:none">Remover foto</button></div>
  <label>História desse momento</label><textarea id="a-story">${esc(a.story||"")}</textarea>
  ${[["dificuldade","Dificuldade (1 muito fácil · 5 muito difícil)"],["sabor","Sabor"],["textura","Textura"],["historia","História"],["apresentacao","Apresentação"]].map(([k,label])=>`<div class="rate-grid"><span>${label}</span><span data-rate="${k}">${starsHTML(rates[k],"ach-rate")}</span></div>`).join("")}
  <label>Fundo da avaliação</label>
@@ -1371,7 +1374,20 @@ function achievementForm(a){
    wrap.innerHTML=starsHTML(rates[wrap.dataset.rate],"ach-rate");
   });
  });
- $("#a-photo").addEventListener("change",async e=>{if(e.target.files[0]){photo=await readPhoto(e.target.files[0],800);$("#a-photo-preview").innerHTML=`<img src="${photo}" style="width:150px;height:150px;object-fit:cover;border-radius:50%;margin-bottom:10px" alt="">`}});
+ const showPhoto=()=>{
+  $("#a-photo-preview").innerHTML=photo?`<img src="${esc(photo)}" alt="Foto da conquista">`:`<span class="ach-photo-empty">📷<small>Sem foto ainda</small></span>`;
+  $("#a-photo-btn-txt").textContent=photo?"Trocar foto da galeria":"Adicionar foto da galeria";
+  $("#a-photo-remove").style.display=photo?"":"none";
+ };
+ showPhoto();
+ $("#a-photo-preview").addEventListener("click",()=>$("#a-photo").click());
+ $("#a-photo").addEventListener("change",async e=>{
+  const f=e.target.files[0];e.target.value="";
+  if(!f)return;
+  try{photo=await readPhoto(f,800);showPhoto();toast("Foto adicionada 📷")}
+  catch(_){toast("Não consegui abrir essa foto")}
+ });
+ $("#a-photo-remove").addEventListener("click",()=>{photo="";showPhoto();toast("Foto removida")});
  $$("[data-ach-bg]").forEach(b=>b.addEventListener("click",()=>{bg=b.dataset.achBg;$$("[data-ach-bg]").forEach(x=>x.style.borderColor=x===b?"var(--accent)":"var(--line)")}));
  $$("#a-font [data-font-pick]").forEach(b=>b.addEventListener("click",()=>{font=b.dataset.fontPick;$$("#a-font [data-font-pick]").forEach(x=>x.classList.toggle("selected",x===b))}));
  $("#a-save").addEventListener("click",()=>{

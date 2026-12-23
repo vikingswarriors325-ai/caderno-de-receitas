@@ -723,3 +723,10 @@ body.dark .folha-opt{background:#2c2318;color:var(--ink);border-color:rgba(200,1
 body.dark .folha-opt.selected{background:#1e3524;border-color:#2e9e57}
 body.dark .folha-close{color:rgba(232,220,196,.7)}
 @media print{.folha-btn,.folha-picker{display:none!important}}
+
+/* Foto da conquista: prévia grande e tocável no formulário */
+.ach-photo-pick{display:grid;place-items:center;margin:8px 0 12px;cursor:pointer}
+.ach-photo-pick img{width:150px;height:150px;object-fit:cover;border-radius:50%;border:3px solid #fff;outline:2px solid rgba(200,162,74,.75);box-shadow:0 8px 20px rgba(74,52,20,.25)}
+.ach-photo-empty{width:150px;height:150px;border-radius:50%;border:2.5px dashed rgba(160,135,95,.65);background:rgba(255,253,247,.7);display:grid;place-items:center;align-content:center;gap:4px;font-size:2.6rem;color:#8a6c3c}
+.ach-photo-empty small{font-size:.85rem;font-weight:700}
+body.dark .ach-photo-empty{background:var(--card)}
