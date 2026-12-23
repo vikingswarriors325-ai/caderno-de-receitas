@@ -13,21 +13,24 @@ const norm = s=>String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u
 function searchMatch(text,query){
  const q=norm(query).trim();if(!q)return true;
  const hay=norm(text);
- if(hay.includes(q))return true;
  const words=hay.split(/[^a-z0-9]+/).filter(Boolean);
+ const stem=w=>w.replace(/(oes|aes|os|as|es|s)$/,"");
+ const lev=(a,b)=>{const d=Array.from({length:b.length+1},(_,i)=>i);
+  for(let i=1;i<=a.length;i++){let prev=d[0];d[0]=i;
+   for(let j=1;j<=b.length;j++){const t=d[j];d[j]=Math.min(d[j]+1,d[j-1]+1,prev+(a[i-1]===b[j-1]?0:1));prev=t}}
+  return d[b.length]};
  return q.split(/\s+/).every(term=>{
-  if(hay.includes(term))return true;
-  const stem=term.replace(/(oes|aes|os|as|es|s)$/,"");
+  if(words.some(w=>w===term))return true;
+  const st=stem(term);
   return words.some(w=>{
-   const ws=w.replace(/(oes|aes|os|as|es|s)$/,"");
-   if(stem.length>=4&&ws.length>=4&&(ws.startsWith(stem)||stem.startsWith(ws)))return true;
-   // prefixo comum longo (brigadeiro/brigadeirao) ou distância de edição pequena
+   const ws=stem(w);
+   if(st.length>=3&&ws===st)return true;
+   // começo da palavra com cauda curta: "brigadeiro" acha "brigadeirao"
+   if(w.startsWith(term)&&w.length-term.length<=3)return true;
    let i=0;while(i<Math.min(w.length,term.length)&&w[i]===term[i])i++;
-   if(i>=Math.min(w.length,term.length)-2&&i>=5)return true;
-   if(term.length>=5&&Math.abs(w.length-term.length)<=2){
-    let d=0;for(let j=0;j<Math.max(w.length,term.length);j++)if(w[j]!==term[j])d++;
-    if(d<=2)return true;
-   }
+   if(i>=5&&i>=Math.min(w.length,term.length)-2)return true;
+   // errinho de digitação: mesma primeira letra e distância pequena
+   if(term.length>=5&&w[0]===term[0]&&lev(w,term)<=1)return true;
    return false;
   });
  });
@@ -100,22 +103,69 @@ function defaultState(){
  };
 }
 let S=defaultState();
+const isObj=x=>x&&typeof x==="object"&&!Array.isArray(x);
+const objArr=x=>Array.isArray(x)?x.filter(isObj):null;
+/* Normaliza qualquer estado salvo/restaurado: campo quebrado volta ao padrão
+   em vez de travar o aplicativo (tela branca) a cada abertura. */
+function normalizeState(saved){
+ const d=defaultState();if(!isObj(saved))return d;
+ const s=Object.assign(d,saved);
+ s.recipes=objArr(saved.recipes)||d.recipes;
+ s.menus=objArr(saved.menus)||d.menus;
+ s.categories=Array.isArray(saved.categories)?saved.categories.filter(x=>typeof x==="string"):d.categories;
+ s.achievements=objArr(saved.achievements)||d.achievements;
+ s.memoryFolders=objArr(saved.memoryFolders)||d.memoryFolders;
+ s.shoppingLists=(objArr(saved.shoppingLists)||d.shoppingLists).map(l=>Object.assign(l,{items:objArr(l.items)||[]}));
+ s.profile=Object.assign(d.profile,isObj(saved.profile)?saved.profile:{});
+ s.settings=Object.assign(d.settings,isObj(saved.settings)?saved.settings:{});
+ if(!s.settings.artV9){if(s.settings.font==="classica")s.settings.font="moderna";s.settings.artV9=true}
+ if(!s.settings.xmasV2){if(!s.settings.christmasModel)s.settings.christmasModel=1;s.settings.xmasV2=true}
+ s.daily=Object.assign(d.daily,isObj(saved.daily)?saved.daily:{});
+ if(!Array.isArray(s.daily.history))s.daily.history=[];
+ if(!Array.isArray(s.daily.dismissed))s.daily.dismissed=[];
+ if(!isObj(s.daily.reactions))s.daily.reactions={};
+ s.technique=Object.assign(d.technique,isObj(saved.technique)?saved.technique:{});
+ if(!Array.isArray(s.technique.order))s.technique.order=[];
+ if(!isObj(s.technique.ratings))s.technique.ratings={};
+ s.technique.style=Object.assign(d.technique.style,isObj(s.technique.style)?s.technique.style:{});
+ s.home=Object.assign(d.home,isObj(saved.home)?saved.home:{});
+ if(!["inicio","receitas","menus","tecnicas","lista","favoritos"].includes(s.tab))s.tab="inicio";
+ return s;
+}
 try{
  const raw=localStorage.getItem(KEY);
- if(raw){const saved=JSON.parse(raw);S=Object.assign(defaultState(),saved);S.settings=Object.assign(defaultState().settings,saved.settings||{});if(!S.settings.artV9){if(S.settings.font==="classica")S.settings.font="moderna";S.settings.artV9=true}if(!S.settings.xmasV2){if(!S.settings.christmasModel)S.settings.christmasModel=1;S.settings.xmasV2=true}S.profile=Object.assign(defaultState().profile,saved.profile||{})}
+ if(raw){
+  try{S=normalizeState(JSON.parse(raw))}
+  catch(e){
+   /* Cópia corrompida: guarda em quarentena antes de começar do padrão,
+      para nada ser sobrescrito em silêncio. */
+   try{localStorage.setItem(KEY+"-corrompido-"+todayKey(),raw)}catch(_){}
+   S=defaultState();
+   setTimeout(()=>toast("Encontrei uma cópia danificada e guardei ela em segurança"),600);
+  }
+ }
  else{
   const old=localStorage.getItem(OLD_KEY);
   if(old){const o=JSON.parse(old);
-   if(Array.isArray(o.recipes)&&o.recipes.length)S.recipes=o.recipes.map(r=>({...r,photo:(r.photo&&String(r.photo).startsWith("data:"))?r.photo:""}));
-   if(Array.isArray(o.menus)&&o.menus.length)S.menus=o.menus.map(m=>Object.assign({bg:"eucalipto",brightness:100,visibility:100,vivid:50,letterColor:"#33402c",letterStrength:100,font:"classica",closing:""},m));
-   if(Array.isArray(o.categories))S.categories=o.categories;
+   if(Array.isArray(o.recipes)&&o.recipes.length)S.recipes=o.recipes.filter(isObj).map(r=>({...r,photo:(r.photo&&String(r.photo).startsWith("data:"))?r.photo:""}));
+   if(Array.isArray(o.menus)&&o.menus.length)S.menus=o.menus.filter(isObj).map(m=>Object.assign({bg:"eucalipto",brightness:100,visibility:100,vivid:50,letterColor:"#33402c",letterStrength:100,font:"classica",closing:""},m));
+   if(Array.isArray(o.categories)&&o.categories.length)S.categories=o.categories;
    if(o.profile)S.profile=Object.assign(S.profile,o.profile);
-   if(Array.isArray(o.lists))S.shoppingLists=o.lists;
+   if(Array.isArray(o.lists))S.shoppingLists=o.lists.filter(isObj);
   }
  }
  (U.dailyReactions||[]).forEach(r=>{if(!S.daily.reactions[r.key])S.daily.reactions[r.key]={loved:!!r.loved,stars:r.stars||0}});
-}catch(e){}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast("Espaço do aparelho cheio para salvar")}}
+}catch(e){S=normalizeState(S)}
+let saveWarned=false;
+function save(){
+ try{localStorage.setItem(KEY,JSON.stringify(S));saveWarned=false}
+ catch(e){
+  /* Aparelho cheio: libera o cache de URLs de fotos e tenta de novo antes de avisar. */
+  try{localStorage.removeItem("caderno-photo-urls-v2");localStorage.setItem(KEY,JSON.stringify(S));return}catch(_){}
+  if(!saveWarned){saveWarned=true;toast("Espaço do aparelho cheio: baixe uma cópia em ⋮ → Meu documento")}
+ }
+}
+if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{});
 const pool=()=>C.dailyPool||[];
 const poolById=id=>pool().find(r=>r.id===id)||pool().find(r=>norm(r.name)===norm(id));
 function recipePhoto(r){
@@ -316,8 +366,9 @@ function hydratePhotos(root=document){
 }
 
 function starsHTML(value,action,id){
- let h=`<span class="stars" role="radiogroup" aria-label="Estrelas">`;
- for(let i=1;i<=5;i++)h+=`<button type="button" class="${i<=value?"on":""}" data-action="${action}" data-value="${i}" ${id?`data-id="${esc(id)}"`:""} aria-label="${i} estrelas">${i<=value?"★":"☆"}</button>`;
+ const decor=action==="tech-star-behind";
+ let h=`<span class="stars" ${decor?'aria-hidden="true"':'role="radiogroup" aria-label="Estrelas"'}>`;
+ for(let i=1;i<=5;i++)h+=`<button type="button" class="${i<=value?"on":""}" data-action="${action}" data-value="${i}" ${id?`data-id="${esc(id)}"`:""} ${decor?'tabindex="-1" aria-hidden="true"':`aria-label="${i} estrelas"`}>${i<=value?"★":"☆"}</button>`;
  return h+"</span>";
 }
 function lines(txt){return String(txt||"").split("\n").map(x=>x.trim()).filter(Boolean)}
@@ -344,7 +395,7 @@ function activeCelebration(){
  for(const c of list){
   for(const y of [now.getFullYear(),now.getFullYear()+1]){
    const d=celebDate(c,y);const diff=Math.round((d-now)/86400000);
-   if(diff>=-2&&diff<=21&&(!best||diff<best.days))best={...c,days:diff};
+   if(diff>=0&&diff<=21&&(!best||diff<best.days))best={...c,days:diff};
   }
  }
  if(best)return best;
@@ -368,10 +419,13 @@ function celebRecipes(c){
  return out.length?out:pool().slice(0,10);
 }
 function applyCelebrationFx(){
- const box=$("#celebration-fx");box.innerHTML="";
- if(!S.settings.celebrationsOn)return;
- const c=activeCelebration();if(!c)return;
+ const box=$("#celebration-fx");
+ if(!S.settings.celebrationsOn){box.innerHTML="";box.dataset.theme="";return}
+ const c=activeCelebration();if(!c){box.innerHTML="";box.dataset.theme="";return}
  const theme=c.theme||"";
+ /* Não recria neve/luzinhas a cada render: só quando o tema muda. */
+ if(box.dataset.theme===theme&&box.children.length)return;
+ box.innerHTML="";
  box.dataset.theme=theme;
  const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
  // fio de luzinhas / bandeirinhas no topo
@@ -442,10 +496,13 @@ function renderLetter(){
  });
  b.addEventListener("pointerup",()=>{
   if(!drag)return;
-  if(drag.moved){S.settings.letterPos={x:b.offsetLeft,y:b.offsetTop};save()}
-  else openCelebrationCard(c);
+  if(drag.moved){S.settings.letterPos={x:b.offsetLeft,y:b.offsetTop};save();b._justDragged=true;setTimeout(()=>b._justDragged=false,350)}
   drag=null;
  });
+ /* Toque simples, clique e teclado (Enter/Espaço) abrem o cartão;
+    arrastar move sem abrir. */
+ b.addEventListener("pointercancel",()=>{drag=null;renderLetter()});
+ b.addEventListener("click",()=>{if(!b._justDragged)openCelebrationCard(c)});
  slot.appendChild(b);
 }
 function openCelebrationCard(c){
@@ -595,7 +652,7 @@ function homeHTML(){
   <button type="button" class="liked-btn" data-action="open-liked" aria-label="Receitas curtidas"><span class="liked-heart">❤️</span><span class="count">${lovedCount}</span></button>
  </div>
  ${dailyCardHTML(daily,{outra:true,dismiss:true})}
- ${celeb&&celebList.length?`<h2 class="section-title">🎄 Receitas de ${esc(celeb.name)}</h2>
+ ${celeb&&celebList.length?`<h2 class="section-title">${celeb.emoji||"🎉"} Receitas de ${esc(celeb.name)}</h2>
  <p class="section-sub">Deslize o card para ver outra receita da data.</p>
  <div id="celeb-swipe">${dailyCardHTML(celebList[ci])}</div>
  <div class="swipe-row"><button type="button" class="swipe-arrow" data-action="celeb-prev" aria-label="Anterior">‹</button><span class="swipe-pos">${ci+1} de ${celebList.length} · ${esc(celebList[ci].name)}</span><button type="button" class="swipe-arrow" data-action="celeb-next" aria-label="Próxima">›</button></div>`:""}
@@ -775,7 +832,7 @@ function techniquesHTML(){
    <h4 class="tech-h">COMO FAZER</h4><ol class="tech-steps">${(t.steps||[]).map(s=>`<li>${esc(s)}</li>`).join("")}</ol>
    <div class="tech-tip"><b>♨ DICA DE CHEF</b><p>${esc(t.tip||"")}</p></div>
    <h4 class="tech-h">SUA AVALIAÇÃO</h4>
-   <div class="tech-rate">${starsHTML(S.technique.ratings[t.id]||0,"tech-star")}<span class="tech-rate-label">${S.technique.ratings[t.id]?S.technique.ratings[t.id]+" de 5 estrelas":"Ainda sem avaliação"}</span></div>
+   <div class="tech-rate" ${t===front?"":'aria-hidden="true"'}>${t===front?starsHTML(S.technique.ratings[t.id]||0,"tech-star"):starsHTML(S.technique.ratings[t.id]||0,"tech-star-behind")}<span class="tech-rate-label">${S.technique.ratings[t.id]?S.technique.ratings[t.id]+" de 5 estrelas":"Ainda sem avaliação"}</span></div>
    </div></article>`:"";
  return `<div class="menus-head"><div>${pageHead("Técnicas","")}</div>
  <button type="button" class="visual-btn" data-action="tech-style" aria-label="Visual da carta">◉ Visual</button></div>
@@ -799,7 +856,7 @@ function techAreaHTML(){
    <h4 class="tech-h">COMO FAZER</h4><ol class="tech-steps">${(t.steps||[]).map(s=>`<li>${esc(s)}</li>`).join("")}</ol>
    <div class="tech-tip"><b>♨ DICA DE CHEF</b><p>${esc(t.tip||"")}</p></div>
    <h4 class="tech-h">SUA AVALIAÇÃO</h4>
-   <div class="tech-rate">${starsHTML(S.technique.ratings[t.id]||0,"tech-star")}<span class="tech-rate-label">${S.technique.ratings[t.id]?S.technique.ratings[t.id]+" de 5 estrelas":"Ainda sem avaliação"}</span></div>
+   <div class="tech-rate" ${t===front?"":'aria-hidden="true"'}>${t===front?starsHTML(S.technique.ratings[t.id]||0,"tech-star"):starsHTML(S.technique.ratings[t.id]||0,"tech-star-behind")}<span class="tech-rate-label">${S.technique.ratings[t.id]?S.technique.ratings[t.id]+" de 5 estrelas":"Ainda sem avaliação"}</span></div>
    </div></article>`:"";
  return front?`<div class="tech-pos"><b>Carta ${idx+1} de ${deck.length}</b><span>${esc(front.cat)}</span><span class="tech-pos-right">Você avaliou ${rated} de ${all.length}</span></div>
  <div class="deck">${card(behind)}${card(front)}</div>
@@ -1001,18 +1058,35 @@ function openFolder(id){
 
 /* ---------- modal e formulários ---------- */
 function openModal(html,sheetClass){
+ const oldSheet=$("#modal-root .modal-sheet");
+ const keepScroll=oldSheet?oldSheet.scrollTop:0;
  $("#modal-root").innerHTML=`<div class="modal-back" data-back><div class="modal-sheet ${sheetClass||""}" role="dialog" aria-modal="true">${html}</div></div>`;
  const back=$("[data-back]");
  back.addEventListener("click",e=>{if(e.target===back)closeModal()});
  $$("[data-close]",back).forEach(b=>b.addEventListener("click",closeModal));hydratePhotos(back);
+ if(keepScroll){const sh=$("#modal-root .modal-sheet");if(sh)sh.scrollTop=keepScroll}
 }
+document.addEventListener("keydown",e=>{
+ if(e.key!=="Escape")return;
+ const cr=$("#confirm-root");
+ if(cr&&cr.innerHTML){cr.innerHTML="";return}
+ if($("#modal-root").innerHTML)closeModal();
+});
 function closeModal(){$("#modal-root").innerHTML=""}
 function confirmBox(title,text,actionLabel,onYes){
- openModal(`<div class="modal-head"><h2>${esc(title)}</h2><button class="close-x" data-close aria-label="Fechar">✕</button></div>
+ /* Confirmação por cima do modal atual: "Manter" volta para a tela de baixo,
+    sem fechar a receita/menu/pasta que estava aberta. */
+ let root=$("#confirm-root");
+ if(!root){root=document.createElement("div");root.id="confirm-root";document.body.appendChild(root)}
+ root.innerHTML=`<div class="modal-back confirm-back"><div class="modal-sheet" role="alertdialog" aria-modal="true">
+ <div class="modal-head"><h2>${esc(title)}</h2><button class="close-x" data-confirm-no aria-label="Fechar">✕</button></div>
  <p style="line-height:1.6">${esc(text)}</p>
  <div class="btn-row"><button type="button" class="btn danger" id="confirm-yes">${esc(actionLabel)}</button>
- <button type="button" class="btn soft" data-close>Manter</button></div>`);
- $("#confirm-yes").addEventListener("click",()=>{closeModal();onYes()});
+ <button type="button" class="btn soft" data-confirm-no>Manter</button></div></div></div>`;
+ const close=()=>{root.innerHTML=""};
+ root.querySelector(".confirm-back").addEventListener("click",e=>{if(e.target===e.currentTarget)close()});
+ root.querySelectorAll("[data-confirm-no]").forEach(b=>b.addEventListener("click",close));
+ root.querySelector("#confirm-yes").addEventListener("click",()=>{close();onYes()});
 }
 function readPhoto(file,max=900){
  return new Promise((resolve,reject)=>{
@@ -1063,7 +1137,7 @@ function recipeForm(r){
   const data={page:r.page,name,category:$("#f-cat").value,prepTime:$("#f-prep").value.trim(),cookLabel:$("#f-cooklabel").value,cookTime:$("#f-cook").value.trim(),servings:$("#f-serv").value.trim(),ingredients:$("#f-ing").value.trim(),preparation:$("#f-preparation").value.trim(),notes:$("#f-notes").value.trim(),photo,font,favorite:!!r.favorite};
   const i=S.recipes.findIndex(x=>x.page===r.page);
   if(i>=0)S.recipes[i]=data;else S.recipes.push(data);
-  save();closeModal();S.tab="receitas";render();
+  closeModal();S.tab="receitas";save();render();
   toast(isNew?`Receita Nº ${String(r.page).padStart(2,"0")} salva no seu caderno 📖`:"Receita atualizada 📖");
  });
 }
@@ -1121,7 +1195,7 @@ function menuForm(m){
   const data=current();
   const i=S.menus.findIndex(x=>String(x.id)===String(m.id));
   if(i>=0)S.menus[i]=data;else S.menus.unshift(data);
-  save();closeModal();S.tab="menus";render();toast("Menu salvo 🍽️");
+  closeModal();S.tab="menus";save();render();toast("Menu salvo 🍽️");
  });
 }
 
@@ -1175,12 +1249,12 @@ function openProfileEditor(tab="foto"){
   <label>Frase embaixo do nome</label><input id="p-subtitle" value="${esc(p.subtitle||"")}">`;
  }else if(profileTab==="borda"){
   const groups=[...new Set((A.borders||[]).map(b=>b.group))];
-  body=`<h3 class="editor-h">Borda do perfil</h3><p class="editor-desc">Toque numa borda: entra na hora e fica salva.</p>`+groups.map(g=>`<h4 class="editor-group">${esc(g).toUpperCase()}</h4><div class="opt-grid">${(A.borders||[]).filter(b=>b.group===g).map(b=>`<button type="button" class="opt-card ${p.frame===b.id?"selected":""}" data-frame="${esc(b.id)}"><img class="ring-img" src="${esc(b.src)}" alt="">${esc(b.name)}${g==="Bordas dos cargos"&&norm(b.name)===norm(p.role)?`<div style="color:#b98a2e;font-weight:900">Do seu cargo</div>`:""}</button>`).join("")}</div>`).join("");
+  body=`<h3 class="editor-h">Borda do perfil</h3><p class="editor-desc">Toque numa borda para ver na prévia. Depois toque em Salvar perfil.</p>`+groups.map(g=>`<h4 class="editor-group">${esc(g).toUpperCase()}</h4><div class="opt-grid">${(A.borders||[]).filter(b=>b.group===g).map(b=>`<button type="button" class="opt-card ${p.frame===b.id?"selected":""}" data-frame="${esc(b.id)}"><img class="ring-img" src="${esc(b.src)}" alt="">${esc(b.name)}${g==="Bordas dos cargos"&&norm(b.name)===norm(p.role)?`<div style="color:#b98a2e;font-weight:900">Do seu cargo</div>`:""}</button>`).join("")}</div>`).join("");
  }else if(profileTab==="placa"){
   const groups=[...new Set((A.plates||[]).map(x=>x.group))];
-  body=`<h3 class="editor-h">Placa do nome</h3><p class="editor-desc">Seu nome escrito na placa, do lado da foto. Toque numa: entra na hora e fica salva.</p>`+groups.map(g=>`<h4 class="editor-group">${esc(g).toUpperCase()}</h4><div class="opt-grid" style="grid-template-columns:1fr 1fr">${(A.plates||[]).filter(x=>x.group===g).map(x=>`<button type="button" class="opt-card plate-card ${p.namePlate===x.id?"selected":""}" data-plate="${esc(x.id)}"><span class="plate-preview"><img class="plate-img" src="${esc(x.src)}" alt=""><b>${esc(p.name||"Victor")}</b></span>${esc(x.name)}</button>`).join("")}</div>`).join("");
+  body=`<h3 class="editor-h">Placa do nome</h3><p class="editor-desc">Seu nome escrito na placa, do lado da foto. Toque numa para ver na prévia. Depois toque em Salvar perfil.</p>`+groups.map(g=>`<h4 class="editor-group">${esc(g).toUpperCase()}</h4><div class="opt-grid" style="grid-template-columns:1fr 1fr">${(A.plates||[]).filter(x=>x.group===g).map(x=>`<button type="button" class="opt-card plate-card ${p.namePlate===x.id?"selected":""}" data-plate="${esc(x.id)}"><span class="plate-preview"><img class="plate-img" src="${esc(x.src)}" alt=""><b>${esc(p.name||"Victor")}</b></span>${esc(x.name)}</button>`).join("")}</div>`).join("");
  }else if(profileTab==="topo"){
-  body=`<h3 class="editor-h">Desenho do topo</h3><p class="editor-desc">Uma cozinha ilustrada ou uma foto sua atrás do perfil, sem bordas. Toque numa opção: entra na hora e fica salva.</p>
+  body=`<h3 class="editor-h">Desenho do topo</h3><p class="editor-desc">Uma cozinha ilustrada ou uma foto sua atrás do perfil, sem bordas. Toque numa opção para ver na prévia. Depois toque em Salvar perfil.</p>
   <div class="opt-grid" style="grid-template-columns:1fr 1fr">
    ${(A.tops||[]).map(t=>`<button type="button" class="opt-card top-card ${p.banner===t.id?"selected":""}" data-top="${esc(t.id)}"><img src="${esc(t.src)}" alt=""><span class="top-card-name">${esc(t.name)}</span></button>`).join("")}
    <button type="button" class="opt-card ${p.banner==="sem-desenho"?"selected":""}" data-top="sem-desenho"><span class="swatch" style="display:grid;place-items:center;background:var(--card)">🚫</span>Sem desenho</button>
@@ -1222,7 +1296,7 @@ function openProfileEditor(tab="foto"){
    profileDraft.banner="minha-foto";profileDraft.bannerImg=src;openProfileEditor("topo")}
  });
  if($("#p-fade"))$("#p-fade").addEventListener("input",e=>{profileDraft.bannerFade=+e.target.value;$("#p-fade-v").textContent=e.target.value+"%";refresh()});
- if($("#p-fade-reset"))$("#p-fade-reset").addEventListener("click",()=>{profileDraft.bannerFade=50;openProfileEditor("degrade")});
+ if($("#p-fade-reset"))$("#p-fade-reset").addEventListener("click",()=>{profileDraft.bannerFade=0;openProfileEditor("degrade")});
  $$("#p-font [data-font-pick]").forEach(b=>b.addEventListener("click",()=>{profileDraft.font=b.dataset.fontPick;openProfileEditor("fonte")}));
  $("#p-save").addEventListener("click",()=>{
   syncProfileInputs();
@@ -1258,23 +1332,24 @@ function openWallpaperMenu(){
  openModal(`<div class="modal-head"><h2>Papel de fundo</h2><button class="close-x" data-close aria-label="Fechar">✕</button></div>
  <div class="opt-grid">${WALLPAPERS.map(([id,name,css])=>`<button type="button" class="opt-card ${S.settings.wallpaper===id?"selected":""}" data-wall="${id}"><span class="swatch" style="display:block;background:${css||"var(--bg)"}"></span>${name}</button>`).join("")}</div>
  <label style="display:block;margin-top:14px">Minha foto de fundo</label><input id="wall-img" type="file" accept="image/*">
- <div class="range-row"><span style="flex:1">Brilho</span><input type="range" id="wall-bright" min="40" max="130" value="${S.settings.wallBrightness}"><b>${S.settings.wallBrightness}%</b></div>
- <div class="range-row"><span style="flex:1">Visibilidade</span><input type="range" id="wall-vis" min="0" max="100" value="${S.settings.wallVisibility}"><b>${S.settings.wallVisibility}%</b></div>
+ <div class="range-row"><span style="flex:1">Brilho</span><input type="range" id="wall-bright" min="40" max="130" value="${S.settings.wallBrightness}"><b id="wall-bright-v">${S.settings.wallBrightness}%</b></div>
+ <div class="range-row"><span style="flex:1">Visibilidade</span><input type="range" id="wall-vis" min="0" max="100" value="${S.settings.wallVisibility}"><b id="wall-vis-v">${S.settings.wallVisibility}%</b></div>
  <button type="button" class="btn soft small" id="wall-reset">Voltar ao padrão</button>`);
  $$("[data-wall]").forEach(b=>b.addEventListener("click",()=>{S.settings.wallpaper=b.dataset.wall;save();applySettings();openWallpaperMenu()}));
  $("#wall-img").addEventListener("change",async e=>{if(e.target.files[0]){S.settings.wallpaperImg=await readPhoto(e.target.files[0],1200);S.settings.wallpaper="minha-foto";save();applySettings();openWallpaperMenu()}});
- $("#wall-bright").addEventListener("input",e=>{S.settings.wallBrightness=+e.target.value;save();applySettings()});
- $("#wall-vis").addEventListener("input",e=>{S.settings.wallVisibility=+e.target.value;save();applySettings()});
+ $("#wall-bright").addEventListener("input",e=>{S.settings.wallBrightness=+e.target.value;$("#wall-bright-v").textContent=e.target.value+"%";save();applySettings()});
+ $("#wall-vis").addEventListener("input",e=>{S.settings.wallVisibility=+e.target.value;$("#wall-vis-v").textContent=e.target.value+"%";save();applySettings()});
  $("#wall-reset").addEventListener("click",()=>{S.settings.wallpaper="padrao";S.settings.wallBrightness=100;S.settings.wallVisibility=100;save();applySettings();openWallpaperMenu()});
 }
 function openCelebrationsMenu(){
- const list=[...(C.celebrations||[])].sort((a,b)=>a.month-b.month||a.day-b.day);
+ const year=new Date().getFullYear();
+ const list=[...(C.celebrations||[])].map(c=>({...c,_date:celebDate(c,year)})).sort((a,b)=>a._date-b._date);
  openModal(`<div class="modal-head"><h2>🎉 Comemorações</h2><button class="close-x" data-close aria-label="Fechar">✕</button></div>
  <div class="toggle-row"><span>Tema automático das datas</span><button type="button" class="toggle ${S.settings.celebrationsOn?"on":""}" data-action="toggle-celebrations" aria-label="Ligar ou desligar comemorações"></button></div>
  <p class="muted">Toque numa data para ver o tema e as receitas dela. Depois volte para o automático.</p>
  <div class="menu-list">
   <button type="button" data-action="celeb-auto"><span class="ic">📅</span>Automático (data de hoje)</button>
-  ${list.map(c=>`<button type="button" data-action="celeb-preview" data-id="${esc(c.id)}"><span class="ic">${c.emoji||"🎉"}</span>${esc(c.name)}<span class="muted" style="margin-left:auto">${String(c.day).padStart(2,"0")}/${String(c.month).padStart(2,"0")}</span></button>`).join("")}
+  ${list.map(c=>`<button type="button" data-action="celeb-preview" data-id="${esc(c.id)}"><span class="ic">${c.emoji||"🎉"}</span>${esc(c.name)}<span class="muted" style="margin-left:auto">${String(c._date.getDate()).padStart(2,"0")}/${String(c._date.getMonth()+1).padStart(2,"0")}</span></button>`).join("")}
  </div>`);
 }
 function openDocument(){
@@ -1289,7 +1364,7 @@ function openDocument(){
  </article>
  <div class="btn-row">
   <button type="button" class="btn" data-action="backup-download">Baixar cópia do meu programa</button>
-  <label class="btn soft" style="display:inline-block">Restaurar cópia<input id="restore-file" type="file" accept="application/json" hidden></label>
+  <label class="btn soft" style="display:inline-block">Restaurar cópia<input id="restore-file" type="file" accept="application/json,.json" hidden></label>
  </div>
  <p class="muted small">Os dados do aplicativo ficam salvos neste celular. Baixe uma cópia de vez em quando para guardar suas receitas em segurança.</p>`);
  $("#restore-file").addEventListener("change",async e=>{
@@ -1298,8 +1373,9 @@ function openDocument(){
    const data=JSON.parse(await f.text());
    const valid=data&&typeof data==="object"&&Array.isArray(data.recipes)&&data.recipes.length>0&&data.profile&&typeof data.profile==="object";
    if(!valid){toast("Esse arquivo não é uma cópia válida do Caderno");return}
-   confirmBox("Restaurar cópia?","Isso troca os dados atuais do aplicativo pelos da cópia escolhida ("+data.recipes.length+" receitas).","Restaurar",()=>{
-    S=Object.assign(defaultState(),data);save();applySettings();render();toast("Cópia restaurada 📖");
+   confirmBox("Restaurar cópia?","Isso troca os dados atuais do aplicativo pelos da cópia escolhida ("+data.recipes.length+" receitas). Guardo os dados atuais em segurança antes de trocar.","Restaurar",()=>{
+    try{localStorage.setItem(KEY+"-antes-de-restaurar",JSON.stringify(S))}catch(_){}
+    S=normalizeState(data);save();applySettings();render();toast("Cópia restaurada 📖");
    });
   }catch(err){toast("Esse arquivo não é uma cópia válida")}
  });
@@ -1347,7 +1423,7 @@ function achievementForm(a){
   const data={...a,name,page,status,date:$("#a-date").value,time:$("#a-time").value,story:$("#a-story").value.trim(),photo,font,bg,...rates};
   const i=S.achievements.findIndex(x=>String(x.id)===String(a.id));
   if(i>=0)S.achievements[i]=data;else S.achievements.unshift(data);
-  save();closeModal();favTab="conquistas";S.tab="favoritos";render();toast("Conquista registrada 🏆");
+  closeModal();favTab="conquistas";S.tab="favoritos";save();render();toast("Conquista registrada 🏆");
  });
 }
 function folderForm(f,keepItem){
@@ -1376,7 +1452,7 @@ function folderForm(f,keepItem){
   const i=S.memoryFolders.findIndex(x=>String(x.id)===String(f.id));
   if(i>=0)S.memoryFolders[i]=data;else S.memoryFolders.unshift(data);
   if(keepItem)addMemoryItem(data.id,keepItem);
-  save();closeModal();favTab="memorias";S.tab="favoritos";render();toast("Pasta salva 🎄");
+  closeModal();favTab="memorias";S.tab="favoritos";save();render();toast("Pasta salva 🎄");
  });
 }
 function addMemoryItem(folderId,item){
@@ -1458,7 +1534,7 @@ async function shareCardImage({title,subtitle,photo,emoji,lines:bodyLines,footer
  const blob=await new Promise(res=>cv.toBlob(res,"image/jpeg",.9));
  const file=new File([blob],"caderno-de-receitas.jpg",{type:"image/jpeg"});
  if(navigator.canShare&&navigator.canShare({files:[file]})){
-  await navigator.share({files:[file],title});
+  try{await navigator.share({files:[file],title})}catch(e){if(e&&e.name!=="AbortError")toast("Não consegui abrir o compartilhamento")}
  }else{
   const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="caderno-de-receitas.jpg";a.click();
   setTimeout(()=>URL.revokeObjectURL(a.href),4000);
@@ -1585,9 +1661,12 @@ function render(){
  else if(S.tab==="lista")app.innerHTML=profileHTML()+listsHTML();
  else app.innerHTML=profileHTML()+favoritesHTML();
  renderNav();renderLetter();applyCelebrationFx();
+ const tabChanged=app.dataset.tab!==S.tab;
  app.dataset.tab=S.tab;
- app.classList.remove("screen-enter");void app.offsetWidth;app.classList.add("screen-enter");
- [...app.children].forEach((el,i)=>{el.style.setProperty("--rise-delay",Math.min(i,14)*55+"ms");el.classList.add("rise-in")});
+ if(tabChanged){
+  app.classList.remove("screen-enter");void app.offsetWidth;app.classList.add("screen-enter");
+  [...app.children].forEach((el,i)=>{el.style.setProperty("--rise-delay",Math.min(i,14)*55+"ms");el.classList.add("rise-in")});
+ }
  const search=$("#recipe-search");
  if(search)search.addEventListener("input",e=>{
   S.recipeSearch=e.target.value;
@@ -1691,8 +1770,8 @@ document.addEventListener("click",async e=>{
  else if(action==="menu-celebrations")openCelebrationsMenu();
  else if(action==="menu-document")openDocument();
  else if(action==="toggle-celebrations"){S.settings.celebrationsOn=!S.settings.celebrationsOn;save();openCelebrationsMenu();render()}
- else if(action==="celeb-auto"){S.home.previewCeleb="";S.home.celebIndex=0;save();closeModal();S.tab="inicio";render()}
- else if(action==="celeb-preview"){S.home.previewCeleb=el.dataset.id;S.home.celebIndex=0;S.settings.celebrationsOn=true;save();closeModal();S.tab="inicio";render();scrollTo({top:0})}
+ else if(action==="celeb-auto"){S.home.previewCeleb="";S.home.celebIndex=0;closeModal();S.tab="inicio";save();render()}
+ else if(action==="celeb-preview"){S.home.previewCeleb=el.dataset.id;S.home.celebIndex=0;S.settings.celebrationsOn=true;closeModal();S.tab="inicio";save();render();scrollTo({top:0})}
  else if(action==="christmas-models"){openChristmasModels(activeCelebration())}
  else if(action==="christmas-back"){openCelebrationCard(activeCelebration())}
  else if(action==="christmas-model"){S.settings.christmasModel=+el.dataset.value;save();openCelebrationCard(activeCelebration())}
@@ -1738,6 +1817,7 @@ document.addEventListener("click",async e=>{
  }
  else if(action==="daily-star"){
   const id=el.dataset.id||ensureDaily().id;dailyReaction(id).stars=+el.dataset.value;save();render();
+  if($("#modal-root").innerHTML)openLiked();
  }
  else if(action==="open-liked")openLiked();
  else if(action==="daily-save"){
@@ -1766,10 +1846,11 @@ document.addEventListener("click",async e=>{
  else if(action==="fav-outra"){
   const favs=S.recipes.filter(r=>r.favorite);
   if(favs.length>1){let n;do{n=favs[Math.floor(Math.random()*favs.length)]}while(n.page===S.home.favPage);S.home.favPage=n.page;save();render()}
+  else toast("Marque mais receitas como favoritas ❤️");
  }
  else if(action==="tech-outra"){
   const techs=C.techniques||[];
-  if(techs.length){S.home.techId=techs[Math.floor(Math.random()*techs.length)].id;save();render()}
+  if(techs.length>1){let n;do{n=techs[Math.floor(Math.random()*techs.length)]}while(n.id===S.home.techId);S.home.techId=n.id;save();render()}
  }
  else if(action==="goto-tech"){
   S.technique.filter="Todas";
@@ -1825,7 +1906,7 @@ document.addEventListener("click",async e=>{
   <label>Novo nome</label><input id="cat-name" value="${esc(old)}">
   <div class="btn-row"><button type="button" class="btn" id="cat-rename">Salvar nome</button></div>`);
   $("#cat-rename").addEventListener("click",()=>{
-   const name=$("#cat-name").value.trim();if(!name)return;
+   const name=$("#cat-name").value.trim();if(!name){toast("Escreva o novo nome da categoria");return}
    S.categories=S.categories.map(c=>c===old?name:c);
    S.recipes.forEach(r=>{if(r.category===old)r.category=name});
    S.recipeFilter=name;save();closeModal();render();toast("Categoria renomeada");
@@ -1864,6 +1945,7 @@ document.addEventListener("click",async e=>{
  else if(action==="tech-back"){
   const prev=techHistory.pop();
   if(prev!==undefined){S.technique.index=prev;save();updateTechArea()}
+  else toast("Nenhuma carta para voltar ainda 🃏");
  }
  else if(action==="tech-shuffle"){
   const order=techOrder().map(t=>t.id);
@@ -1902,6 +1984,7 @@ document.addEventListener("click",async e=>{
   const l=S.shoppingLists.find(x=>String(x.id)===String(el.dataset.list));
   const txt=$("#new-item").value.trim();
   if(l&&txt){l.items.push({id:uid(),buy:txt,recipe:"",mark:"",manual:true});save();openList(l.id);renderNav()}
+  else toast("Escreva o item primeiro 🧺");
  }
  else if(action==="clear-bought"){
   const l=S.shoppingLists.find(x=>String(x.id)===String(el.dataset.id));

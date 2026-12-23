@@ -56,7 +56,7 @@ window.CADERNO_CONTENT = {
     "Retire o papel, arrume as rodelas de abacaxi sobre e ao redor do tender e asse mais 20 a 30 minutos, pincelando o caldo, até dourar.",
     "Deixe descansar 10 minutos, fatie e sirva com o abacaxi e o caldo da assadeira."
    ],
-   "history": "Tender assado com abacaxi tem origem em Brasil — Natal. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Tender assado com abacaxi tem origem no Brasil — Natal. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "pernil-assado",
@@ -85,7 +85,7 @@ window.CADERNO_CONTENT = {
     "Retire o papel e asse mais 40 minutos, regando com o caldo, até dourar e ficar macio.",
     "Deixe descansar 15 minutos antes de fatiar."
    ],
-   "history": "Pernil assado tem origem em Brasil — Natal. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Pernil assado tem origem no Brasil — Natal. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "chester-assado-com-ervas",
@@ -114,7 +114,7 @@ window.CADERNO_CONTENT = {
     "Retire o papel e asse mais 30 minutos, até dourar bem e o suco sair claro ao espetar a coxa.",
     "Deixe descansar 15 minutos antes de fatiar."
    ],
-   "history": "Chester assado com ervas tem origem em Brasil — Natal. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Chester assado com ervas tem origem no Brasil — Natal. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "lombo-assado-com-frutas",
@@ -145,7 +145,7 @@ window.CADERNO_CONTENT = {
     "Retire o papel, junte maçã, ameixas, abacaxi e a manteiga ao redor e asse mais 25 a 30 minutos, regando com o caldo, até dourar.",
     "Deixe descansar 10 minutos, fatie e sirva com as frutas e o caldo."
    ],
-   "history": "Lombo assado com frutas tem origem em Brasil — Natal. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Lombo assado com frutas tem origem no Brasil — Natal. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "arroz-natalino",
@@ -174,7 +174,7 @@ window.CADERNO_CONTENT = {
     "Desligue e deixe descansar tampado por 10 minutos para o arroz terminar no vapor.",
     "Solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz natalino tem origem em Brasil — Natal. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Arroz natalino tem origem no Brasil — Natal. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "farofa-natalina",
@@ -182,7 +182,7 @@ window.CADERNO_CONTENT = {
    "pt": "Farofa natalina",
    "cat": "Acompanhamentos",
    "origin": "Brasil — Natal",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "10 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "8 porções",
@@ -204,7 +204,7 @@ window.CADERNO_CONTENT = {
     "Tempere com sal e pimenta e mexa por 5 a 8 minutos, até ficar crocante e dourada.",
     "Desligue e misture bacon, uva-passa, castanhas e cheiro-verde."
    ],
-   "history": "Farofa natalina tem origem em Brasil — Natal. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Farofa natalina tem origem no Brasil — Natal. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "salpicao-de-frango",
@@ -237,7 +237,7 @@ window.CADERNO_CONTENT = {
     "Leve à geladeira por pelo menos 1 hora.",
     "Sirva com cheiro-verde e a batata palha por cima, só na hora de servir para não murchar."
    ],
-   "history": "Salpicão de frango tem origem em Brasil — Natal. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Salpicão de frango tem origem no Brasil — Natal. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "salada-de-maionese",
@@ -268,7 +268,7 @@ window.CADERNO_CONTENT = {
     "Junte batata, cenoura, ervilha, ovos e azeitonas e misture delicadamente.",
     "Leve à geladeira por pelo menos 1 hora e sirva com cheiro-verde."
    ],
-   "history": "Salada de maionese tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Salada de maionese tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "rabanada",
@@ -276,7 +276,7 @@ window.CADERNO_CONTENT = {
    "pt": "Rabanada",
    "cat": "Doces",
    "origin": "Brasil — Natal",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "20 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "8 porções",
@@ -296,7 +296,7 @@ window.CADERNO_CONTENT = {
     "Escorra em papel-toalha.",
     "Misture açúcar e canela e passe as rabanadas ainda quentes. Sirva na hora."
    ],
-   "history": "Rabanada tem origem em Brasil — Natal. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Rabanada tem origem no Brasil — Natal. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "panetone",
@@ -386,7 +386,7 @@ window.CADERNO_CONTENT = {
     "Num refratário, faça camadas de biscoito umedecido no leite com chocolate e de creme de chocolate.",
     "Termine com creme, cubra com granulado ou raspas e leve à geladeira por pelo menos 4 horas."
    ],
-   "history": "Pavê de chocolate tem origem em França — adaptado no Brasil. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Pavê de chocolate tem origem na França — adaptado no Brasil. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "manjar-de-coco-com-ameixa",
@@ -394,7 +394,7 @@ window.CADERNO_CONTENT = {
    "pt": "Manjar de coco com ameixa",
    "cat": "Doces",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "20 min de cozimento",
    "servings": "8 porções",
@@ -416,7 +416,7 @@ window.CADERNO_CONTENT = {
     "Para a calda, ferva ameixas, açúcar, água e canela por 15 minutos, até as ameixas incharem.",
     "Desenforme o manjar e sirva com a calda de ameixa por cima."
    ],
-   "history": "Manjar de coco com ameixa tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Manjar de coco com ameixa tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "bacalhau-a-gomes-de-sa",
@@ -475,7 +475,7 @@ window.CADERNO_CONTENT = {
     "Misture a lentilha cozida, tampe e cozinhe mais 3 a 5 minutos, até o arroz ficar macio.",
     "Desligue, descanse tampado por 10 minutos e sirva com a cebola dourada e cheiro-verde por cima."
    ],
-   "history": "Arroz com lentilha tem origem em Brasil — Ano Novo. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Arroz com lentilha tem origem no Brasil — Ano Novo. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "lentilha-da-sorte",
@@ -502,7 +502,7 @@ window.CADERNO_CONTENT = {
     "Cozinhe em fogo médio por 25 a 35 minutos, até a lentilha ficar macia, sem desmanchar.",
     "Tempere com sal e pimenta só no fim, finalize com cheiro-verde e sirva com arroz branco."
    ],
-   "history": "Lentilha da sorte tem origem em Brasil — Ano Novo. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Lentilha da sorte tem origem no Brasil — Ano Novo. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "leitao-assado",
@@ -530,7 +530,7 @@ window.CADERNO_CONTENT = {
     "Retire o papel, suba o forno para 220 °C e asse mais 30 a 40 minutos, até a pele ficar crocante e dourada.",
     "Deixe descansar 10 minutos antes de servir."
    ],
-   "history": "Leitão assado tem origem em Brasil — Ano Novo. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Leitão assado tem origem no Brasil — Ano Novo. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "bolo-de-reis",
@@ -572,7 +572,7 @@ window.CADERNO_CONTENT = {
    "pt": "Rosca de Reis",
    "cat": "Doces",
    "origin": "Brasil — Dia de Reis",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "40 min de preparo (+ fermentação)",
    "cook": "35 min de cozimento",
    "servings": "8 porções",
@@ -597,7 +597,7 @@ window.CADERNO_CONTENT = {
     "Asse em forno preaquecido a 180 °C por 30 a 35 minutos, até dourar.",
     "Misture o açúcar de confeiteiro com o leite, espalhe sobre a rosca morna e decore com frutas cristalizadas."
    ],
-   "history": "Rosca de Reis tem origem em Brasil — Dia de Reis. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Rosca de Reis tem origem no Brasil — Dia de Reis. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "feijoada-completa",
@@ -630,7 +630,7 @@ window.CADERNO_CONTENT = {
     "Junte tudo ao feijão com água quente e cozinhe em fogo baixo por 40 a 50 minutos, até as carnes ficarem macias e o caldo engrossar.",
     "Amasse uma concha de feijão e devolva à panela para encorpar. Prove o sal só no fim e sirva com arroz, couve, farofa e laranja."
    ],
-   "history": "Feijoada completa tem origem em Brasil — Rio de Janeiro. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Feijoada completa tem origem no Brasil — Rio de Janeiro. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "caldinho-de-feijao",
@@ -657,7 +657,7 @@ window.CADERNO_CONTENT = {
     "Junte ao refogado com o louro e cozinhe em fogo baixo por 10 minutos, mexendo para não grudar.",
     "Ajuste o sal e a pimenta, retire o louro e sirva quente com cheiro-verde."
    ],
-   "history": "Caldinho de feijão tem origem em Brasil — Carnaval. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Caldinho de feijão tem origem no Brasil — Carnaval. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "acaraje",
@@ -665,7 +665,7 @@ window.CADERNO_CONTENT = {
    "pt": "Acarajé",
    "cat": "Salgados",
    "origin": "Brasil — Bahia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "60 min de preparo (+ molho)",
    "cook": "20 min de cozimento",
    "servings": "6 porções",
@@ -695,7 +695,7 @@ window.CADERNO_CONTENT = {
    "pt": "Abará",
    "cat": "Salgados",
    "origin": "Brasil — Bahia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "40 min de preparo (+ molho)",
    "cook": "40 min de cozimento",
    "servings": "8 porções",
@@ -722,7 +722,7 @@ window.CADERNO_CONTENT = {
    "pt": "Vatapá baiano",
    "cat": "Salgados",
    "origin": "Brasil — Bahia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "30 min de cozimento",
    "servings": "6 porções",
@@ -755,7 +755,7 @@ window.CADERNO_CONTENT = {
    "pt": "Caruru baiano",
    "cat": "Salgados",
    "origin": "Brasil — Bahia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "25 min de cozimento",
    "servings": "6 porções",
@@ -873,7 +873,7 @@ window.CADERNO_CONTENT = {
     "Recheie com o frango, feche em formato de coxinha e aperte bem a ponta.",
     "Passe no ovo batido e na farinha de rosca e frite em óleo quente a 180 °C até dourar. Escorra em papel-toalha."
    ],
-   "history": "Coxinha de frango tem origem em Brasil — São Paulo. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Coxinha de frango tem origem no Brasil — São Paulo. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "pastel-de-feira-de-carne",
@@ -903,7 +903,7 @@ window.CADERNO_CONTENT = {
     "Frite em óleo quente a 180 °C, virando uma vez, até dourar e fazer bolhas na massa.",
     "Escorra em papel-toalha e sirva quente."
    ],
-   "history": "Pastel de feira de carne tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Pastel de feira de carne tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "quarta-de-cinzas-sopa-de-legumes-da-quaresma",
@@ -932,7 +932,7 @@ window.CADERNO_CONTENT = {
     "Se quiser creme, bata metade (ou tudo) no liquidificador e volte à panela para ajustar o sal.",
     "Sirva quente com cheiro-verde e um fio de azeite; acompanha pão torrado."
    ],
-   "history": "Quarta de Cinzas: sopa de legumes da Quaresma tem origem em Brasil — Quaresma. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Quarta de Cinzas: sopa de legumes da Quaresma tem origem no Brasil — Quaresma. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "peixe-assado-da-quaresma",
@@ -960,7 +960,7 @@ window.CADERNO_CONTENT = {
     "Coloque o peixe por cima e asse por 25 a 30 minutos, até a carne soltar fácil da espinha.",
     "Deixe descansar 5 minutos e sirva."
    ],
-   "history": "Peixe assado da Quaresma tem origem em Brasil — Quaresma. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Peixe assado da Quaresma tem origem no Brasil — Quaresma. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "bacalhau-com-natas",
@@ -1029,10 +1029,10 @@ window.CADERNO_CONTENT = {
    "pt": "Ovo de Páscoa caseiro",
    "cat": "Doces",
    "origin": "Brasil — Páscoa",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "40 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
-   "servings": "8 porções",
+   "servings": "1 ovo de 500 g",
    "ingredients": [
     "500 g de chocolate meio amargo picado",
     "Forma de ovo de Páscoa de 500 g",
@@ -1045,7 +1045,7 @@ window.CADERNO_CONTENT = {
     "Repita a camada para o ovo ficar firme e volte à geladeira até a forma ficar opaca.",
     "Desenforme com cuidado, recheie com bombons ou confeitos, se quiser, e junte as duas metades."
    ],
-   "history": "Ovo de Páscoa caseiro tem origem em Brasil — Páscoa. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Ovo de Páscoa caseiro tem origem no Brasil — Páscoa. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "colomba-pascal",
@@ -1053,7 +1053,7 @@ window.CADERNO_CONTENT = {
    "pt": "Colomba pascal",
    "cat": "Doces",
    "origin": "Itália — Páscoa",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "40 min de preparo (+ fermentação)",
    "cook": "40 min de cozimento",
    "servings": "8 porções",
@@ -1108,7 +1108,7 @@ window.CADERNO_CONTENT = {
     "Despeje na forma e asse por cerca de 40 minutos, até o palito sair limpo.",
     "Para a cobertura, ferva manteiga, chocolate em pó, açúcar e leite mexendo até engrossar levemente e espalhe sobre o bolo ainda morno."
    ],
-   "history": "Bolo de cenoura com chocolate tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Bolo de cenoura com chocolate tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "peixe-assado-com-legumes",
@@ -1137,7 +1137,7 @@ window.CADERNO_CONTENT = {
     "Coloque o peixe sobre os legumes e asse por 25 a 30 minutos, até a carne soltar fácil da espinha.",
     "Finalize com cheiro-verde e sirva com os legumes."
    ],
-   "history": "Peixe assado com legumes tem origem em Brasil — Semana Santa. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Peixe assado com legumes tem origem no Brasil — Semana Santa. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "torta-capixaba",
@@ -1145,7 +1145,7 @@ window.CADERNO_CONTENT = {
    "pt": "Torta capixaba",
    "cat": "Salgados",
    "origin": "Brasil — Espírito Santo",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "30 min de preparo",
    "cook": "45 min de cozimento",
    "servings": "6 porções",
@@ -1256,7 +1256,7 @@ window.CADERNO_CONTENT = {
     "Quando o arroz estiver quase al dente (cerca de 15 minutos), junte os cogumelos e cozinhe até ficar cremoso.",
     "Desligue, incorpore a manteiga gelada e o parmesão, ajuste sal e pimenta e sirva com salsinha."
    ],
-   "history": "Risoto de cogumelos tem origem em Itália — Piemonte. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Risoto de cogumelos tem origem na Itália — Piemonte. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "file-ao-molho-madeira",
@@ -1285,7 +1285,7 @@ window.CADERNO_CONTENT = {
     "Acrescente o caldo e cozinhe até o molho encorpar levemente; ajuste sal e pimenta.",
     "Desligue, misture o restante da manteiga e sirva o molho sobre os medalhões."
    ],
-   "history": "Filé ao molho madeira tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Filé ao molho madeira tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "salmao-grelhado-com-ervas",
@@ -1335,7 +1335,7 @@ window.CADERNO_CONTENT = {
     "Segure cada morango pelo cabinho, mergulhe no chocolate até 2/3 e deixe escorrer o excesso.",
     "Coloque sobre papel-manteiga e leve à geladeira por 15 minutos, até firmar."
    ],
-   "history": "Morango com chocolate tem origem em Brasil — Dia dos Namorados. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Morango com chocolate tem origem no Brasil — Dia dos Namorados. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "petit-gateau",
@@ -1372,7 +1372,7 @@ window.CADERNO_CONTENT = {
    "pt": "Tiramisù: sobremesa de mascarpone e café",
    "cat": "Doces",
    "origin": "Itália — Vêneto",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "30 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "8 porções",
@@ -1462,7 +1462,7 @@ window.CADERNO_CONTENT = {
    "pt": "Purê de batata com couve irlandês",
    "cat": "Acompanhamentos",
    "origin": "Irlanda",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "20 min de preparo",
    "cook": "25 min de cozimento",
    "servings": "6 porções",
@@ -1540,7 +1540,7 @@ window.CADERNO_CONTENT = {
    "pt": "Salsichão alemão com chucrute",
    "cat": "Salgados",
    "origin": "Alemanha — Oktoberfest",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "20 min de cozimento",
    "servings": "4 porções",
@@ -1597,7 +1597,7 @@ window.CADERNO_CONTENT = {
    "pt": "Folhado de maçã austríaco",
    "cat": "Doces",
    "origin": "Áustria",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "25 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "8 porções",
@@ -1672,7 +1672,7 @@ window.CADERNO_CONTENT = {
     "Despeje o restante da água em fio, em movimentos circulares, sem mexer o pó.",
     "Sirva na hora, adoçando a gosto."
    ],
-   "history": "Café coado perfeito tem origem em Brasil — Minas Gerais. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Café coado perfeito tem origem no Brasil — Minas Gerais. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "bolo-de-cafe-com-nozes",
@@ -1701,7 +1701,7 @@ window.CADERNO_CONTENT = {
     "Despeje na forma e asse por 35 a 40 minutos, até o palito sair limpo.",
     "Espere 10 minutos, desenforme e sirva."
    ],
-   "history": "Bolo de café com nozes tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Bolo de café com nozes tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "pao-de-queijo",
@@ -1728,7 +1728,7 @@ window.CADERNO_CONTENT = {
     "Enrole bolinhas com as mãos untadas com óleo e coloque numa assadeira com espaço entre elas.",
     "Asse em forno preaquecido a 200 °C por 25 a 30 minutos, até estufarem e dourarem. Sirva quente."
    ],
-   "history": "Pão de queijo tem origem em Brasil — Minas Gerais. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Pão de queijo tem origem no Brasil — Minas Gerais. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "tutu-de-feijao",
@@ -1755,7 +1755,7 @@ window.CADERNO_CONTENT = {
     "Ajuste sal e pimenta e finalize com cheiro-verde.",
     "Sirva com arroz, couve refogada, ovo frito e torresmo, do jeito mineiro."
    ],
-   "history": "Tutu de feijão tem origem em Brasil — Minas Gerais. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Tutu de feijão tem origem no Brasil — Minas Gerais. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "frango-com-quiabo",
@@ -1785,7 +1785,7 @@ window.CADERNO_CONTENT = {
     "Enquanto isso, refogue o quiabo numa frigideira bem quente com um fio de óleo por 5 minutos, sem mexer muito, para não babar.",
     "Junte o quiabo ao frango, cozinhe mais 5 minutos, finalize com cheiro-verde e sirva com angu ou arroz."
    ],
-   "history": "Frango com quiabo tem origem em Brasil — Minas Gerais. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Frango com quiabo tem origem no Brasil — Minas Gerais. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "arroz-carreteiro",
@@ -1813,7 +1813,7 @@ window.CADERNO_CONTENT = {
     "Coloque a água quente e sal com cuidado (o charque já é salgado), tampe e cozinhe em fogo baixo por cerca de 15 minutos.",
     "Descanse tampado por 10 minutos, solte com um garfo e finalize com cheiro-verde."
    ],
-   "history": "Arroz carreteiro tem origem em Brasil — Rio Grande do Sul. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Arroz carreteiro tem origem no Brasil — Rio Grande do Sul. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "galinhada-caipira",
@@ -1843,7 +1843,7 @@ window.CADERNO_CONTENT = {
     "Junte o arroz, os pequis (se usar) e o restante da água, tampe e cozinhe em fogo baixo por 15 minutos, até o arroz ficar macio.",
     "Descanse 10 minutos, finalize com cheiro-verde e avise: pequi se rói, nunca se morde o caroço, que tem espinhos."
    ],
-   "history": "Galinhada caipira tem origem em Brasil — Goiás. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Galinhada caipira tem origem no Brasil — Goiás. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "churrasco-gaucho",
@@ -1851,9 +1851,9 @@ window.CADERNO_CONTENT = {
    "pt": "Churrasco gaúcho",
    "cat": "Salgados",
    "origin": "Brasil — Rio Grande do Sul",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
-   "cook": "40 min de cozimento",
+   "cook": "2 a 3 h de cozimento (costela grossa)",
    "servings": "4 porções",
    "ingredients": [
     "1 kg de carne para churrasco (costela, picanha, fraldinha ou linguiça)",
@@ -1866,7 +1866,7 @@ window.CADERNO_CONTENT = {
     "Retire, bata o excesso de sal, deixe descansar 5 minutos e fatie contra as fibras.",
     "Sirva com farofa, vinagrete e pão de alho, se quiser."
    ],
-   "history": "Churrasco gaúcho tem origem em Brasil — Rio Grande do Sul. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Churrasco gaúcho tem origem no Brasil — Rio Grande do Sul. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "frango-assado-de-domingo",
@@ -1895,7 +1895,7 @@ window.CADERNO_CONTENT = {
     "Retire o papel e asse mais 30 minutos, regando com o caldo, até dourar bem e o suco sair claro ao espetar a coxa.",
     "Deixe descansar 10 minutos antes de trinchar."
    ],
-   "history": "Frango assado de domingo tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Frango assado de domingo tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "lasanha-de-frango",
@@ -1929,7 +1929,7 @@ window.CADERNO_CONTENT = {
     "Num refratário, monte camadas de molho do recheio, massa, molho branco e muçarela, repetindo até acabar e terminando com molho branco e parmesão.",
     "Asse em forno preaquecido a 200 °C por 25 a 30 minutos, até borbulhar e gratinar. Descanse 10 minutos antes de cortar."
    ],
-   "history": "Lasanha de frango tem origem em Itália — adaptada no Brasil. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Lasanha de frango tem origem na Itália — adaptada no Brasil. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "bolo-de-laranja-da-vovo",
@@ -1958,7 +1958,7 @@ window.CADERNO_CONTENT = {
     "Despeje na forma e asse por 35 a 40 minutos, até o palito sair limpo.",
     "Espere 10 minutos, desenforme e sirva."
    ],
-   "history": "Bolo de laranja da vovó tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Bolo de laranja da vovó tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "pudim-de-leite-condensado",
@@ -1966,7 +1966,7 @@ window.CADERNO_CONTENT = {
    "pt": "Pudim de leite condensado",
    "cat": "Doces",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "60 min de cozimento",
    "servings": "8 porções",
@@ -1983,7 +1983,7 @@ window.CADERNO_CONTENT = {
     "Despeje na forma caramelizada, cubra com papel-alumínio e asse em banho-maria a 180 °C por cerca de 1 hora.",
     "Espere esfriar, leve à geladeira por 4 horas e desenforme passando uma faca nas bordas."
    ],
-   "history": "Pudim de leite condensado tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Pudim de leite condensado tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "macarrao-da-vovo-com-molho-de-tomate",
@@ -2013,7 +2013,7 @@ window.CADERNO_CONTENT = {
     "Escorra a massa direto na panela do molho, com um pouco da água reservada, e misture por 1 minuto.",
     "Sirva com parmesão ralado."
    ],
-   "history": "Macarrão da vovó com molho de tomate tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Macarrão da vovó com molho de tomate tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "costela-assada-na-brasa",
@@ -2021,7 +2021,7 @@ window.CADERNO_CONTENT = {
    "pt": "Costela assada na brasa",
    "cat": "Salgados",
    "origin": "Brasil — Dia dos Pais",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "3 h 30 min de cozimento",
    "servings": "6 porções",
@@ -2035,7 +2035,7 @@ window.CADERNO_CONTENT = {
     "Abra o papel, volte para a brasa ou suba o forno para 220 °C e doure por 20 a 30 minutos.",
     "Bata o excesso de sal, deixe descansar 10 minutos e fatie entre os ossos."
    ],
-   "history": "Costela assada na brasa tem origem em Brasil — Dia dos Pais. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Costela assada na brasa tem origem no Brasil — Dia dos Pais. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "picanha-na-grelha",
@@ -2043,7 +2043,7 @@ window.CADERNO_CONTENT = {
    "pt": "Picanha na grelha",
    "cat": "Salgados",
    "origin": "Brasil — Dia dos Pais",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "4 porções",
@@ -2057,7 +2057,7 @@ window.CADERNO_CONTENT = {
     "Grelhe em brasa forte ou frigideira bem quente por 4 a 6 minutos de cada lado, conforme o ponto.",
     "Bata o excesso de sal, deixe descansar 5 minutos e fatie contra as fibras."
    ],
-   "history": "Picanha na grelha tem origem em Brasil — Dia dos Pais. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Picanha na grelha tem origem no Brasil — Dia dos Pais. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "bolo-de-fuba-cremoso",
@@ -2087,7 +2087,7 @@ window.CADERNO_CONTENT = {
     "Despeje na forma (a massa fica bem líquida, é assim mesmo) e asse por 40 a 50 minutos, até dourar por cima e firmar nas bordas.",
     "Espere amornar antes de cortar: o meio fica cremoso, como um pudim."
    ],
-   "history": "Bolo de fubá cremoso tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Bolo de fubá cremoso tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "canja-de-galinha",
@@ -2116,7 +2116,7 @@ window.CADERNO_CONTENT = {
     "Volte a carne ao caldo, junte arroz e cenoura e cozinhe por 15 minutos, até o arroz ficar macio.",
     "Ajuste sal e pimenta e sirva com cheiro-verde."
    ],
-   "history": "Canja de galinha tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Canja de galinha tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "hamburguer-artesanal",
@@ -2200,7 +2200,7 @@ window.CADERNO_CONTENT = {
     "Asse por 10 a 15 minutos, até a borda dourar e o queijo borbulhar.",
     "Finalize com manjericão fresco e um fio de azeite e sirva imediatamente."
    ],
-   "history": "Pizza margherita tem origem em Itália — Nápoles. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Pizza margherita tem origem na Itália — Nápoles. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "pizza-calabresa",
@@ -2227,7 +2227,7 @@ window.CADERNO_CONTENT = {
     "Asse por 10 a 15 minutos, até a borda dourar e a calabresa ficar crocante nas bordas.",
     "Finalize com orégano e um fio de azeite e sirva imediatamente."
    ],
-   "history": "Pizza calabresa tem origem em Brasil — São Paulo. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Pizza calabresa tem origem no Brasil — São Paulo. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "pizza-portuguesa",
@@ -2257,7 +2257,7 @@ window.CADERNO_CONTENT = {
     "Asse por 10 a 15 minutos, até a borda dourar e o queijo borbulhar.",
     "Distribua os ovos cozidos por cima, finalize com orégano e azeite e sirva."
    ],
-   "history": "Pizza portuguesa tem origem em Brasil — São Paulo. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Pizza portuguesa tem origem no Brasil — São Paulo. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "pizza-quatro-queijos",
@@ -2285,7 +2285,7 @@ window.CADERNO_CONTENT = {
     "Asse por 10 a 15 minutos, até os queijos derreterem e borbulharem.",
     "Finalize com orégano e um fio de azeite e sirva imediatamente."
    ],
-   "history": "Pizza quatro queijos tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Pizza quatro queijos tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "chocolate-quente-cremoso",
@@ -2392,7 +2392,7 @@ window.CADERNO_CONTENT = {
     "Volte ao congelador por pelo menos 6 horas.",
     "Retire 10 minutos antes de servir para ficar cremoso."
    ],
-   "history": "Sorvete de creme tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Sorvete de creme tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "sorvete-de-chocolate",
@@ -2418,7 +2418,7 @@ window.CADERNO_CONTENT = {
     "Leve ao congelador por 2 horas, retire e bata de novo para quebrar os cristais de gelo.",
     "Volte ao congelador por pelo menos 6 horas e retire 10 minutos antes de servir."
    ],
-   "history": "Sorvete de chocolate tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Sorvete de chocolate tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "pao-frances-caseiro",
@@ -2445,7 +2445,7 @@ window.CADERNO_CONTENT = {
     "Divida em 8 partes, modele pãezinhos alongados com uma dobra no meio e deixe crescer mais 30 minutos.",
     "Asse em forno preaquecido a 220 °C por 18 a 20 minutos, com uma assadeira de água quente no fundo do forno para fazer vapor, até dourar e ficar crocante."
    ],
-   "history": "Pão francês caseiro tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Pão francês caseiro tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "pao-caseiro-de-leite",
@@ -2474,7 +2474,7 @@ window.CADERNO_CONTENT = {
     "Modele o pão, coloque numa forma de bolo inglês untada e deixe crescer mais 40 minutos.",
     "Pincele a gema e asse em forno preaquecido a 180 °C por 30 a 35 minutos, até dourar."
    ],
-   "history": "Pão caseiro de leite tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Pão caseiro de leite tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "macarrao-a-bolonhesa",
@@ -2505,7 +2505,7 @@ window.CADERNO_CONTENT = {
     "Cozinhe a massa em água bem salgada até ficar al dente e reserve 1 xícara da água do cozimento.",
     "Escorra a massa direto na panela do molho, com um pouco da água reservada, misture por 1 minuto e sirva com parmesão."
    ],
-   "history": "Macarrão à bolonhesa tem origem em Itália — Bolonha. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Macarrão à bolonhesa tem origem na Itália — Bolonha. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "lasanha-a-bolonhesa",
@@ -2539,7 +2539,7 @@ window.CADERNO_CONTENT = {
     "Num refratário, monte camadas de molho do recheio, massa, molho branco e muçarela, repetindo até acabar e terminando com molho branco e parmesão.",
     "Asse em forno preaquecido a 200 °C por 25 a 30 minutos, até borbulhar e gratinar. Descanse 10 minutos antes de cortar."
    ],
-   "history": "Lasanha à bolonhesa tem origem em Itália — Bolonha. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Lasanha à bolonhesa tem origem na Itália — Bolonha. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "nhoque-de-batata",
@@ -2565,7 +2565,7 @@ window.CADERNO_CONTENT = {
     "Cozinhe em água fervente com sal, em levas: quando os nhoques boiarem, retire com uma escumadeira.",
     "Aqueça o molho de tomate, envolva os nhoques e sirva com parmesão."
    ],
-   "history": "Nhoque de batata tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Nhoque de batata tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "espaguete-alho-e-oleo",
@@ -2591,7 +2591,7 @@ window.CADERNO_CONTENT = {
     "Escorra a massa direto na frigideira do alho, com um pouco da água reservada, e misture por 1 minuto para brilhar.",
     "Finalize com salsinha e sirva na hora."
    ],
-   "history": "Espaguete alho e óleo tem origem em Itália — Nápoles. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Espaguete alho e óleo tem origem na Itália — Nápoles. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "canjica",
@@ -2646,7 +2646,7 @@ window.CADERNO_CONTENT = {
     "Faça copinhos com as palhas, encha com a massa, junte um cubinho de queijo se quiser, dobre e amarre com tiras da própria palha.",
     "Cozinhe em água fervente por 40 minutos, até firmar. Escorra e sirva morna."
    ],
-   "history": "Pamonha tem origem em Brasil — Goiás. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Pamonha tem origem no Brasil — Goiás. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "curau-de-milho",
@@ -2672,7 +2672,7 @@ window.CADERNO_CONTENT = {
     "Cozinhe em fogo médio mexendo sempre por 15 a 20 minutos, até engrossar como um mingau grosso.",
     "Despeje numa travessa, deixe esfriar e polvilhe canela. Sirva morno ou gelado."
    ],
-   "history": "Curau de milho tem origem em Brasil — Festa Junina. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Curau de milho tem origem no Brasil — Festa Junina. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "bolo-de-milho-verde",
@@ -2702,7 +2702,7 @@ window.CADERNO_CONTENT = {
     "Despeje na forma e asse por 35 a 40 minutos, até dourar e o palito sair limpo.",
     "Espere 10 minutos, desenforme e sirva."
    ],
-   "history": "Bolo de milho verde tem origem em Brasil — Festa Junina. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Bolo de milho verde tem origem no Brasil — Festa Junina. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "bolo-de-fuba-com-goiabada",
@@ -2732,7 +2732,7 @@ window.CADERNO_CONTENT = {
     "Despeje metade da massa na forma, distribua os cubinhos de goiabada e cubra com o restante da massa.",
     "Asse por 35 a 40 minutos, até o palito sair limpo."
    ],
-   "history": "Bolo de fubá com goiabada tem origem em Brasil — Festa Junina. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Bolo de fubá com goiabada tem origem no Brasil — Festa Junina. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "pe-de-moleque",
@@ -2740,7 +2740,7 @@ window.CADERNO_CONTENT = {
    "pt": "Pé de moleque",
    "cat": "Doces",
    "origin": "Brasil — Festa Junina",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "10 min de preparo",
    "cook": "20 min de cozimento",
    "servings": "8 porções",
@@ -2758,7 +2758,7 @@ window.CADERNO_CONTENT = {
     "Despeje sobre uma assadeira untada, alise rápido e, ainda morno, corte em pedaços.",
     "Deixe esfriar completamente antes de guardar em pote fechado."
    ],
-   "history": "Pé de moleque tem origem em Brasil — Festa Junina. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Pé de moleque tem origem no Brasil — Festa Junina. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "pacoca",
@@ -2766,7 +2766,7 @@ window.CADERNO_CONTENT = {
    "pt": "Paçoca",
    "cat": "Doces",
    "origin": "Brasil — Festa Junina",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "10 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "8 porções",
@@ -2782,7 +2782,7 @@ window.CADERNO_CONTENT = {
     "Aperte a mistura em forminhas ou num aro, socando bem para compactar, e desenforme.",
     "Guarde em pote fechado, longe da umidade."
    ],
-   "history": "Paçoca tem origem em Brasil — Festa Junina. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Paçoca tem origem no Brasil — Festa Junina. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "maca-do-amor",
@@ -2790,7 +2790,7 @@ window.CADERNO_CONTENT = {
    "pt": "Maçã do amor",
    "cat": "Doces",
    "origin": "Brasil — Festa Junina",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "20 min de cozimento",
    "servings": "8 porções",
@@ -2808,7 +2808,7 @@ window.CADERNO_CONTENT = {
     "Desligue o fogo e mergulhe cada maçã na calda, girando para cobrir toda a superfície. Deixe escorrer o excesso.",
     "Coloque sobre o papel-manteiga untado e deixe esfriar completamente até a calda endurecer. Cuidado: a calda é muito quente."
    ],
-   "history": "Maçã do amor tem origem em Brasil — Festa Junina. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Maçã do amor tem origem no Brasil — Festa Junina. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "quentao",
@@ -2816,7 +2816,7 @@ window.CADERNO_CONTENT = {
    "pt": "Quentão",
    "cat": "Outros",
    "origin": "Brasil — Festa Junina",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "6 porções",
@@ -2836,7 +2836,7 @@ window.CADERNO_CONTENT = {
     "Ferva por 10 minutos para perfumar.",
     "Acrescente a cachaça, aqueça sem deixar ferver forte e sirva bem quente em xícaras."
    ],
-   "history": "Quentão tem origem em Brasil — Festa Junina. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Quentão tem origem no Brasil — Festa Junina. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "caldo-verde",
@@ -2894,7 +2894,7 @@ window.CADERNO_CONTENT = {
     "Acrescente o açúcar e cozinhe mais 10 minutos, até ficar cremoso. Ele engrossa mais ao esfriar.",
     "Retire canela e cravos, coloque numa travessa e polvilhe canela em pó."
    ],
-   "history": "Arroz-doce tem origem em Brasil — Festa Junina. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Arroz-doce tem origem no Brasil — Festa Junina. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "cocada-cremosa",
@@ -2902,7 +2902,7 @@ window.CADERNO_CONTENT = {
    "pt": "Cocada cremosa",
    "cat": "Doces",
    "origin": "Brasil — Nordeste",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "20 min de cozimento",
    "servings": "8 porções",
@@ -2919,7 +2919,7 @@ window.CADERNO_CONTENT = {
     "Despeje numa travessa untada ou faça colheradas sobre papel-manteiga.",
     "Deixe esfriar e firmar antes de servir."
    ],
-   "history": "Cocada cremosa tem origem em Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Cocada cremosa tem origem no Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "queijadinha",
@@ -2927,7 +2927,7 @@ window.CADERNO_CONTENT = {
    "pt": "Queijadinha",
    "cat": "Doces",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "20 min de preparo",
    "cook": "25 min de cozimento",
    "servings": "12 porções",
@@ -2947,7 +2947,7 @@ window.CADERNO_CONTENT = {
     "Asse por 20 a 25 minutos, até dourar por cima.",
     "Espere amornar para desenformar."
    ],
-   "history": "Queijadinha tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Queijadinha tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "cuscuz-nordestino-com-leite-de-coco",
@@ -2973,7 +2973,7 @@ window.CADERNO_CONTENT = {
     "Desenforme, regue com o leite de coco quente e passe a manteiga por cima.",
     "Sirva com queijo derretendo, se quiser."
    ],
-   "history": "Cuscuz nordestino com leite de coco tem origem em Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Cuscuz nordestino com leite de coco tem origem no Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "milho-cozido",
@@ -2996,7 +2996,7 @@ window.CADERNO_CONTENT = {
     "Cozinhe por 20 a 25 minutos depois que ferver, até os grãos ficarem macios.",
     "Escorra e sirva quente, com manteiga passando por cima."
    ],
-   "history": "Milho cozido tem origem em Brasil — Festa Junina. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Milho cozido tem origem no Brasil — Festa Junina. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "pipoca-caramelizada",
@@ -3004,7 +3004,7 @@ window.CADERNO_CONTENT = {
    "pt": "Pipoca caramelizada",
    "cat": "Doces",
    "origin": "Brasil — Festa Junina",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "10 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "4 porções",
@@ -3022,7 +3022,7 @@ window.CADERNO_CONTENT = {
     "Desligue, misture bicarbonato e sal (vai espumar) e despeje sobre a pipoca, mexendo rápido para envolver.",
     "Espalhe sobre uma assadeira para esfriar e solte os pedaços com as mãos."
    ],
-   "history": "Pipoca caramelizada tem origem em Brasil — Festa Junina. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Pipoca caramelizada tem origem no Brasil — Festa Junina. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "bolo-de-aipim",
@@ -3049,7 +3049,7 @@ window.CADERNO_CONTENT = {
     "Despeje na forma e asse por 45 a 55 minutos, até dourar por cima e firmar. O palito pode sair levemente úmido.",
     "Espere amornar bem antes de cortar, para firmar."
    ],
-   "history": "Bolo de aipim tem origem em Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Bolo de aipim tem origem no Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "bolo-de-aniversario-de-chocolate",
@@ -3082,7 +3082,7 @@ window.CADERNO_CONTENT = {
     "Para o brigadeiro mole, cozinhe leite condensado, chocolate em pó e manteiga mexendo até engrossar levemente e misture o creme de leite.",
     "Recheie o bolo com metade do brigadeiro, cubra com o restante e decore com granulado."
    ],
-   "history": "Bolo de aniversário de chocolate tem origem em Brasil — Dia das Crianças. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Bolo de aniversário de chocolate tem origem no Brasil — Dia das Crianças. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "cupcake-de-baunilha-com-confeitos",
@@ -3090,7 +3090,7 @@ window.CADERNO_CONTENT = {
    "pt": "Bolinho de baunilha com confeitos",
    "cat": "Doces",
    "origin": "Estados Unidos",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "20 min de preparo",
    "cook": "20 min de cozimento",
    "servings": "12 porções",
@@ -3139,7 +3139,7 @@ window.CADERNO_CONTENT = {
     "Asse por 8 a 10 minutos, até a borda dourar e o queijo borbulhar.",
     "Finalize com orégano e um fio de azeite."
    ],
-   "history": "Mini pizza de muçarela tem origem em Brasil — Dia das Crianças. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Mini pizza de muçarela tem origem no Brasil — Dia das Crianças. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "nuggets-caseiros-de-frango",
@@ -3168,7 +3168,7 @@ window.CADERNO_CONTENT = {
     "Passe na farinha de trigo, depois no ovo batido e por fim na panko, apertando bem.",
     "Frite em óleo quente a 180 °C por 3 a 4 minutos de cada lado, até dourar e cozinhar por dentro. Escorra em papel-toalha."
    ],
-   "history": "Nuggets caseiros de frango tem origem em Brasil — Dia das Crianças. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Nuggets caseiros de frango tem origem no Brasil — Dia das Crianças. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "bolo-de-nossa-senhora-aparecida",
@@ -3229,7 +3229,7 @@ window.CADERNO_CONTENT = {
     "Cozinhe a polenta em fogo baixo por 20 minutos, mexendo, e finalize com manteiga e queijo.",
     "Sirva o frango com o molho sobre a polenta mole, com cheiro-verde."
    ],
-   "history": "Frango caipira com polenta tem origem em Brasil — interior de São Paulo. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Frango caipira com polenta tem origem no Brasil — interior de São Paulo. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "bolo-de-abobora-com-especiarias",
@@ -3296,7 +3296,7 @@ window.CADERNO_CONTENT = {
    "pt": "Maçã caramelada",
    "cat": "Doces",
    "origin": "Estados Unidos — Halloween",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "20 min de cozimento",
    "servings": "8 porções",
@@ -3354,7 +3354,7 @@ window.CADERNO_CONTENT = {
    "pt": "Biscoitos amanteigados",
    "cat": "Doces",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "25 min de preparo (+ geladeira)",
    "cook": "15 min de cozimento",
    "servings": "24 porções",
@@ -3373,7 +3373,7 @@ window.CADERNO_CONTENT = {
     "Coloque numa assadeira e asse em forno preaquecido a 180 °C por 12 a 15 minutos, até dourar levemente nas bordas.",
     "Esfrie sobre uma grade: eles firmam ao esfriar."
    ],
-   "history": "Biscoitos amanteigados tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Biscoitos amanteigados tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "bolo-de-cenoura-com-especiarias",
@@ -3436,7 +3436,7 @@ window.CADERNO_CONTENT = {
     "Junte tudo ao feijão com água quente e cozinhe em fogo baixo por 40 a 50 minutos, até as carnes ficarem macias e o caldo engrossar.",
     "Prove o sal só no fim e sirva com arroz, couve, farofa e laranja."
    ],
-   "history": "Feijoada de feriado tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Feijoada de feriado tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "vatapa-de-frango",
@@ -3467,7 +3467,7 @@ window.CADERNO_CONTENT = {
     "Junte o frango desfiado e o dendê e cozinhe mais 5 minutos, até o creme soltar do fundo.",
     "Ajuste sal e pimenta, finalize com coentro e sirva com arroz branco."
    ],
-   "history": "Vatapá de frango tem origem em Brasil — Bahia. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Vatapá de frango tem origem no Brasil — Bahia. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "acaraje-com-vatapa-e-caruru",
@@ -3475,7 +3475,7 @@ window.CADERNO_CONTENT = {
    "pt": "Acarajé com vatapá e caruru",
    "cat": "Salgados",
    "origin": "Brasil — Bahia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "60 min de preparo (+ molho)",
    "cook": "20 min de cozimento",
    "servings": "6 porções",
@@ -3497,7 +3497,7 @@ window.CADERNO_CONTENT = {
     "Aqueça o dendê numa panela funda e frite colheradas da massa por 4 a 5 minutos, virando, até dourar bem.",
     "Escorra, abra cada acarajé ao meio e recheie com vatapá, caruru, vinagrete, camarão seco e pimenta a gosto."
    ],
-   "history": "Acarajé com vatapá e caruru tem origem em Brasil — Bahia. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Acarajé com vatapá e caruru tem origem no Brasil — Bahia. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "moqueca-de-peixe-com-pirao",
@@ -3530,7 +3530,7 @@ window.CADERNO_CONTENT = {
     "Para o pirão, dissolva a farinha de mandioca em 1 xícara de água fria e junte ao caldo da moqueca fervendo, mexendo sempre até engrossar como um mingau.",
     "Ajuste o sal, finalize a moqueca com coentro e sirva com o pirão e arroz branco."
    ],
-   "history": "Moqueca de peixe com pirão tem origem em Brasil — Bahia. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Moqueca de peixe com pirão tem origem no Brasil — Bahia. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "arroz-de-hauca",
@@ -3566,7 +3566,7 @@ window.CADERNO_CONTENT = {
    "pt": "Caipirinha clássica",
    "cat": "Outros",
    "origin": "Brasil — São Paulo",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "5 min de preparo",
    "cook": "sem cozimento",
    "servings": "1 porção",
@@ -3590,7 +3590,7 @@ window.CADERNO_CONTENT = {
    "pt": "Caipirinha de maracujá",
    "cat": "Outros",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "5 min de preparo",
    "cook": "sem cozimento",
    "servings": "1 porção",
@@ -3634,7 +3634,7 @@ window.CADERNO_CONTENT = {
     "Acrescente louro e água quente, tampe e cozinhe em fogo baixo por 35 a 40 minutos, até o frango ficar macio.",
     "Ajuste o sal e finalize com cheiro-verde."
    ],
-   "history": "Frango na cachaça tem origem em Brasil — Minas Gerais. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Frango na cachaça tem origem no Brasil — Minas Gerais. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "brigadeiro-de-caipirinha",
@@ -3661,7 +3661,7 @@ window.CADERNO_CONTENT = {
     "Despeje em prato untado e deixe esfriar completamente.",
     "Enrole bolinhas com as mãos untadas, passe no açúcar cristal e coloque nas forminhas. Contém álcool: só para adultos."
    ],
-   "history": "Brigadeiro de caipirinha tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Brigadeiro de caipirinha tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "baiao-de-dois",
@@ -3690,7 +3690,7 @@ window.CADERNO_CONTENT = {
     "Misture o feijão cozido com um pouco do caldo e cozinhe mais 5 minutos, até o arroz ficar macio.",
     "Desligue, misture os cubos de queijo coalho e o coentro e descanse tampado por 5 minutos, até o queijo amolecer."
    ],
-   "history": "Baião de dois tem origem em Brasil — Ceará. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Baião de dois tem origem no Brasil — Ceará. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "escondidinho-de-carne-seca",
@@ -3720,7 +3720,7 @@ window.CADERNO_CONTENT = {
     "Num refratário untado, faça uma camada de purê, espalhe o recheio e cubra com o restante do purê.",
     "Cubra com o queijo e leve ao forno a 200 °C por 20 minutos, até gratinar. Descanse 5 minutos antes de servir."
    ],
-   "history": "Escondidinho de carne-seca tem origem em Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Escondidinho de carne-seca tem origem no Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "risoto-de-cogumelos-porcini",
@@ -3754,7 +3754,7 @@ window.CADERNO_CONTENT = {
     "Finalize com salsinha por cima.",
     "Acerte sal e pimenta, desligue o fogo e misture a manteiga gelada e o parmesão (se a receita usar), mexendo bem para ficar cremoso. Descanse 2 minutos e sirva na hora."
    ],
-   "history": "Risoto de cogumelos porcini tem origem em Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Risoto de cogumelos porcini tem origem na Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "risoto-de-camarao-e-limao-siciliano",
@@ -3789,7 +3789,7 @@ window.CADERNO_CONTENT = {
     "Misture as raspas e o suco do limão-siciliano e a salsinha.",
     "Acerte sal e pimenta, desligue o fogo e misture a manteiga gelada e o parmesão (se a receita usar), mexendo bem para ficar cremoso. Descanse 2 minutos e sirva na hora."
    ],
-   "history": "Risoto de camarão e limão siciliano tem origem em Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Risoto de camarão e limão siciliano tem origem na Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "risoto-de-abobora-cabotia",
@@ -3823,7 +3823,7 @@ window.CADERNO_CONTENT = {
     "Finalize com sálvia ou salsinha por cima.",
     "Acerte sal e pimenta, desligue o fogo e misture a manteiga gelada e o parmesão (se a receita usar), mexendo bem para ficar cremoso. Descanse 2 minutos e sirva na hora."
    ],
-   "history": "Risoto de abóbora cabotiá tem origem em Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Risoto de abóbora cabotiá tem origem na Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "risoto-de-aspargos",
@@ -3856,7 +3856,7 @@ window.CADERNO_CONTENT = {
     "Junte as pontas de aspargo e cozinhe só mais 3 minutos.",
     "Acerte sal e pimenta, desligue o fogo e misture a manteiga gelada e o parmesão (se a receita usar), mexendo bem para ficar cremoso. Descanse 2 minutos e sirva na hora."
    ],
-   "history": "Risoto de aspargos tem origem em Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Risoto de aspargos tem origem na Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "risoto-de-ervilha-e-hortela",
@@ -3890,7 +3890,7 @@ window.CADERNO_CONTENT = {
     "Misture a hortelã picada fora do fogo, junto com a manteiga.",
     "Acerte sal e pimenta, desligue o fogo e misture a manteiga gelada e o parmesão (se a receita usar), mexendo bem para ficar cremoso. Descanse 2 minutos e sirva na hora."
    ],
-   "history": "Risoto de ervilha e hortelã tem origem em Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Risoto de ervilha e hortelã tem origem na Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "risoto-de-linguica-e-vinho-tinto",
@@ -3925,7 +3925,7 @@ window.CADERNO_CONTENT = {
     "Misture a linguiça dourada nos últimos 2 minutos, só para aquecer, e finalize com salsinha.",
     "Acerte sal e pimenta, desligue o fogo e misture a manteiga gelada e o parmesão (se a receita usar), mexendo bem para ficar cremoso. Descanse 2 minutos e sirva na hora."
    ],
-   "history": "Risoto de linguiça e vinho tinto tem origem em Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Risoto de linguiça e vinho tinto tem origem na Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "risoto-de-queijo-gorgonzola-e-nozes",
@@ -3957,7 +3957,7 @@ window.CADERNO_CONTENT = {
     "Misture o gorgonzola até derreter e sirva com as nozes tostadas por cima.",
     "Acerte sal e pimenta, desligue o fogo e misture a manteiga gelada, mexendo bem para ficar cremoso. Descanse 2 minutos e sirva na hora."
    ],
-   "history": "Risoto de queijo gorgonzola e nozes tem origem em Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Risoto de queijo gorgonzola e nozes tem origem na Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "risoto-de-tomate-e-manjericao",
@@ -3991,7 +3991,7 @@ window.CADERNO_CONTENT = {
     "Misture as folhas de manjericão fora do fogo, junto com a manteiga.",
     "Acerte sal e pimenta, desligue o fogo e misture a manteiga gelada e o parmesão (se a receita usar), mexendo bem para ficar cremoso. Descanse 2 minutos e sirva na hora."
    ],
-   "history": "Risoto de tomate e manjericão tem origem em Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Risoto de tomate e manjericão tem origem na Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "risoto-de-frango-e-acafrao",
@@ -4027,7 +4027,7 @@ window.CADERNO_CONTENT = {
     "Misture o frango dourado nos últimos 3 minutos, só para terminar de cozinhar e aquecer, e finalize com salsinha.",
     "Acerte sal e pimenta, desligue o fogo e misture a manteiga gelada e o parmesão (se a receita usar), mexendo bem para ficar cremoso. Descanse 2 minutos e sirva na hora."
    ],
-   "history": "Risoto de frango e açafrão tem origem em Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Risoto de frango e açafrão tem origem na Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "risoto-de-salmao-defumado",
@@ -4060,7 +4060,7 @@ window.CADERNO_CONTENT = {
     "Fora do fogo, misture as tiras de salmão defumado, as raspas de limão e o endro, só com o calor do risoto.",
     "Acerte sal (o salmão já é salgado) e pimenta, desligue o fogo e misture a manteiga gelada, mexendo bem para ficar cremoso. Descanse 2 minutos e sirva na hora."
    ],
-   "history": "Risoto de salmão defumado tem origem em Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Risoto de salmão defumado tem origem na Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "risoto-de-espinafre-e-ricota",
@@ -4095,7 +4095,7 @@ window.CADERNO_CONTENT = {
     "Misture a ricota esfarelada e a noz-moscada fora do fogo.",
     "Acerte sal e pimenta, desligue o fogo e misture a manteiga gelada e o parmesão (se a receita usar), mexendo bem para ficar cremoso. Descanse 2 minutos e sirva na hora."
    ],
-   "history": "Risoto de espinafre e ricota tem origem em Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Risoto de espinafre e ricota tem origem na Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "risoto-de-beterraba-e-queijo-de-cabra",
@@ -4128,7 +4128,7 @@ window.CADERNO_CONTENT = {
     "Sirva com o queijo de cabra esfarelado por cima.",
     "Acerte sal e pimenta, desligue o fogo e misture a manteiga gelada, mexendo bem para ficar cremoso. Descanse 2 minutos e sirva na hora."
    ],
-   "history": "Risoto de beterraba e queijo de cabra tem origem em Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Risoto de beterraba e queijo de cabra tem origem na Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "risoto-de-milho-verde",
@@ -4162,7 +4162,7 @@ window.CADERNO_CONTENT = {
     "Finalize com cebolinha por cima.",
     "Acerte sal e pimenta, desligue o fogo e misture a manteiga gelada e o parmesão (se a receita usar), mexendo bem para ficar cremoso. Descanse 2 minutos e sirva na hora."
    ],
-   "history": "Risoto de milho verde tem origem em Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Risoto de milho verde tem origem na Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "risoto-de-alcachofra",
@@ -4197,7 +4197,7 @@ window.CADERNO_CONTENT = {
     "Misture o suco de limão e a salsinha fora do fogo.",
     "Acerte sal e pimenta, desligue o fogo e misture a manteiga gelada e o parmesão (se a receita usar), mexendo bem para ficar cremoso. Descanse 2 minutos e sirva na hora."
    ],
-   "history": "Risoto de alcachofra tem origem em Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Risoto de alcachofra tem origem na Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "risoto-de-peru-e-ervas",
@@ -4231,7 +4231,7 @@ window.CADERNO_CONTENT = {
     "Misture as ervas picadas fora do fogo, junto com a manteiga.",
     "Acerte sal e pimenta, desligue o fogo e misture a manteiga gelada e o parmesão (se a receita usar), mexendo bem para ficar cremoso. Descanse 2 minutos e sirva na hora."
    ],
-   "history": "Risoto de peru e ervas tem origem em Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Risoto de peru e ervas tem origem na Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "risoto-de-carne-seca-e-abobora",
@@ -4266,7 +4266,7 @@ window.CADERNO_CONTENT = {
     "Misture a carne-seca e os cubos de abóbora e cozinhe mais 3 minutos, até aquecer. Finalize com coentro.",
     "Acerte sal e pimenta, desligue o fogo e misture a manteiga gelada e o parmesão (se a receita usar), mexendo bem para ficar cremoso. Descanse 2 minutos e sirva na hora."
    ],
-   "history": "Risoto de carne-seca e abóbora tem origem em Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Risoto de carne-seca e abóbora tem origem na Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "risoto-de-palmito",
@@ -4300,7 +4300,7 @@ window.CADERNO_CONTENT = {
     "Junte o palmito e cozinhe só mais 3 minutos, até aquecer. Finalize com salsinha.",
     "Acerte sal e pimenta, desligue o fogo e misture a manteiga gelada e o parmesão (se a receita usar), mexendo bem para ficar cremoso. Descanse 2 minutos e sirva na hora."
    ],
-   "history": "Risoto de palmito tem origem em Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Risoto de palmito tem origem na Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "risoto-de-brocolis-e-parmesao",
@@ -4332,7 +4332,7 @@ window.CADERNO_CONTENT = {
     "Junte os floretes de brócolis e cozinhe mais 5 minutos, até ficarem macios e bem verdes.",
     "Acerte sal e pimenta, desligue o fogo e misture a manteiga gelada e o parmesão (se a receita usar), mexendo bem para ficar cremoso. Descanse 2 minutos e sirva na hora."
    ],
-   "history": "Risoto de brócolis e parmesão tem origem em Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Risoto de brócolis e parmesão tem origem na Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "risoto-de-limao-e-parmesao",
@@ -4365,7 +4365,7 @@ window.CADERNO_CONTENT = {
     "Misture as raspas e o suco de limão fora do fogo, junto com a manteiga e o parmesão.",
     "Acerte sal e pimenta, desligue o fogo e misture a manteiga gelada e o parmesão (se a receita usar), mexendo bem para ficar cremoso. Descanse 2 minutos e sirva na hora."
    ],
-   "history": "Risoto de limão e parmesão tem origem em Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Risoto de limão e parmesão tem origem na Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "risoto-de-frutos-do-mar",
@@ -4398,7 +4398,7 @@ window.CADERNO_CONTENT = {
     "Junte os frutos do mar com o suco e cozinhe só mais 3 minutos. Finalize com salsinha.",
     "Acerte sal e pimenta, desligue o fogo e misture a manteiga gelada, mexendo bem para ficar cremoso. Descanse 2 minutos e sirva na hora."
    ],
-   "history": "Risoto de frutos do mar tem origem em Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Risoto de frutos do mar tem origem na Itália — Lombardia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "espaguete-com-tomate-e-manjericao",
@@ -4426,7 +4426,7 @@ window.CADERNO_CONTENT = {
     "Escorra a massa direto na frigideira do molho, com um pouco da água reservada, e misture por 1 minuto.",
     "Desligue o fogo, junte o manjericão rasgado e sirva com parmesão."
    ],
-   "history": "Espaguete com tomate e manjericão tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Espaguete com tomate e manjericão tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "penne-com-alho-azeite-e-pimenta",
@@ -4453,7 +4453,7 @@ window.CADERNO_CONTENT = {
     "Escorra a massa na frigideira, adicione um pouco da água reservada e salteie por 1 minuto até brilhar.",
     "Finalize com salsinha e, se quiser, parmesão."
    ],
-   "history": "Penne com alho, azeite e pimenta tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Penne com alho, azeite e pimenta tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "fettuccine-com-cogumelos-e-creme",
@@ -4482,7 +4482,7 @@ window.CADERNO_CONTENT = {
     "Misture a massa ao molho com um pouco da água reservada e o parmesão, até ficar cremoso.",
     "Sirva com salsinha e pimenta-do-reino."
    ],
-   "history": "Fettuccine com cogumelos e creme tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Fettuccine com cogumelos e creme tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "fusilli-com-camarao-e-limao",
@@ -4510,7 +4510,7 @@ window.CADERNO_CONTENT = {
     "Junte as raspas e o suco de limão e um pouco da água da massa.",
     "Misture a massa na frigideira por 1 minuto, acerte o sal e finalize com salsinha."
    ],
-   "history": "Fusilli com camarão e limão tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Fusilli com camarão e limão tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "tagliatelle-com-atum-e-alcaparras",
@@ -4538,7 +4538,7 @@ window.CADERNO_CONTENT = {
     "Adicione o atum em lascas grandes e aqueça por 2 minutos, sem desmanchar.",
     "Misture a massa ao molho com um pouco da água reservada e finalize com salsinha."
    ],
-   "history": "Tagliatelle com atum e alcaparras tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Tagliatelle com atum e alcaparras tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "espaguete-com-espinafre-e-ricota",
@@ -4566,7 +4566,7 @@ window.CADERNO_CONTENT = {
     "Desligue o fogo e misture a ricota e as raspas de limão.",
     "Junte a massa com um pouco da água reservada, misture e sirva com parmesão."
    ],
-   "history": "Espaguete com espinafre e ricota tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Espaguete com espinafre e ricota tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "penne-com-berinjela-e-tomate",
@@ -4595,7 +4595,7 @@ window.CADERNO_CONTENT = {
     "Cozinhe o penne al dente, escorra e misture ao molho com a berinjela.",
     "Sirva com manjericão e ricota salata ou parmesão."
    ],
-   "history": "Penne com berinjela e tomate tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Penne com berinjela e tomate tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "fettuccine-com-linguica-e-erva-doce",
@@ -4624,7 +4624,7 @@ window.CADERNO_CONTENT = {
     "Misture a massa ao molho com um pouco da água reservada e o parmesão.",
     "Finalize com salsinha e pimenta."
    ],
-   "history": "Fettuccine com linguiça e erva-doce tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Fettuccine com linguiça e erva-doce tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "fusilli-com-frango-e-brocolis",
@@ -4653,7 +4653,7 @@ window.CADERNO_CONTENT = {
     "Escorra massa e brócolis (reserve 1 xícara da água) e misture tudo na frigideira com o frango.",
     "Finalize com raspas de limão e parmesão."
    ],
-   "history": "Fusilli com frango e brócolis tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Fusilli com frango e brócolis tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "tagliatelle-com-salmao-e-ervilhas",
@@ -4681,7 +4681,7 @@ window.CADERNO_CONTENT = {
     "Adicione o salmão e cozinhe por 3 a 4 minutos, só até ficar opaco, sem desmanchar.",
     "Misture a massa com um pouco da água reservada, as raspas de limão e o endro."
    ],
-   "history": "Tagliatelle com salmão e ervilhas tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Tagliatelle com salmão e ervilhas tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "espaguete-com-abobrinha-e-hortela",
@@ -4709,7 +4709,7 @@ window.CADERNO_CONTENT = {
     "Misture a massa na frigideira com um pouco da água reservada.",
     "Desligue o fogo e finalize com hortelã, raspas de limão e queijo."
    ],
-   "history": "Espaguete com abobrinha e hortelã tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Espaguete com abobrinha e hortelã tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "penne-com-pesto-de-manjericao",
@@ -4736,7 +4736,7 @@ window.CADERNO_CONTENT = {
     "Fora do fogo, misture a massa quente ao pesto com um pouco da água reservada, até envolver bem.",
     "Sirva na hora, com mais parmesão se quiser."
    ],
-   "history": "Penne com pesto de manjericão tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Penne com pesto de manjericão tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "fettuccine-com-pesto-de-rucula",
@@ -4764,7 +4764,7 @@ window.CADERNO_CONTENT = {
     "Fora do fogo, envolva a massa quente no pesto com um pouco da água reservada.",
     "Sirva na hora com pimenta-do-reino."
    ],
-   "history": "Fettuccine com pesto de rúcula tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Fettuccine com pesto de rúcula tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "fusilli-com-molho-de-nozes",
@@ -4772,7 +4772,7 @@ window.CADERNO_CONTENT = {
    "pt": "Fusilli com molho de nozes",
    "cat": "Salgados",
    "origin": "Itália",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "4 porções",
@@ -4792,7 +4792,7 @@ window.CADERNO_CONTENT = {
     "Aqueça o molho de nozes em fogo baixo, sem ferver, soltando com um pouco da água da massa.",
     "Envolva a massa no molho e sirva com salsinha e nozes picadas por cima."
    ],
-   "history": "Fusilli com molho de nozes tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Fusilli com molho de nozes tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "tagliatelle-com-molho-de-queijo-gorgonzola",
@@ -4800,7 +4800,7 @@ window.CADERNO_CONTENT = {
    "pt": "Tagliatelle com molho de queijo gorgonzola",
    "cat": "Salgados",
    "origin": "Itália",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "4 porções",
@@ -4819,7 +4819,7 @@ window.CADERNO_CONTENT = {
     "Misture a massa ao molho com um pouco da água reservada.",
     "Sirva com nozes picadas e pimenta-do-reino."
    ],
-   "history": "Tagliatelle com molho de queijo gorgonzola tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Tagliatelle com molho de queijo gorgonzola tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "espaguete-com-carbonara-de-bacon-e-ovos",
@@ -4846,7 +4846,7 @@ window.CADERNO_CONTENT = {
     "Escorra a massa na frigideira do bacon, espere 1 minuto e junte o creme de ovos fora do fogo, mexendo sem parar com um pouco da água reservada, até ficar cremoso e brilhante.",
     "Sirva na hora com o restante do queijo e mais pimenta."
    ],
-   "history": "Espaguete com carbonara de bacon e ovos tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Espaguete com carbonara de bacon e ovos tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "penne-com-amatriciana-de-tomate-e-pancetta",
@@ -4873,7 +4873,7 @@ window.CADERNO_CONTENT = {
     "Cozinhe o penne al dente, escorra e misture ao molho com um pouco da água do cozimento.",
     "Sirva com bastante pecorino ralado."
    ],
-   "history": "Penne com amatriciana de tomate e pancetta tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Penne com amatriciana de tomate e pancetta tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "fettuccine-com-puttanesca-de-tomate-e-azeitonas",
@@ -4901,7 +4901,7 @@ window.CADERNO_CONTENT = {
     "Cozinhe o fettuccine al dente, escorra e misture ao molho com um pouco da água do cozimento.",
     "Finalize com salsinha e sirva sem queijo."
    ],
-   "history": "Fettuccine com puttanesca de tomate e azeitonas tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Fettuccine com puttanesca de tomate e azeitonas tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "fusilli-com-marinara-de-frutos-do-mar",
@@ -4909,7 +4909,7 @@ window.CADERNO_CONTENT = {
    "pt": "Fusilli com marinara de frutos do mar",
    "cat": "Salgados",
    "origin": "Itália",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "4 porções",
@@ -4929,7 +4929,7 @@ window.CADERNO_CONTENT = {
     "Cozinhe o fusilli al dente, escorra e misture ao molho com um pouco da água do cozimento.",
     "Finalize com salsinha e sirva sem queijo."
    ],
-   "history": "Fusilli com marinara de frutos do mar tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Fusilli com marinara de frutos do mar tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "tagliatelle-com-primavera-de-legumes",
@@ -4937,7 +4937,7 @@ window.CADERNO_CONTENT = {
    "pt": "Tagliatelle com primavera de legumes",
    "cat": "Salgados",
    "origin": "Itália",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "4 porções",
@@ -4957,7 +4957,7 @@ window.CADERNO_CONTENT = {
     "Junte o alho, tempere e misture a massa com um pouco da água reservada.",
     "Finalize com raspas de limão, manjericão e parmesão."
    ],
-   "history": "Tagliatelle com primavera de legumes tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Tagliatelle com primavera de legumes tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "pizza-de-mucarela-e-tomate-cereja",
@@ -4986,7 +4986,7 @@ window.CADERNO_CONTENT = {
     "Depois de assar, coloque o manjericão fresco por cima.",
     "Finalize com um fio de azeite e sirva imediatamente."
    ],
-   "history": "Pizza de muçarela e tomate-cereja tem origem em Itália — Nápoles. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Pizza de muçarela e tomate-cereja tem origem na Itália — Nápoles. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "pizza-de-funghi-e-parmesao",
@@ -5016,7 +5016,7 @@ window.CADERNO_CONTENT = {
     "Asse por 10 a 15 minutos, até a borda dourar e o queijo borbulhar.",
     "Finalize com um fio de azeite e sirva imediatamente."
    ],
-   "history": "Pizza de funghi e parmesão tem origem em Itália — Nápoles. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Pizza de funghi e parmesão tem origem na Itália — Nápoles. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "pizza-de-presunto-cru-e-rucula",
@@ -5045,7 +5045,7 @@ window.CADERNO_CONTENT = {
     "Finalize com lascas de parmesão.",
     "Finalize com um fio de azeite e sirva imediatamente."
    ],
-   "history": "Pizza de presunto cru e rúcula tem origem em Itália — Nápoles. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Pizza de presunto cru e rúcula tem origem na Itália — Nápoles. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "pizza-de-atum-e-cebola-roxa",
@@ -5074,7 +5074,7 @@ window.CADERNO_CONTENT = {
     "Asse por 10 a 15 minutos, até a borda dourar e o queijo borbulhar.",
     "Finalize com um fio de azeite e sirva imediatamente."
    ],
-   "history": "Pizza de atum e cebola roxa tem origem em Itália — Nápoles. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Pizza de atum e cebola roxa tem origem na Itália — Nápoles. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "pizza-de-frango-com-catupiry",
@@ -5191,7 +5191,7 @@ window.CADERNO_CONTENT = {
     "Depois de assar, coloque o manjericão fresco por cima.",
     "Finalize com um fio de azeite e sirva imediatamente."
    ],
-   "history": "Pizza de berinjela e parmesão tem origem em Itália — Nápoles. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Pizza de berinjela e parmesão tem origem na Itália — Nápoles. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "pizza-de-abobrinha-e-queijo-de-cabra",
@@ -5222,7 +5222,7 @@ window.CADERNO_CONTENT = {
     "Depois de assar, finalize com as raspas de limão.",
     "Finalize com um fio de azeite e sirva imediatamente."
    ],
-   "history": "Pizza de abobrinha e queijo de cabra tem origem em Itália — Nápoles. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Pizza de abobrinha e queijo de cabra tem origem na Itália — Nápoles. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "pizza-de-pepperoni",
@@ -5357,8 +5357,7 @@ window.CADERNO_CONTENT = {
     "1 pera firme em fatias finas",
     "40 g de nozes picadas",
     "1 colher (chá) de mel (opcional)",
-    "Tomilho e pimenta-do-reino a gosto",
-    "Azeite para finalizar"
+    "Tomilho e pimenta-do-reino a gosto"
    ],
    "steps": [
     "Preaqueça o forno na temperatura máxima (250 °C ou mais) com a assadeira ou pedra dentro.",
@@ -5369,7 +5368,7 @@ window.CADERNO_CONTENT = {
     "Depois de assar, finalize com um fio de mel, se quiser.",
     "Finalize com um fio de azeite e sirva imediatamente."
    ],
-   "history": "Pizza de gorgonzola e pera tem origem em Itália — Nápoles. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Pizza de gorgonzola e pera tem origem na Itália — Nápoles. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "pizza-de-camarao-e-catupiry",
@@ -5431,7 +5430,7 @@ window.CADERNO_CONTENT = {
     "Asse por 10 a 15 minutos, até a borda dourar e o queijo borbulhar.",
     "Finalize com um fio de azeite e sirva imediatamente."
    ],
-   "history": "Pizza de brócolis e alho tem origem em Itália — Nápoles. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Pizza de brócolis e alho tem origem na Itália — Nápoles. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "pizza-de-espinafre-e-ricota",
@@ -5461,7 +5460,7 @@ window.CADERNO_CONTENT = {
     "Asse por 10 a 15 minutos, até a borda dourar e o queijo borbulhar.",
     "Finalize com um fio de azeite e sirva imediatamente."
    ],
-   "history": "Pizza de espinafre e ricota tem origem em Itália — Nápoles. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Pizza de espinafre e ricota tem origem na Itália — Nápoles. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "pizza-de-batata-e-alecrim",
@@ -5491,7 +5490,7 @@ window.CADERNO_CONTENT = {
     "Asse por 10 a 15 minutos, até a borda dourar e o queijo borbulhar.",
     "Finalize com um fio de azeite e sirva imediatamente."
    ],
-   "history": "Pizza de batata e alecrim tem origem em Itália — Nápoles. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Pizza de batata e alecrim tem origem na Itália — Nápoles. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "sopa-de-tomate-assado",
@@ -5518,7 +5517,7 @@ window.CADERNO_CONTENT = {
     "Volte à panela, tempere com pimenta e açúcar e ferva por 5 minutos.",
     "Sirva com manjericão e um fio de azeite; acompanha pão torrado."
    ],
-   "history": "Sopa de tomate assado tem origem em Espanha. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Sopa de tomate assado tem origem na Espanha. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "sopa-de-abobora-e-gengibre",
@@ -5546,7 +5545,7 @@ window.CADERNO_CONTENT = {
     "Bata no liquidificador até virar creme e volte à panela com o leite de coco.",
     "Aqueça sem ferver forte, acerte sal, limão e pimenta e sirva com coentro."
    ],
-   "history": "Sopa de abóbora e gengibre tem origem em Tailândia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Sopa de abóbora e gengibre tem origem na Tailândia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "sopa-de-lentilha-e-cominho",
@@ -5575,7 +5574,7 @@ window.CADERNO_CONTENT = {
     "Cozinhe por 25 a 30 minutos, até a lentilha ficar macia e começar a desmanchar.",
     "Se quiser creme, bata metade e volte à panela. Acerte sal, limão e sirva com salsinha."
    ],
-   "history": "Sopa de lentilha e cominho tem origem em Turquia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Sopa de lentilha e cominho tem origem na Turquia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "sopa-de-grao-de-bico-e-espinafre",
@@ -5605,7 +5604,7 @@ window.CADERNO_CONTENT = {
     "Junte o grão-de-bico e cozinhe por mais 10 minutos.",
     "Adicione o espinafre e cozinhe só até murchar. Acerte o sal e sirva com um fio de azeite."
    ],
-   "history": "Sopa de grão-de-bico e espinafre tem origem em Espanha. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Sopa de grão-de-bico e espinafre tem origem na Espanha. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "sopa-de-cogumelos-e-tomilho",
@@ -5691,7 +5690,7 @@ window.CADERNO_CONTENT = {
     "Com a sopa fervendo de leve, despeje os ovos batidos em fio, mexendo para formar fios.",
     "Sirva com cebolinha e gotas de óleo de gergelim."
    ],
-   "history": "Sopa de milho e frango tem origem em China. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Sopa de milho e frango tem origem na China. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "sopa-de-misso-com-tofu-e-wakame",
@@ -5717,7 +5716,7 @@ window.CADERNO_CONTENT = {
     "Junte a wakame e desligue assim que surgirem as primeiras bolhas, sem deixar ferver.",
     "Sirva com cebolinha por cima."
    ],
-   "history": "Sopa de missô com tofu e wakame tem origem em Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Sopa de missô com tofu e wakame tem origem no Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "sopa-de-tom-yum-de-camarao",
@@ -5748,7 +5747,7 @@ window.CADERNO_CONTENT = {
     "Desligue o fogo e tempere com o molho de peixe e o suco de limão.",
     "Sirva com coentro; capim-limão, galanga e folhas de kaffir são só para perfumar, não se comem."
    ],
-   "history": "Sopa de tom yum de camarão tem origem em Tailândia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Sopa de tom yum de camarão tem origem na Tailândia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "sopa-de-pho-de-carne-e-ervas",
@@ -5840,7 +5839,7 @@ window.CADERNO_CONTENT = {
     "Passe por uma peneira, se quiser, e leve à geladeira por pelo menos 2 horas.",
     "Sirva bem gelado, com cubinhos de pepino e pimentão por cima, se quiser."
    ],
-   "history": "Sopa de gazpacho andaluz tem origem em Espanha — Andaluzia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Sopa de gazpacho andaluz tem origem na Espanha — Andaluzia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "sopa-de-minestrone-de-legumes",
@@ -5870,7 +5869,7 @@ window.CADERNO_CONTENT = {
     "Junte a abobrinha, o feijão e o macarrão e cozinhe até o macarrão ficar al dente, cerca de 8 minutos.",
     "Acerte sal e pimenta e sirva com parmesão e manjericão."
    ],
-   "history": "Sopa de minestrone de legumes tem origem em Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Sopa de minestrone de legumes tem origem na Itália. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "sopa-de-sopa-de-feijao-branco-e-couve",
@@ -6663,7 +6662,7 @@ window.CADERNO_CONTENT = {
     "Cozinhe em fogo baixo por 20 minutos, até o frango ficar macio e o molho encorpar.",
     "Acerte sal e limão, finalize com coentro e sirva com arroz branco ou pão naan."
    ],
-   "history": "Curry de frango e leite de coco tem origem em Índia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Curry de frango e leite de coco tem origem na Índia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "curry-de-cordeiro-e-especiarias",
@@ -6695,7 +6694,7 @@ window.CADERNO_CONTENT = {
     "Desligue o fogo, misture o iogurte aos poucos e acerte o sal.",
     "Sirva com coentro, arroz basmati ou pão naan."
    ],
-   "history": "Curry de cordeiro e especiarias tem origem em Índia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Curry de cordeiro e especiarias tem origem na Índia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "curry-de-grao-de-bico-e-tomate",
@@ -6703,7 +6702,7 @@ window.CADERNO_CONTENT = {
    "pt": "Curry de grão-de-bico e tomate",
    "cat": "Salgados",
    "origin": "Índia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
    "cook": "25 min de cozimento",
    "servings": "4 porções",
@@ -6725,7 +6724,7 @@ window.CADERNO_CONTENT = {
     "Junte o grão-de-bico com um pouco de água e cozinhe por 12 minutos, amassando alguns grãos para encorpar.",
     "Acerte sal e limão e sirva com coentro, arroz ou pão naan."
    ],
-   "history": "Curry de grão-de-bico e tomate tem origem em Índia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Curry de grão-de-bico e tomate tem origem na Índia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "curry-de-lentilha-vermelha-dal",
@@ -6755,7 +6754,7 @@ window.CADERNO_CONTENT = {
     "Adicione o tomate e cozinhe até desmanchar.",
     "Despeje esse tempero sobre a lentilha, acerte sal e limão e sirva com coentro e arroz."
    ],
-   "history": "Curry de lentilha vermelha (dal) tem origem em Índia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Curry de lentilha vermelha (dal) tem origem na Índia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "curry-de-peixe-e-tamarindo",
@@ -6785,7 +6784,7 @@ window.CADERNO_CONTENT = {
     "Junte o peixe e cozinhe em fogo baixo por 6 a 8 minutos, sem mexer muito, até ficar opaco.",
     "Acerte o sal e sirva com coentro e arroz branco."
    ],
-   "history": "Curry de peixe e tamarindo tem origem em Índia — Goa. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Curry de peixe e tamarindo tem origem na Índia — Goa. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "curry-de-camarao-e-abacaxi",
@@ -6815,7 +6814,7 @@ window.CADERNO_CONTENT = {
     "Adicione o camarão e cozinhe por 2 a 3 minutos, só até ficar rosado.",
     "Desligue, junte o limão e o manjericão e sirva com arroz jasmim."
    ],
-   "history": "Curry de camarão e abacaxi tem origem em Tailândia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Curry de camarão e abacaxi tem origem na Tailândia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "curry-de-frango-e-manjericao-tailandes",
@@ -6844,7 +6843,7 @@ window.CADERNO_CONTENT = {
     "Tempere com molho de peixe, açúcar e limão.",
     "Desligue o fogo, junte o manjericão tailandês e sirva com arroz jasmim."
    ],
-   "history": "Curry de frango e manjericão tailandês tem origem em Tailândia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Curry de frango e manjericão tailandês tem origem na Tailândia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "curry-de-legumes-e-tofu",
@@ -6852,7 +6851,7 @@ window.CADERNO_CONTENT = {
    "pt": "Curry de legumes e tofu",
    "cat": "Salgados",
    "origin": "Tailândia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
    "cook": "20 min de cozimento",
    "servings": "4 porções",
@@ -6874,7 +6873,7 @@ window.CADERNO_CONTENT = {
     "Volte o tofu, tempere com molho de peixe, açúcar e limão.",
     "Finalize com manjericão e sirva com arroz jasmim."
    ],
-   "history": "Curry de legumes e tofu tem origem em Tailândia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Curry de legumes e tofu tem origem na Tailândia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "curry-de-carne-e-batata-massaman",
@@ -6906,7 +6905,7 @@ window.CADERNO_CONTENT = {
     "Adicione a batata, a cebola e o amendoim e cozinhe por mais 30 minutos.",
     "Tempere com tamarindo, açúcar e molho de peixe e sirva com arroz jasmim."
    ],
-   "history": "Curry de carne e batata (massaman) tem origem em Tailândia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Curry de carne e batata (massaman) tem origem na Tailândia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "curry-de-frango-verde-tailandes",
@@ -6936,7 +6935,7 @@ window.CADERNO_CONTENT = {
     "Tempere com molho de peixe, açúcar e limão.",
     "Finalize com manjericão tailandês e sirva com arroz jasmim."
    ],
-   "history": "Curry de frango verde tailandês tem origem em Tailândia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Curry de frango verde tailandês tem origem na Tailândia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "curry-de-berinjela-e-tomate",
@@ -6944,7 +6943,7 @@ window.CADERNO_CONTENT = {
    "pt": "Curry de berinjela e tomate",
    "cat": "Salgados",
    "origin": "Índia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
    "cook": "25 min de cozimento",
    "servings": "4 porções",
@@ -6966,7 +6965,7 @@ window.CADERNO_CONTENT = {
     "Cozinhe o molho por 8 minutos, volte a berinjela e cozinhe por mais 5 minutos.",
     "Acerte sal e limão e sirva com coentro, arroz ou pão naan."
    ],
-   "history": "Curry de berinjela e tomate tem origem em Índia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Curry de berinjela e tomate tem origem na Índia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "curry-de-couve-flor-e-ervilha-aloo-gobi",
@@ -6974,7 +6973,7 @@ window.CADERNO_CONTENT = {
    "pt": "Curry de batata, couve-flor e ervilha (aloo gobi)",
    "cat": "Salgados",
    "origin": "Índia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
    "cook": "30 min de cozimento",
    "servings": "4 porções",
@@ -7007,7 +7006,7 @@ window.CADERNO_CONTENT = {
    "pt": "Curry de espinafre e queijo paneer",
    "cat": "Salgados",
    "origin": "Índia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
    "cook": "30 min de cozimento",
    "servings": "4 porções",
@@ -7031,7 +7030,7 @@ window.CADERNO_CONTENT = {
     "Adicione o purê de espinafre e cozinhe por 5 minutos; junte o paneer e o creme e aqueça por 2 minutos.",
     "Acerte sal e limão e sirva com arroz basmati ou pão naan."
    ],
-   "history": "Curry de espinafre e queijo paneer tem origem em Índia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Curry de espinafre e queijo paneer tem origem na Índia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "curry-de-abobora-e-grao-de-bico",
@@ -7061,7 +7060,7 @@ window.CADERNO_CONTENT = {
     "Adicione o grão-de-bico e o leite de coco e cozinhe por mais 8 minutos, até a abóbora ficar macia.",
     "Acerte sal e limão e sirva com coentro e arroz."
    ],
-   "history": "Curry de abóbora e grão-de-bico tem origem em Índia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Curry de abóbora e grão-de-bico tem origem na Índia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "curry-de-frango-tikka-masala",
@@ -7161,7 +7160,7 @@ window.CADERNO_CONTENT = {
    "pt": "Curry de legumes e amendoim",
    "cat": "Salgados",
    "origin": "Malásia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
    "cook": "20 min de cozimento",
    "servings": "4 porções",
@@ -7242,7 +7241,7 @@ window.CADERNO_CONTENT = {
     "Desligue o fogo, misture o iogurte ou creme e os cubos de manga.",
     "Acerte sal e limão e sirva com coentro e arroz basmati."
    ],
-   "history": "Curry de frango e manga tem origem em Índia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Curry de frango e manga tem origem na Índia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "tacos-de-carne-moida-temperada",
@@ -7275,7 +7274,7 @@ window.CADERNO_CONTENT = {
     "Aqueça as tortilhas numa frigideira seca, dos dois lados, até ficarem maleáveis.",
     "Monte cada taco com o recheio quente e os acompanhamentos."
    ],
-   "history": "Tacos de carne moída temperada tem origem em México. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Tacos de carne moída temperada tem origem no México. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "tacos-de-frango-desfiado-com-chipotle",
@@ -7308,7 +7307,7 @@ window.CADERNO_CONTENT = {
     "Aqueça as tortilhas numa frigideira seca, dos dois lados, até ficarem maleáveis.",
     "Monte cada taco com o recheio quente e os acompanhamentos."
    ],
-   "history": "Tacos de frango desfiado com chipotle tem origem em México. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Tacos de frango desfiado com chipotle tem origem no México. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "tacos-de-peixe-empanado-com-repolho",
@@ -7339,7 +7338,7 @@ window.CADERNO_CONTENT = {
     "Aqueça as tortilhas numa frigideira seca, dos dois lados, até ficarem maleáveis.",
     "Monte cada taco com repolho fatiado, o peixe crocante e o molho de maionese com limão; finalize com coentro e limão."
    ],
-   "history": "Tacos de peixe empanado com repolho tem origem em México. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Tacos de peixe empanado com repolho tem origem no México. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "tacos-de-camarao-al-ajillo",
@@ -7370,7 +7369,7 @@ window.CADERNO_CONTENT = {
     "Aqueça as tortilhas numa frigideira seca, dos dois lados, até ficarem maleáveis.",
     "Monte cada taco com o recheio quente e os acompanhamentos."
    ],
-   "history": "Tacos de camarão al ajillo tem origem em México. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Tacos de camarão al ajillo tem origem no México. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "tacos-de-porco-carnitas",
@@ -7402,7 +7401,7 @@ window.CADERNO_CONTENT = {
     "Aqueça as tortilhas numa frigideira seca, dos dois lados, até ficarem maleáveis.",
     "Monte cada taco com o recheio quente e os acompanhamentos."
    ],
-   "history": "Tacos de porco carnitas tem origem em México. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Tacos de porco carnitas tem origem no México. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "tacos-de-cogumelos-salteados",
@@ -7410,7 +7409,7 @@ window.CADERNO_CONTENT = {
    "pt": "Tacos de cogumelos salteados",
    "cat": "Salgados",
    "origin": "México",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "4 porções",
@@ -7433,7 +7432,7 @@ window.CADERNO_CONTENT = {
     "Aqueça as tortilhas numa frigideira seca, dos dois lados, até ficarem maleáveis.",
     "Monte cada taco com o recheio quente e os acompanhamentos."
    ],
-   "history": "Tacos de cogumelos salteados tem origem em México. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Tacos de cogumelos salteados tem origem no México. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "tacos-de-feijao-preto-e-queijo",
@@ -7464,7 +7463,7 @@ window.CADERNO_CONTENT = {
     "Aqueça as tortilhas numa frigideira seca, dos dois lados, até ficarem maleáveis.",
     "Monte cada taco com o feijão quente e o queijo por cima, para derreter; complete com alface, tomate, coentro e limão."
    ],
-   "history": "Tacos de feijão preto e queijo tem origem em México. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Tacos de feijão preto e queijo tem origem no México. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "tacos-de-frango-tinga",
@@ -7499,7 +7498,7 @@ window.CADERNO_CONTENT = {
     "Aqueça as tortilhas numa frigideira seca, dos dois lados, até ficarem maleáveis.",
     "Monte cada taco com o recheio quente e os acompanhamentos."
    ],
-   "history": "Tacos de frango tinga tem origem em México. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Tacos de frango tinga tem origem no México. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "tacos-de-carne-asada",
@@ -7528,7 +7527,7 @@ window.CADERNO_CONTENT = {
     "Fatie bem fino, contra as fibras, em tirinhas.",
     "Aqueça as tortilhas numa frigideira seca e monte os tacos com a carne, cebola, coentro e limão."
    ],
-   "history": "Tacos de carne asada tem origem em México. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Tacos de carne asada tem origem no México. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "tacos-de-vegetariano-de-abobrinha-e-milho",
@@ -7595,7 +7594,7 @@ window.CADERNO_CONTENT = {
     "Dobre as laterais para dentro e enrole bem apertado, como um envelope.",
     "Doure o burrito na frigideira seca, com a emenda para baixo, até selar e ficar crocante. Sirva com limão."
    ],
-   "history": "Burrito de carne moída temperada tem origem em México — fronteira com EUA. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Burrito de carne moída temperada tem origem no México — fronteira com EUA. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "burrito-de-frango-desfiado-com-chipotle",
@@ -7632,7 +7631,7 @@ window.CADERNO_CONTENT = {
     "Dobre as laterais para dentro e enrole bem apertado, como um envelope.",
     "Doure o burrito na frigideira seca, com a emenda para baixo, até selar e ficar crocante. Sirva com limão."
    ],
-   "history": "Burrito de frango desfiado com chipotle tem origem em México — fronteira com EUA. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Burrito de frango desfiado com chipotle tem origem no México — fronteira com EUA. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "burrito-de-peixe-empanado-com-repolho",
@@ -7669,7 +7668,7 @@ window.CADERNO_CONTENT = {
     "Dobre as laterais para dentro e enrole bem apertado, como um envelope.",
     "Doure o burrito na frigideira seca, com a emenda para baixo, até selar e ficar crocante. Sirva com limão."
    ],
-   "history": "Burrito de peixe empanado com repolho tem origem em México — fronteira com EUA. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Burrito de peixe empanado com repolho tem origem no México — fronteira com EUA. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "burrito-de-camarao-al-ajillo",
@@ -7705,7 +7704,7 @@ window.CADERNO_CONTENT = {
     "Dobre as laterais para dentro e enrole bem apertado, como um envelope.",
     "Doure o burrito na frigideira seca, com a emenda para baixo, até selar e ficar crocante. Sirva com limão."
    ],
-   "history": "Burrito de camarão al ajillo tem origem em México — fronteira com EUA. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Burrito de camarão al ajillo tem origem no México — fronteira com EUA. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "burrito-de-porco-carnitas",
@@ -7742,7 +7741,7 @@ window.CADERNO_CONTENT = {
     "Dobre as laterais para dentro e enrole bem apertado, como um envelope.",
     "Doure o burrito na frigideira seca, com a emenda para baixo, até selar e ficar crocante. Sirva com limão."
    ],
-   "history": "Burrito de porco carnitas tem origem em México — fronteira com EUA. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Burrito de porco carnitas tem origem no México — fronteira com EUA. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "burrito-de-cogumelos-salteados",
@@ -7750,7 +7749,7 @@ window.CADERNO_CONTENT = {
    "pt": "Burrito de cogumelos salteados",
    "cat": "Salgados",
    "origin": "México — fronteira com EUA",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "4 porções",
@@ -7778,7 +7777,7 @@ window.CADERNO_CONTENT = {
     "Dobre as laterais para dentro e enrole bem apertado, como um envelope.",
     "Doure o burrito na frigideira seca, com a emenda para baixo, até selar e ficar crocante. Sirva com limão."
    ],
-   "history": "Burrito de cogumelos salteados tem origem em México — fronteira com EUA. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Burrito de cogumelos salteados tem origem no México — fronteira com EUA. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "burrito-de-feijao-preto-e-queijo",
@@ -7800,7 +7799,6 @@ window.CADERNO_CONTENT = {
     "Sal e pimenta a gosto",
     "4 tortilhas grandes de trigo (25 cm)",
     "2 xícaras de arroz cozido temperado",
-    "150 g de queijo muçarela ou cheddar ralado",
     "Alface fatiada e tomate picado",
     "Coentro picado e limão em gomos"
    ],
@@ -7813,7 +7811,7 @@ window.CADERNO_CONTENT = {
     "Dobre as laterais para dentro e enrole bem apertado, como um envelope.",
     "Doure o burrito na frigideira seca, com a emenda para baixo, até selar e o queijo derreter. Sirva com limão."
    ],
-   "history": "Burrito de feijão preto e queijo tem origem em México — fronteira com EUA. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Burrito de feijão preto e queijo tem origem no México — fronteira com EUA. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "burrito-de-frango-tinga",
@@ -7852,7 +7850,7 @@ window.CADERNO_CONTENT = {
     "Dobre as laterais para dentro e enrole bem apertado, como um envelope.",
     "Doure o burrito na frigideira seca, com a emenda para baixo, até selar e ficar crocante. Sirva com limão."
    ],
-   "history": "Burrito de frango tinga tem origem em México — fronteira com EUA. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Burrito de frango tinga tem origem no México — fronteira com EUA. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "makizushi-de-salmao",
@@ -7880,7 +7878,7 @@ window.CADERNO_CONTENT = {
     "Sobre a esteira de bambu, coloque a folha de nori com o lado brilhante para baixo, espalhe uma camada fina de arroz com as mãos úmidas, deixando uma faixa livre na ponta, e arrume o recheio no centro.",
     "Enrole apertando com firmeza, corte em 6 a 8 peças com faca molhada e sirva com shoyu, wasabi e gengibre."
    ],
-   "history": "Makizushi de salmão tem origem em Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Makizushi de salmão tem origem no Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "makizushi-de-atum",
@@ -7908,7 +7906,7 @@ window.CADERNO_CONTENT = {
     "Sobre a esteira de bambu, coloque a folha de nori com o lado brilhante para baixo, espalhe uma camada fina de arroz com as mãos úmidas, deixando uma faixa livre na ponta, e arrume o recheio no centro.",
     "Enrole apertando com firmeza, corte em 6 a 8 peças com faca molhada e sirva com shoyu, wasabi e gengibre."
    ],
-   "history": "Makizushi de atum tem origem em Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Makizushi de atum tem origem no Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "makizushi-de-peixe-branco",
@@ -7937,7 +7935,7 @@ window.CADERNO_CONTENT = {
     "Sobre a esteira de bambu, coloque a folha de nori com o lado brilhante para baixo, espalhe uma camada fina de arroz com as mãos úmidas, deixando uma faixa livre na ponta, e arrume o recheio no centro.",
     "Enrole apertando com firmeza, corte em 6 a 8 peças com faca molhada e sirva com shoyu, wasabi e gengibre."
    ],
-   "history": "Makizushi de peixe branco tem origem em Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Makizushi de peixe branco tem origem no Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "makizushi-de-camarao-cozido",
@@ -7966,7 +7964,7 @@ window.CADERNO_CONTENT = {
     "Sobre a esteira de bambu, coloque a folha de nori com o lado brilhante para baixo, espalhe uma camada fina de arroz com as mãos úmidas, deixando uma faixa livre na ponta, e arrume o recheio no centro.",
     "Enrole apertando com firmeza, corte em 6 a 8 peças com faca molhada e sirva com shoyu, wasabi e gengibre."
    ],
-   "history": "Makizushi de camarão cozido tem origem em Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Makizushi de camarão cozido tem origem no Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "makizushi-de-kani-e-pepino",
@@ -7995,7 +7993,7 @@ window.CADERNO_CONTENT = {
     "Sobre a esteira de bambu, coloque a folha de nori com o lado brilhante para baixo, espalhe uma camada fina de arroz com as mãos úmidas, deixando uma faixa livre na ponta, e arrume o recheio no centro.",
     "Enrole apertando com firmeza, corte em 6 a 8 peças com faca molhada e sirva com shoyu, wasabi e gengibre."
    ],
-   "history": "Makizushi de kani e pepino tem origem em Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Makizushi de kani e pepino tem origem no Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "makizushi-de-salmao-e-cream-cheese",
@@ -8055,7 +8053,7 @@ window.CADERNO_CONTENT = {
     "Sobre a esteira de bambu, coloque a folha de nori com o lado brilhante para baixo, espalhe uma camada fina de arroz com as mãos úmidas, deixando uma faixa livre na ponta, e arrume o recheio no centro.",
     "Enrole apertando com firmeza, corte em 6 a 8 peças com faca molhada e sirva com shoyu, wasabi e gengibre."
    ],
-   "history": "Makizushi de atum apimentado tem origem em Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Makizushi de atum apimentado tem origem no Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "makizushi-de-enguia-grelhada",
@@ -8085,7 +8083,7 @@ window.CADERNO_CONTENT = {
     "Sobre a esteira de bambu, coloque a folha de nori com o lado brilhante para baixo, espalhe uma camada fina de arroz com as mãos úmidas, deixando uma faixa livre na ponta, e arrume o recheio no centro.",
     "Enrole apertando com firmeza, corte em 6 a 8 peças com faca molhada e sirva com shoyu, wasabi e gengibre."
    ],
-   "history": "Makizushi de enguia grelhada tem origem em Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Makizushi de enguia grelhada tem origem no Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "makizushi-de-polvo",
@@ -8113,7 +8111,7 @@ window.CADERNO_CONTENT = {
     "Sobre a esteira de bambu, coloque a folha de nori com o lado brilhante para baixo, espalhe uma camada fina de arroz com as mãos úmidas, deixando uma faixa livre na ponta, e arrume o recheio no centro.",
     "Enrole apertando com firmeza, corte em 6 a 8 peças com faca molhada e sirva com shoyu, wasabi e gengibre."
    ],
-   "history": "Makizushi de polvo tem origem em Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Makizushi de polvo tem origem no Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "makizushi-de-vieira",
@@ -8144,7 +8142,7 @@ window.CADERNO_CONTENT = {
     "Sobre a esteira de bambu, coloque a folha de nori com o lado brilhante para baixo, espalhe uma camada fina de arroz com as mãos úmidas, deixando uma faixa livre na ponta, e arrume o recheio no centro.",
     "Enrole apertando com firmeza, corte em 6 a 8 peças com faca molhada e sirva com shoyu, wasabi e gengibre."
    ],
-   "history": "Makizushi de vieira tem origem em Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Makizushi de vieira tem origem no Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "makizushi-de-vegetariano-de-pepino-e-abacate",
@@ -8208,7 +8206,7 @@ window.CADERNO_CONTENT = {
     "Sobre a esteira de bambu, coloque a folha de nori com o lado brilhante para baixo, espalhe uma camada fina de arroz com as mãos úmidas, deixando uma faixa livre na ponta, e arrume o recheio no centro.",
     "Enrole apertando com firmeza, corte em 6 a 8 peças com faca molhada e sirva com shoyu, wasabi e gengibre."
    ],
-   "history": "Makizushi de salmão skin crocante tem origem em Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Makizushi de salmão skin crocante tem origem no Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "nigiri-de-salmao",
@@ -8236,7 +8234,7 @@ window.CADERNO_CONTENT = {
     "Passe um pontinho de wasabi no lado de baixo da fatia e coloque-a sobre o bolinho, pressionando de leve para unir.",
     "Sirva logo, com shoyu à parte (molhe só a cobertura, não o arroz) e gengibre para limpar o paladar."
    ],
-   "history": "Nigiri de salmão tem origem em Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Nigiri de salmão tem origem no Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "nigiri-de-atum",
@@ -8264,7 +8262,7 @@ window.CADERNO_CONTENT = {
     "Passe um pontinho de wasabi no lado de baixo da fatia e coloque-a sobre o bolinho, pressionando de leve para unir.",
     "Sirva logo, com shoyu à parte (molhe só a cobertura, não o arroz) e gengibre para limpar o paladar."
    ],
-   "history": "Nigiri de atum tem origem em Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Nigiri de atum tem origem no Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "nigiri-de-peixe-branco",
@@ -8293,7 +8291,7 @@ window.CADERNO_CONTENT = {
     "Passe um pontinho de wasabi no lado de baixo da fatia e coloque-a sobre o bolinho, pressionando de leve para unir.",
     "Sirva logo, com shoyu à parte (molhe só a cobertura, não o arroz) e gengibre para limpar o paladar."
    ],
-   "history": "Nigiri de peixe branco tem origem em Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Nigiri de peixe branco tem origem no Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "nigiri-de-camarao-cozido",
@@ -8321,7 +8319,7 @@ window.CADERNO_CONTENT = {
     "Passe um pontinho de wasabi no lado de baixo da fatia e coloque-a sobre o bolinho, pressionando de leve para unir.",
     "Sirva logo, com shoyu à parte (molhe só a cobertura, não o arroz) e gengibre para limpar o paladar."
    ],
-   "history": "Nigiri de camarão cozido tem origem em Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Nigiri de camarão cozido tem origem no Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "nigiri-de-kani-e-pepino",
@@ -8351,7 +8349,7 @@ window.CADERNO_CONTENT = {
     "Passe um pontinho de wasabi no lado de baixo da fatia e coloque-a sobre o bolinho, pressionando de leve para unir.",
     "Sirva logo, com shoyu à parte (molhe só a cobertura, não o arroz) e gengibre para limpar o paladar."
    ],
-   "history": "Nigiri de kani e pepino tem origem em Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Nigiri de kani e pepino tem origem no Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "nigiri-de-salmao-e-cream-cheese",
@@ -8412,7 +8410,7 @@ window.CADERNO_CONTENT = {
     "Passe um pontinho de wasabi no lado de baixo da fatia e coloque-a sobre o bolinho, pressionando de leve para unir.",
     "Sirva logo, com shoyu à parte (molhe só a cobertura, não o arroz) e gengibre para limpar o paladar."
    ],
-   "history": "Nigiri de atum apimentado tem origem em Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Nigiri de atum apimentado tem origem no Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "nigiri-de-enguia-grelhada",
@@ -8442,7 +8440,7 @@ window.CADERNO_CONTENT = {
     "Passe um pontinho de wasabi no lado de baixo da fatia e coloque-a sobre o bolinho, pressionando de leve para unir.",
     "Sirva logo, com shoyu à parte (molhe só a cobertura, não o arroz) e gengibre para limpar o paladar."
    ],
-   "history": "Nigiri de enguia grelhada tem origem em Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Nigiri de enguia grelhada tem origem no Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "salteado-de-frango-e-brocolis",
@@ -8474,7 +8472,7 @@ window.CADERNO_CONTENT = {
     "Volte o frango, junte o restante do shoyu misturado com açúcar e 3 colheres de água e misture por 1 minuto, até brilhar.",
     "Finalize com óleo de gergelim, gergelim e cebolinha e sirva com arroz."
    ],
-   "history": "Salteado de frango e brócolis tem origem em China. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Salteado de frango e brócolis tem origem na China. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "salteado-de-carne-e-pimentao",
@@ -8505,7 +8503,7 @@ window.CADERNO_CONTENT = {
     "Volte a carne, adicione o restante do shoyu e o molho de ostra e misture por 1 minuto.",
     "Sirva com cebolinha e arroz branco."
    ],
-   "history": "Salteado de carne e pimentão tem origem em China. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Salteado de carne e pimentão tem origem na China. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "salteado-de-camarao-e-ervilha-torta",
@@ -8534,7 +8532,7 @@ window.CADERNO_CONTENT = {
     "Junte a ervilha-torta, o shoyu e o açúcar e salteie por 1 minuto.",
     "Finalize com óleo de gergelim e cebolinha e sirva com arroz."
    ],
-   "history": "Salteado de camarão e ervilha-torta tem origem em China. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Salteado de camarão e ervilha-torta tem origem na China. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "salteado-de-tofu-e-cogumelos",
@@ -8542,7 +8540,7 @@ window.CADERNO_CONTENT = {
    "pt": "Salteado de tofu e cogumelos",
    "cat": "Salgados",
    "origin": "Japão",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "4 porções",
@@ -8563,7 +8561,7 @@ window.CADERNO_CONTENT = {
     "Volte o tofu e junte o shoyu, o mirin, o açúcar e o gengibre; cozinhe por 2 minutos, até o molho reduzir e brilhar.",
     "Finalize com cebolinha e gergelim e sirva com arroz."
    ],
-   "history": "Salteado de tofu e cogumelos tem origem em Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Salteado de tofu e cogumelos tem origem no Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "salteado-de-porco-agridoce-com-abacaxi",
@@ -8597,7 +8595,7 @@ window.CADERNO_CONTENT = {
     "Engrosse com o amido dissolvido, volte o porco frito e envolva rapidamente no molho brilhante.",
     "Sirva com cebolinha e arroz branco."
    ],
-   "history": "Salteado de porco agridoce com abacaxi tem origem em China. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Salteado de porco agridoce com abacaxi tem origem na China. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "salteado-de-frango-teriyaki",
@@ -8626,7 +8624,7 @@ window.CADERNO_CONTENT = {
     "Despeje o molho na frigideira e cozinhe em fogo médio, virando o frango, até reduzir e virar uma calda brilhante que gruda.",
     "Fatie o frango, regue com o molho da frigideira e finalize com gergelim e cebolinha. Sirva com arroz."
    ],
-   "history": "Salteado de frango teriyaki tem origem em Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Salteado de frango teriyaki tem origem no Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "salteado-de-salmao-teriyaki",
@@ -8654,7 +8652,7 @@ window.CADERNO_CONTENT = {
     "Despeje o molho na frigideira e cozinhe por 2 minutos, regando o salmão, até virar calda brilhante.",
     "Sirva com gergelim, cebolinha e arroz."
    ],
-   "history": "Salteado de salmão teriyaki tem origem em Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Salteado de salmão teriyaki tem origem no Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "yakisoba-de-legumes",
@@ -8688,7 +8686,7 @@ window.CADERNO_CONTENT = {
     "Junte o macarrão e o molho e salteie por 2 minutos, até envolver tudo e brilhar.",
     "Sirva com cebolinha e gengibre em conserva."
    ],
-   "history": "Yakisoba de legumes tem origem em Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Yakisoba de legumes tem origem no Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "yakisoba-de-frango",
@@ -8722,7 +8720,7 @@ window.CADERNO_CONTENT = {
     "Salteie os legumes na mesma panela, mantendo a crocância.",
     "Volte o frango, junte o macarrão e o molho e salteie por 2 minutos, até brilhar. Sirva com cebolinha."
    ],
-   "history": "Yakisoba de frango tem origem em Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Yakisoba de frango tem origem no Japão. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "pad-thai-de-camarao",
@@ -8758,7 +8756,7 @@ window.CADERNO_CONTENT = {
     "Volte a proteína e o tofu, junte o restante do molho, o broto de feijão e a cebolinha e salteie por 1 minuto.",
     "Sirva com amendoim torrado, limão e pimenta à parte."
    ],
-   "history": "Pad thai de camarão tem origem em Tailândia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Pad thai de camarão tem origem na Tailândia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "pad-thai-de-frango",
@@ -8794,7 +8792,7 @@ window.CADERNO_CONTENT = {
     "Volte a proteína e o tofu, junte o restante do molho, o broto de feijão e a cebolinha e salteie por 1 minuto.",
     "Sirva com amendoim torrado, limão e pimenta à parte."
    ],
-   "history": "Pad thai de frango tem origem em Tailândia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Pad thai de frango tem origem na Tailândia. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "bibimbap-de-carne-e-legumes",
@@ -8902,7 +8900,7 @@ window.CADERNO_CONTENT = {
     "Despeje o molho e cozinhe por 1 minuto, até engrossar e brilhar; junte o amendoim por último.",
     "Finalize com gotas de óleo de gergelim e sirva com arroz."
    ],
-   "history": "Salteado de frango kung pao com amendoim tem origem em China — Sichuan. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
+   "history": "Salteado de frango kung pao com amendoim tem origem na China — Sichuan. Virou clássico no mundo inteiro porque junta técnica acessível e sabor que abraça."
   },
   {
    "id": "mapo-tofu-apimentado",
@@ -8910,9 +8908,9 @@ window.CADERNO_CONTENT = {
    "pt": "Mapo tofu apimentado",
    "cat": "Salgados",
    "origin": "China — Sichuan",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
-   "cook": "15 min",
+   "cook": "15 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "500 g de tofu macio em cubos de 2 cm",
@@ -9010,7 +9008,7 @@ window.CADERNO_CONTENT = {
    "origin": "China",
    "emoji": "🦐",
    "time": "15 min de preparo",
-   "cook": "8 min",
+   "cook": "8 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "600 g de lula limpa em anéis",
@@ -9039,7 +9037,7 @@ window.CADERNO_CONTENT = {
    "pt": "Salteado de legumes chop suey",
    "cat": "Salgados",
    "origin": "China — Guangdong / Estados Unidos",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "4 porções",
@@ -9107,7 +9105,7 @@ window.CADERNO_CONTENT = {
    "origin": "Grécia",
    "emoji": "🍖",
    "time": "20 min de preparo",
-   "cook": "70 min",
+   "cook": "70 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "1,2 kg de cordeiro em pedaços com osso (paleta ou pernil)",
@@ -9165,7 +9163,7 @@ window.CADERNO_CONTENT = {
    "origin": "Alemanha",
    "emoji": "🍖",
    "time": "20 min de preparo",
-   "cook": "65 min",
+   "cook": "65 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "1 kg de lombo ou pernil de porco em peça",
@@ -9193,8 +9191,8 @@ window.CADERNO_CONTENT = {
    "cat": "Salgados",
    "origin": "Noruega",
    "emoji": "🐟",
-   "time": "10 min",
-   "cook": "15 min",
+   "time": "10 min de preparo",
+   "cook": "15 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "6 filés de salmão (cerca de 150 g cada)",
@@ -9220,7 +9218,7 @@ window.CADERNO_CONTENT = {
    "origin": "Portugal",
    "emoji": "🐟",
    "time": "20 min de preparo",
-   "cook": "35 min",
+   "cook": "35 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "800 g de bacalhau dessalgado em postas",
@@ -9248,7 +9246,7 @@ window.CADERNO_CONTENT = {
    "origin": "Portugal",
    "emoji": "🦐",
    "time": "20 min de preparo",
-   "cook": "70 min",
+   "cook": "70 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "1 polvo de cerca de 1,5 kg limpo",
@@ -9277,7 +9275,7 @@ window.CADERNO_CONTENT = {
    "origin": "Portugal — Moçambique",
    "emoji": "🍗",
    "time": "20 min de preparo",
-   "cook": "50 min",
+   "cook": "50 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "1 frango inteiro (cerca de 1,5 kg) aberto ao meio",
@@ -9304,9 +9302,9 @@ window.CADERNO_CONTENT = {
    "pt": "Costelinha barbecue",
    "cat": "Salgados",
    "origin": "Estados Unidos",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
-   "cook": "2 h 20 min",
+   "cook": "2 h 20 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "1,5 kg de costelinha de porco",
@@ -9362,7 +9360,7 @@ window.CADERNO_CONTENT = {
    "origin": "Bélgica",
    "emoji": "🍖",
    "time": "20 min de preparo",
-   "cook": "2 h 30 min",
+   "cook": "2 h 30 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "1,2 kg de carne bovina para assar (lagarto ou acém)",
@@ -9390,7 +9388,7 @@ window.CADERNO_CONTENT = {
    "origin": "Espanha",
    "emoji": "🐟",
    "time": "20 min de preparo",
-   "cook": "30 min",
+   "cook": "30 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "1 peixe inteiro limpo (cerca de 1,2 kg) ou 6 filés firmes",
@@ -9418,7 +9416,7 @@ window.CADERNO_CONTENT = {
    "origin": "Marrocos",
    "emoji": "🍗",
    "time": "20 min de preparo",
-   "cook": "50 min",
+   "cook": "50 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "1 frango (cerca de 1,5 kg) em pedaços",
@@ -9449,7 +9447,7 @@ window.CADERNO_CONTENT = {
    "origin": "Marrocos",
    "emoji": "🍖",
    "time": "20 min de preparo",
-   "cook": "1 h 30 min",
+   "cook": "1 h 30 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "1 kg de cordeiro em cubos com osso",
@@ -9480,7 +9478,7 @@ window.CADERNO_CONTENT = {
    "origin": "Índia",
    "emoji": "🍗",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "1 kg de coxas e sobrecoxas de frango sem pele",
@@ -9510,7 +9508,7 @@ window.CADERNO_CONTENT = {
    "origin": "Argentina",
    "emoji": "🐟",
    "time": "10 min de preparo",
-   "cook": "10 min",
+   "cook": "10 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "4 filés de peixe firme (cerca de 600 g)",
@@ -9538,9 +9536,9 @@ window.CADERNO_CONTENT = {
    "pt": "Bife de chorizo com chimichurri",
    "cat": "Salgados",
    "origin": "Argentina",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
-   "cook": "12 min",
+   "cook": "12 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "4 bifes de chorizo (contrafilé alto, cerca de 250 g cada)",
@@ -9568,9 +9566,9 @@ window.CADERNO_CONTENT = {
    "cat": "Salgados",
    "origin": "Argentina",
    "emoji": "🍗",
-   "time": "25 min",
-   "cook": "20 min",
-   "servings": 4,
+   "time": "25 min de preparo",
+   "cook": "20 min de cozimento",
+   "servings": "4 porções",
    "ingredients": [
     "4 filés de peito de frango",
     "2 ovos batidos",
@@ -9600,7 +9598,7 @@ window.CADERNO_CONTENT = {
    "emoji": "🍖",
    "time": "30 min de preparo",
    "cook": "25 min de cozimento",
-   "servings": 12,
+   "servings": "12 porções",
    "ingredients": [
     "500 g de carne moída",
     "2 cebolas picadas",
@@ -9630,7 +9628,7 @@ window.CADERNO_CONTENT = {
    "cat": "Salgados",
    "origin": "Peru",
    "emoji": "🐟",
-   "time": "20 min",
+   "time": "20 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "4 porções",
    "ingredients": [
@@ -9657,10 +9655,10 @@ window.CADERNO_CONTENT = {
    "pt": "Lomo saltado",
    "cat": "Salgados",
    "origin": "Peru",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
-   "cook": "15 min",
-   "servings": 4,
+   "cook": "15 min de cozimento",
+   "servings": "4 porções",
    "ingredients": [
     "600 g de filé-mignon ou alcatra em tiras grossas",
     "2 cebolas roxas em gomos",
@@ -9690,8 +9688,8 @@ window.CADERNO_CONTENT = {
    "origin": "Peru",
    "emoji": "🍗",
    "time": "20 min de preparo",
-   "cook": "45 min",
-   "servings": 4,
+   "cook": "45 min de cozimento",
+   "servings": "4 porções",
    "ingredients": [
     "800 g de peito de frango",
     "1 cenoura em pedaços",
@@ -9721,10 +9719,10 @@ window.CADERNO_CONTENT = {
    "pt": "Arepas de queijo",
    "cat": "Salgados",
    "origin": "Venezuela",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "30 min de preparo",
    "cook": "25 min de cozimento",
-   "servings": 8,
+   "servings": "8 porções",
    "ingredients": [
     "2 xícaras de farinha de milho branca pré-cozida (tipo P.A.N.)",
     "2 e 1/2 xícaras de água morna",
@@ -9749,7 +9747,7 @@ window.CADERNO_CONTENT = {
    "emoji": "🫘",
    "time": "30 min de preparo",
    "cook": "25 min de cozimento",
-   "servings": 8,
+   "servings": "8 porções",
    "ingredients": [
     "2 xícaras de masa harina (farinha de milho nixtamalizado)",
     "1 e 1/2 xícara de água morna",
@@ -9773,10 +9771,10 @@ window.CADERNO_CONTENT = {
    "pt": "Shakshuka de ovos e tomate",
    "cat": "Salgados",
    "origin": "Norte da África — Tunísia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
-   "cook": "30 min",
-   "servings": 4,
+   "cook": "30 min de cozimento",
+   "servings": "4 porções",
    "ingredients": [
     "6 ovos",
     "800 g de tomates maduros picados (ou 2 latas de tomate pelado)",
@@ -9807,7 +9805,7 @@ window.CADERNO_CONTENT = {
    "origin": "Itália",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "150 g de chocolate meio amargo derretido",
@@ -9837,7 +9835,7 @@ window.CADERNO_CONTENT = {
    "origin": "Itália — Sicília",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "Raspas e suco de 2 limões-sicilianos",
@@ -9866,7 +9864,7 @@ window.CADERNO_CONTENT = {
    "origin": "Alemanha",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "3 maçãs descascadas em cubos",
@@ -9929,7 +9927,7 @@ window.CADERNO_CONTENT = {
    "origin": "Estados Unidos",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "3 bananas maduras amassadas",
@@ -9959,7 +9957,7 @@ window.CADERNO_CONTENT = {
    "origin": "Espanha",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "150 g de farinha de amêndoas",
@@ -9989,7 +9987,7 @@ window.CADERNO_CONTENT = {
    "origin": "Grécia",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "1 pote (170 g) de iogurte natural",
@@ -10019,7 +10017,7 @@ window.CADERNO_CONTENT = {
    "origin": "Irã",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "100 g de pistache sem casca moído",
@@ -10050,7 +10048,7 @@ window.CADERNO_CONTENT = {
    "origin": "Oriente Médio",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "200 g de tâmaras sem caroço picadas",
@@ -10110,7 +10108,7 @@ window.CADERNO_CONTENT = {
    "origin": "Japão",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "30 min",
+   "cook": "30 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "1 xícara de farinha de trigo",
@@ -10141,7 +10139,7 @@ window.CADERNO_CONTENT = {
    "origin": "Japão",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "2 colheres (sopa) de matcha (chá verde em pó)",
@@ -10171,7 +10169,7 @@ window.CADERNO_CONTENT = {
    "origin": "Filipinas",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "1 xícara de coco ralado",
@@ -10201,7 +10199,7 @@ window.CADERNO_CONTENT = {
    "origin": "Tailândia",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "1 xícara de polpa de manga batida",
@@ -10231,7 +10229,7 @@ window.CADERNO_CONTENT = {
    "origin": "Polônia",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "200 g de ameixas secas picadas",
@@ -10262,7 +10260,7 @@ window.CADERNO_CONTENT = {
    "origin": "Grécia",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "200 g de figos frescos ou secos picados",
@@ -10322,7 +10320,7 @@ window.CADERNO_CONTENT = {
    "origin": "Itália",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "1 xícara de fubá fino (polenta)",
@@ -10352,7 +10350,7 @@ window.CADERNO_CONTENT = {
    "origin": "Portugal",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "300 g de castanhas portuguesas cozidas e amassadas",
@@ -10432,7 +10430,7 @@ window.CADERNO_CONTENT = {
    "pt": "Pudim de morango",
    "cat": "Doces",
    "origin": "Europa — clássicos",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "60 min de cozimento",
    "servings": "8 porções",
@@ -10458,7 +10456,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mousse de framboesa",
    "cat": "Doces",
    "origin": "Europa — clássicos",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "8 porções",
@@ -10508,7 +10506,7 @@ window.CADERNO_CONTENT = {
    "pt": "Pudim de manga",
    "cat": "Doces",
    "origin": "Europa — clássicos",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "60 min de cozimento",
    "servings": "8 porções",
@@ -10534,7 +10532,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mousse de coco",
    "cat": "Doces",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "8 porções",
@@ -10585,7 +10583,7 @@ window.CADERNO_CONTENT = {
    "pt": "Pudim de pistache",
    "cat": "Doces",
    "origin": "Europa — clássicos",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "60 min de cozimento",
    "servings": "8 porções",
@@ -10611,7 +10609,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mousse de avelã",
    "cat": "Doces",
    "origin": "Europa — clássicos",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "8 porções",
@@ -10661,7 +10659,7 @@ window.CADERNO_CONTENT = {
    "pt": "Pudim de caramelo salgado",
    "cat": "Doces",
    "origin": "Europa — clássicos",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "60 min de cozimento",
    "servings": "8 porções",
@@ -10687,7 +10685,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mousse de doce de leite",
    "cat": "Doces",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "8 porções",
@@ -10766,7 +10764,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mousse de panna cotta de baunilha",
    "cat": "Doces",
    "origin": "Itália",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "8 porções",
@@ -10818,7 +10816,7 @@ window.CADERNO_CONTENT = {
    "pt": "Pudim de leite queimado",
    "cat": "Doces",
    "origin": "Europa — clássicos",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "60 min de cozimento",
    "servings": "8 porções",
@@ -10898,7 +10896,7 @@ window.CADERNO_CONTENT = {
    "origin": "Estados Unidos",
    "emoji": "🍗",
    "time": "15 min de preparo",
-   "cook": "10 min",
+   "cook": "10 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "12 fatias de pão de forma tostado",
@@ -10923,9 +10921,9 @@ window.CADERNO_CONTENT = {
    "pt": "Blt de bacon, alface e tomate",
    "cat": "Salgados",
    "origin": "Estados Unidos",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
-   "cook": "8 min",
+   "cook": "8 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "8 fatias de pão de forma tostado",
@@ -10949,9 +10947,9 @@ window.CADERNO_CONTENT = {
    "pt": "Reuben de pastrami e chucrute",
    "cat": "Salgados",
    "origin": "Estados Unidos",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
-   "cook": "10 min",
+   "cook": "10 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "8 fatias de pão de centeio",
@@ -10977,7 +10975,7 @@ window.CADERNO_CONTENT = {
    "origin": "Vietnã",
    "emoji": "🍖",
    "time": "15 min de preparo",
-   "cook": "10 min",
+   "cook": "10 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "4 baguetes pequenas",
@@ -11005,7 +11003,7 @@ window.CADERNO_CONTENT = {
    "origin": "Líbano",
    "emoji": "🍗",
    "time": "15 min de preparo",
-   "cook": "10 min",
+   "cook": "10 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "4 pães sírios grandes",
@@ -11035,7 +11033,7 @@ window.CADERNO_CONTENT = {
    "origin": "Oriente Médio",
    "emoji": "🥐",
    "time": "15 min de preparo",
-   "cook": "15 min",
+   "cook": "15 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "2 xícaras de grão-de-bico seco (de molho por 12 horas)",
@@ -11064,9 +11062,9 @@ window.CADERNO_CONTENT = {
    "pt": "Panini de muçarela e tomate",
    "cat": "Salgados",
    "origin": "Itália",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
-   "cook": "8 min",
+   "cook": "8 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "4 pães ciabatta",
@@ -11089,9 +11087,9 @@ window.CADERNO_CONTENT = {
    "pt": "Bocadillo de presunto e tomate",
    "cat": "Salgados",
    "origin": "Espanha",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
-   "cook": "5 min",
+   "cook": "5 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "4 pães baguete pequenos",
@@ -11116,7 +11114,7 @@ window.CADERNO_CONTENT = {
    "origin": "Grécia",
    "emoji": "🍔",
    "time": "15 min de preparo",
-   "cook": "10 min",
+   "cook": "10 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "600 g de cordeiro moído",
@@ -11169,9 +11167,9 @@ window.CADERNO_CONTENT = {
    "pt": "Sanduíche de queijo grelhado",
    "cat": "Salgados",
    "origin": "Estados Unidos",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
-   "cook": "8 min",
+   "cook": "8 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "8 fatias de pão de forma",
@@ -11192,9 +11190,9 @@ window.CADERNO_CONTENT = {
    "pt": "Choripán com chimichurri",
    "cat": "Salgados",
    "origin": "Argentina",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
-   "cook": "10 min",
+   "cook": "10 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "4 linguiças frescas (tipo toscana)",
@@ -11221,9 +11219,9 @@ window.CADERNO_CONTENT = {
    "pt": "Sanduíche de milanesa",
    "cat": "Salgados",
    "origin": "Argentina",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
-   "cook": "10 min",
+   "cook": "10 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "4 bifes de carne empanados (milanesa)",
@@ -11249,7 +11247,7 @@ window.CADERNO_CONTENT = {
    "origin": "Portugal",
    "emoji": "🍖",
    "time": "15 min de preparo",
-   "cook": "10 min",
+   "cook": "10 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "600 g de bifes finos de lombo de porco",
@@ -11275,9 +11273,9 @@ window.CADERNO_CONTENT = {
    "pt": "Francesinha do porto",
    "cat": "Salgados",
    "origin": "Portugal — Porto",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
-   "cook": "35 min",
+   "cook": "35 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "8 fatias grossas de pão de forma",
@@ -11312,8 +11310,8 @@ window.CADERNO_CONTENT = {
    "origin": "Marrocos",
    "emoji": "🍜",
    "time": "20 min de preparo",
-   "cook": "1 h 20 min",
-   "servings": 6,
+   "cook": "1 h 20 min de cozimento",
+   "servings": "6 porções",
    "ingredients": [
     "1 kg de cordeiro em cubos com osso",
     "2 xícaras de grão-de-bico cozido",
@@ -11342,8 +11340,8 @@ window.CADERNO_CONTENT = {
    "origin": "Marrocos",
    "emoji": "🍜",
    "time": "20 min de preparo",
-   "cook": "50 min",
-   "servings": 6,
+   "cook": "50 min de cozimento",
+   "servings": "6 porções",
    "ingredients": [
     "1 frango (cerca de 1,5 kg) em pedaços",
     "1 limão em conserva picado",
@@ -11372,8 +11370,8 @@ window.CADERNO_CONTENT = {
    "origin": "Bélgica",
    "emoji": "🍜",
    "time": "20 min de preparo",
-   "cook": "2 h",
-   "servings": 6,
+   "cook": "2 h de cozimento",
+   "servings": "6 porções",
    "ingredients": [
     "1,2 kg de carne bovina em cubos (acém ou músculo)",
     "500 ml de cerveja escura",
@@ -11400,8 +11398,8 @@ window.CADERNO_CONTENT = {
    "origin": "Espanha — Astúrias",
    "emoji": "🍜",
    "time": "20 min de preparo",
-   "cook": "1 h 20 min",
-   "servings": 6,
+   "cook": "1 h 20 min de cozimento",
+   "servings": "6 porções",
    "ingredients": [
     "500 g de feijão branco seco (de molho por 12 horas)",
     "300 g de chouriço ou paio em rodelas",
@@ -11429,8 +11427,8 @@ window.CADERNO_CONTENT = {
    "origin": "Espanha",
    "emoji": "🍜",
    "time": "20 min de preparo",
-   "cook": "25 min",
-   "servings": 6,
+   "cook": "25 min de cozimento",
+   "servings": "6 porções",
    "ingredients": [
     "800 g de filés de peixe firme em pedaços",
     "4 tomates picados",
@@ -11457,8 +11455,8 @@ window.CADERNO_CONTENT = {
    "origin": "Hungria",
    "emoji": "🍜",
    "time": "20 min de preparo",
-   "cook": "50 min",
-   "servings": 6,
+   "cook": "50 min de cozimento",
+   "servings": "6 porções",
    "ingredients": [
     "1 kg de coxas e sobrecoxas de frango",
     "2 cebolas picadas",
@@ -11487,8 +11485,8 @@ window.CADERNO_CONTENT = {
    "origin": "Hungria",
    "emoji": "🍖",
    "time": "20 min de preparo",
-   "cook": "2 h",
-   "servings": 6,
+   "cook": "2 h de cozimento",
+   "servings": "6 porções",
    "ingredients": [
     "1 kg de carne bovina em cubos (acém ou músculo)",
     "3 cebolas picadas",
@@ -11517,8 +11515,8 @@ window.CADERNO_CONTENT = {
    "origin": "Senegal",
    "emoji": "🍗",
    "time": "20 min de preparo",
-   "cook": "50 min",
-   "servings": 6,
+   "cook": "50 min de cozimento",
+   "servings": "6 porções",
    "ingredients": [
     "1 kg de sobrecoxas de frango com osso",
     "150 g de pasta de amendoim sem açúcar",
@@ -11548,8 +11546,8 @@ window.CADERNO_CONTENT = {
    "origin": "Angola",
    "emoji": "🍜",
    "time": "20 min de preparo",
-   "cook": "30 min",
-   "servings": 6,
+   "cook": "30 min de cozimento",
+   "servings": "6 porções",
    "ingredients": [
     "800 g de peixe firme em postas",
     "200 ml de leite de coco",
@@ -11578,8 +11576,8 @@ window.CADERNO_CONTENT = {
    "origin": "Angola",
    "emoji": "🍗",
    "time": "20 min de preparo",
-   "cook": "60 min",
-   "servings": 6,
+   "cook": "60 min de cozimento",
+   "servings": "6 porções",
    "ingredients": [
     "1 frango (cerca de 1,5 kg) em pedaços",
     "4 colheres (sopa) de óleo de dendê",
@@ -11609,8 +11607,8 @@ window.CADERNO_CONTENT = {
    "origin": "Nigéria",
    "emoji": "🍜",
    "time": "20 min de preparo",
-   "cook": "1 h 30 min",
-   "servings": 6,
+   "cook": "1 h 30 min de cozimento",
+   "servings": "6 porções",
    "ingredients": [
     "1 kg de carne bovina em cubos",
     "300 g de quiabo em rodelas",
@@ -11638,8 +11636,8 @@ window.CADERNO_CONTENT = {
    "origin": "Nigéria",
    "emoji": "🍗",
    "time": "20 min de preparo",
-   "cook": "60 min",
-   "servings": 6,
+   "cook": "60 min de cozimento",
+   "servings": "6 porções",
    "ingredients": [
     "1 kg de coxas e sobrecoxas de frango",
     "2 xícaras de arroz lavado",
@@ -11671,8 +11669,8 @@ window.CADERNO_CONTENT = {
    "origin": "Espanha",
    "emoji": "🍜",
    "time": "20 min de preparo",
-   "cook": "45 min",
-   "servings": 6,
+   "cook": "45 min de cozimento",
+   "servings": "6 porções",
    "ingredients": [
     "500 g de lentilha seca",
     "300 g de linguiça defumada em rodelas",
@@ -11700,8 +11698,8 @@ window.CADERNO_CONTENT = {
    "origin": "Itália",
    "emoji": "🍜",
    "time": "20 min de preparo",
-   "cook": "2 h 45 min",
-   "servings": 6,
+   "cook": "2 h 45 min de cozimento",
+   "servings": "6 porções",
    "ingredients": [
     "1,5 kg de rabada bovina em pedaços",
     "2 cebolas picadas",
@@ -11730,10 +11728,10 @@ window.CADERNO_CONTENT = {
    "pt": "Ossobuco alla milanese",
    "cat": "Salgados",
    "origin": "Itália — Milão",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
-   "cook": "2 h",
-   "servings": 4,
+   "cook": "2 h de cozimento",
+   "servings": "4 porções",
    "ingredients": [
     "4 fatias de ossobuco (cerca de 1,4 kg)",
     "3 colheres (sopa) de farinha de trigo",
@@ -11766,8 +11764,8 @@ window.CADERNO_CONTENT = {
    "origin": "Itália",
    "emoji": "🍗",
    "time": "20 min de preparo",
-   "cook": "50 min",
-   "servings": 6,
+   "cook": "50 min de cozimento",
+   "servings": "6 porções",
    "ingredients": [
     "1 frango (cerca de 1,5 kg) em pedaços",
     "400 g de tomate pelado",
@@ -11796,8 +11794,8 @@ window.CADERNO_CONTENT = {
    "origin": "Itália",
    "emoji": "🐟",
    "time": "20 min de preparo",
-   "cook": "25 min",
-   "servings": 6,
+   "cook": "25 min de cozimento",
+   "servings": "6 porções",
    "ingredients": [
     "800 g de filés de peixe firme",
     "400 g de tomate pelado",
@@ -11824,8 +11822,8 @@ window.CADERNO_CONTENT = {
    "origin": "Grécia",
    "emoji": "🍜",
    "time": "20 min de preparo",
-   "cook": "1 h 30 min",
-   "servings": 6,
+   "cook": "1 h 30 min de cozimento",
+   "servings": "6 porções",
    "ingredients": [
     "1 kg de cordeiro em cubos",
     "2 berinjelas em cubos grandes",
@@ -11853,8 +11851,8 @@ window.CADERNO_CONTENT = {
    "cat": "Salgados",
    "origin": "Grécia",
    "emoji": "🍖",
-   "time": "40 min",
-   "cook": "1 h 30 min",
+   "time": "40 min de preparo",
+   "cook": "1 h 30 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "1,2 kg de berinjelas em fatias de 1 cm",
@@ -11886,8 +11884,8 @@ window.CADERNO_CONTENT = {
    "cat": "Salgados",
    "origin": "Grécia",
    "emoji": "🍖",
-   "time": "40 min",
-   "cook": "1 h 15 min",
+   "time": "40 min de preparo",
+   "cook": "1 h 15 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "500 g de macarrão tipo penne ou bucatini",
@@ -11920,8 +11918,8 @@ window.CADERNO_CONTENT = {
    "origin": "Portugal",
    "emoji": "🍜",
    "time": "20 min de preparo",
-   "cook": "50 min",
-   "servings": 6,
+   "cook": "50 min de cozimento",
+   "servings": "6 porções",
    "ingredients": [
     "1 frango (cerca de 1,5 kg) em pedaços",
     "300 g de cogumelos fatiados",
@@ -11949,8 +11947,8 @@ window.CADERNO_CONTENT = {
    "origin": "Portugal — Alentejo",
    "emoji": "🍖",
    "time": "20 min de preparo",
-   "cook": "30 min",
-   "servings": 4,
+   "cook": "30 min de cozimento",
+   "servings": "4 porções",
    "ingredients": [
     "800 g de lombo de porco em cubos",
     "600 g de amêijoas (vôngole) com concha limpas",
@@ -11979,8 +11977,8 @@ window.CADERNO_CONTENT = {
    "cat": "Salgados",
    "origin": "Portugal",
    "emoji": "🐟",
-   "time": "35 min",
-   "cook": "35 min",
+   "time": "35 min de preparo",
+   "cook": "35 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "500 g de bacalhau dessalgado",
@@ -12013,9 +12011,9 @@ window.CADERNO_CONTENT = {
    "cat": "Salgados",
    "origin": "Portugal",
    "emoji": "🍗",
-   "time": "30 min",
-   "cook": "1 h 45 min",
-   "servings": 6,
+   "time": "30 min de preparo",
+   "cook": "1 h 45 min de cozimento",
+   "servings": "6 porções",
    "ingredients": [
     "1 pato de cerca de 1,5 kg em pedaços",
     "1 chouriço ou paio (150 g)",
@@ -12046,7 +12044,7 @@ window.CADERNO_CONTENT = {
    "origin": "Espanha",
    "emoji": "🦐",
    "time": "20 min de preparo",
-   "cook": "8 min",
+   "cook": "8 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "500 g de camarão médio limpo",
@@ -12072,7 +12070,7 @@ window.CADERNO_CONTENT = {
    "origin": "Mediterrâneo",
    "emoji": "🦐",
    "time": "20 min de preparo",
-   "cook": "10 min",
+   "cook": "10 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "600 g de lula limpa em anéis",
@@ -12098,7 +12096,7 @@ window.CADERNO_CONTENT = {
    "origin": "Espanha — Galícia",
    "emoji": "🦐",
    "time": "10 min de preparo",
-   "cook": "50 min",
+   "cook": "50 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "1 polvo de cerca de 1,2 kg limpo",
@@ -12124,9 +12122,9 @@ window.CADERNO_CONTENT = {
    "pt": "Mexilhões ao vinho branco",
    "cat": "Salgados",
    "origin": "França — Bélgica",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
-   "cook": "12 min",
+   "cook": "12 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "1 kg de mexilhões com concha limpos",
@@ -12152,9 +12150,9 @@ window.CADERNO_CONTENT = {
    "pt": "Vieiras seladas na manteiga",
    "cat": "Salgados",
    "origin": "França",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
-   "cook": "5 min",
+   "cook": "5 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "12 vieiras grandes (cerca de 500 g)",
@@ -12179,7 +12177,7 @@ window.CADERNO_CONTENT = {
    "origin": "Mediterrâneo e Atlântico",
    "emoji": "🦐",
    "time": "10 min de preparo",
-   "cook": "12 min",
+   "cook": "12 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "2 lagostas pequenas (cerca de 500 g cada), cortadas ao meio",
@@ -12204,7 +12202,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil — litoral",
    "emoji": "🦐",
    "time": "20 min de preparo",
-   "cook": "30 min",
+   "cook": "30 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "4 caranguejos limpos (cerca de 1,2 kg)",
@@ -12232,7 +12230,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil — São Paulo",
    "emoji": "🍖",
    "time": "15 min de preparo",
-   "cook": "60 min",
+   "cook": "60 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "800 g de pernil de porco em peça",
@@ -12260,7 +12258,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "3 bananas maduras amassadas",
@@ -12290,7 +12288,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "Suco e raspas de 2 laranjas",
@@ -12319,7 +12317,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "Suco e raspas de 2 limões",
@@ -12348,7 +12346,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "Polpa de 3 maracujás (cerca de 3/4 de xícara, coada)",
@@ -12377,7 +12375,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "2 xícaras de abacaxi picado e escorrido",
@@ -12437,7 +12435,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "1 xícara de chocolate em pó (50% cacau)",
@@ -12524,7 +12522,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "55 min",
+   "cook": "55 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "1 kg de mandioca crua descascada e ralada",
@@ -12553,7 +12551,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "500 g de batata-doce cozida e amassada",
@@ -12582,7 +12580,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "2 xícaras de abóbora cozida e amassada",
@@ -12612,7 +12610,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "45 min",
+   "cook": "45 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "3 cenouras médias (cerca de 300 g) descascadas e em rodelas",
@@ -12644,7 +12642,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "3 maçãs descascadas em cubos",
@@ -12675,7 +12673,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "1 pote (170 g) de iogurte natural",
@@ -12704,7 +12702,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "1 xícara de leite em pó (tipo Leite Ninho)",
@@ -12733,7 +12731,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "6 paçocas esfareladas (cerca de 120 g)",
@@ -12762,7 +12760,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "1 xícara de amendoim torrado e moído",
@@ -12791,7 +12789,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "200 g de goiabada em cubos",
@@ -12820,7 +12818,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "150 g de queijo meia cura ou parmesão ralado",
@@ -12848,7 +12846,7 @@ window.CADERNO_CONTENT = {
    "cat": "Doces",
    "origin": "Brasil",
    "emoji": "🍰",
-   "time": "15 min",
+   "time": "15 min de preparo",
    "cook": "sem cozimento (geladeira)",
    "servings": "8 porções",
    "ingredients": [
@@ -12877,7 +12875,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "100 g de castanha-do-pará picada",
@@ -12906,7 +12904,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "1 xícara de polpa de cupuaçu",
@@ -12935,7 +12933,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "1 xícara de polpa de bacuri",
@@ -12964,7 +12962,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "200 g de polpa de açaí sem açúcar",
@@ -12994,7 +12992,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "1 xícara de polpa de buriti",
@@ -13023,7 +13021,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "1 xícara de polpa de cajá",
@@ -13052,7 +13050,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "1/2 xícara de polpa de tamarindo sem sementes",
@@ -13081,7 +13079,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "1 xícara de polpa de graviola sem sementes",
@@ -13110,7 +13108,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍰",
    "time": "20 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "8 porções",
    "ingredients": [
     "1 xícara de polpa de manga batida",
@@ -13138,9 +13136,9 @@ window.CADERNO_CONTENT = {
    "cat": "Doces",
    "origin": "Brasil",
    "emoji": "🍫",
-   "time": "10 min",
-   "cook": "15 min",
-   "servings": 25,
+   "time": "10 min de preparo",
+   "cook": "15 min de cozimento",
+   "servings": "25 porções",
    "ingredients": [
     "1 lata de leite condensado (395 g)",
     "4 colheres (sopa) de leite em pó (tipo Leite Ninho), e mais para enrolar",
@@ -13163,9 +13161,9 @@ window.CADERNO_CONTENT = {
    "cat": "Doces",
    "origin": "Brasil",
    "emoji": "🍫",
-   "time": "10 min",
-   "cook": "15 min",
-   "servings": 25,
+   "time": "10 min de preparo",
+   "cook": "15 min de cozimento",
+   "servings": "25 porções",
    "ingredients": [
     "1 lata de leite condensado (395 g)",
     "5 paçocas esfareladas (cerca de 100 g), e mais 2 para enrolar",
@@ -13188,9 +13186,9 @@ window.CADERNO_CONTENT = {
    "cat": "Doces",
    "origin": "Brasil",
    "emoji": "🍫",
-   "time": "10 min",
-   "cook": "15 min",
-   "servings": 25,
+   "time": "10 min de preparo",
+   "cook": "15 min de cozimento",
+   "servings": "25 porções",
    "ingredients": [
     "1 lata de leite condensado (395 g)",
     "3 colheres (sopa) de doce de leite",
@@ -13214,9 +13212,9 @@ window.CADERNO_CONTENT = {
    "cat": "Doces",
    "origin": "Brasil",
    "emoji": "🍫",
-   "time": "10 min",
-   "cook": "15 min",
-   "servings": 25,
+   "time": "10 min de preparo",
+   "cook": "15 min de cozimento",
+   "servings": "25 porções",
    "ingredients": [
     "1 lata de leite condensado (395 g)",
     "Raspas e suco de 1 limão-siciliano",
@@ -13258,7 +13256,7 @@ window.CADERNO_CONTENT = {
     "Despeje em prato untado, deixe esfriar completamente e enrole bolinhas com as mãos untadas.",
     "Passe no açúcar, granulado ou coco, coloque nas forminhas e sirva."
    ],
-   "history": "Brigadeiro de maracujá tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Brigadeiro de maracujá tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "brigadeiro-de-morango-bicho-de-pe",
@@ -13285,7 +13283,7 @@ window.CADERNO_CONTENT = {
     "Despeje em prato untado, deixe esfriar completamente e enrole bolinhas com as mãos untadas.",
     "Passe no açúcar, granulado ou coco, coloque nas forminhas e sirva."
    ],
-   "history": "Brigadeiro de morango (bicho de pé) tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Brigadeiro de morango (bicho de pé) tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "brigadeiro-de-coco-beijinho",
@@ -13313,7 +13311,7 @@ window.CADERNO_CONTENT = {
     "Despeje em prato untado, deixe esfriar completamente e enrole bolinhas com as mãos untadas.",
     "Passe no coco ralado ou açúcar, espete 1 cravo no centro de cada um, coloque nas forminhas e sirva."
    ],
-   "history": "Brigadeiro de coco (beijinho) tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Brigadeiro de coco (beijinho) tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "brigadeiro-de-amendoim-cajuzinho",
@@ -13342,7 +13340,7 @@ window.CADERNO_CONTENT = {
     "Despeje em prato untado, deixe esfriar e modele em formato de cajuzinho (rolinho com uma ponta), com as mãos untadas.",
     "Passe no açúcar cristal, espete metade de um amendoim na ponta, coloque nas forminhas e sirva."
    ],
-   "history": "Brigadeiro de amendoim (cajuzinho) tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Brigadeiro de amendoim (cajuzinho) tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "brigadeiro-de-cafe",
@@ -13367,9 +13365,9 @@ window.CADERNO_CONTENT = {
     "Em panela de fundo grosso, misture o leite condensado, a manteiga, o sal e o café dissolvido.",
     "Cozinhe em fogo baixo, mexendo sempre, até desgrudar do fundo da panela (ponto de enrolar).",
     "Despeje em prato untado, deixe esfriar completamente e enrole bolinhas com as mãos untadas.",
-    "Passe no açúcar, granulado ou coco, coloque nas forminhas e sirva."
+    "Passe no granulado ou no cacau em pó, coloque nas forminhas e sirva."
    ],
-   "history": "Brigadeiro de café tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Brigadeiro de café tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "brigadeiro-de-pistache",
@@ -13396,7 +13394,7 @@ window.CADERNO_CONTENT = {
     "Despeje em prato untado, deixe esfriar completamente e enrole bolinhas com as mãos untadas.",
     "Passe no açúcar, granulado ou coco, coloque nas forminhas e sirva."
    ],
-   "history": "Brigadeiro de pistache tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Brigadeiro de pistache tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "brigadeiro-de-avela",
@@ -13423,7 +13421,7 @@ window.CADERNO_CONTENT = {
     "Despeje em prato untado, deixe esfriar completamente e enrole bolinhas com as mãos untadas.",
     "Passe no açúcar, granulado ou coco, coloque nas forminhas e sirva."
    ],
-   "history": "Brigadeiro de avelã tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Brigadeiro de avelã tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "brigadeiro-de-doce-de-leite",
@@ -13448,7 +13446,7 @@ window.CADERNO_CONTENT = {
     "Despeje em prato untado, deixe esfriar completamente e enrole bolinhas com as mãos untadas.",
     "Passe no açúcar com canela, coloque nas forminhas e sirva."
    ],
-   "history": "Brigadeiro de doce de leite tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Brigadeiro de doce de leite tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "brigadeiro-de-queijo-com-goiabada",
@@ -13476,7 +13474,7 @@ window.CADERNO_CONTENT = {
     "Deixe esfriar, abra uma porção de massa na mão untada, coloque 1 cubinho de goiabada no centro e feche enrolando.",
     "Passe no açúcar cristal, coloque nas forminhas e sirva."
    ],
-   "history": "Brigadeiro de queijo com goiabada tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Brigadeiro de queijo com goiabada tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "brigadeiro-de-cupuacu",
@@ -13503,7 +13501,7 @@ window.CADERNO_CONTENT = {
     "Despeje em prato untado, deixe esfriar completamente e enrole bolinhas com as mãos untadas.",
     "Passe no açúcar, granulado ou coco, coloque nas forminhas e sirva."
    ],
-   "history": "Brigadeiro de cupuaçu tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Brigadeiro de cupuaçu tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "brigadeiro-de-bacuri",
@@ -13530,7 +13528,7 @@ window.CADERNO_CONTENT = {
     "Despeje em prato untado, deixe esfriar completamente e enrole bolinhas com as mãos untadas.",
     "Passe no açúcar, granulado ou coco, coloque nas forminhas e sirva."
    ],
-   "history": "Brigadeiro de bacuri tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Brigadeiro de bacuri tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "brigadeiro-de-acai",
@@ -13557,7 +13555,7 @@ window.CADERNO_CONTENT = {
     "Despeje em prato untado, deixe esfriar completamente e enrole bolinhas com as mãos untadas.",
     "Passe no açúcar, granulado ou coco, coloque nas forminhas e sirva."
    ],
-   "history": "Brigadeiro de açaí tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Brigadeiro de açaí tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "brigadeiro-de-castanha-do-para",
@@ -13584,7 +13582,7 @@ window.CADERNO_CONTENT = {
     "Despeje em prato untado, deixe esfriar completamente e enrole bolinhas com as mãos untadas.",
     "Passe no açúcar, granulado ou coco, coloque nas forminhas e sirva."
    ],
-   "history": "Brigadeiro de castanha-do-pará tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Brigadeiro de castanha-do-pará tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "brigadeiro-de-rapadura",
@@ -13611,7 +13609,7 @@ window.CADERNO_CONTENT = {
     "Despeje em prato untado, deixe esfriar completamente e enrole bolinhas com as mãos untadas.",
     "Passe no açúcar, granulado ou coco, coloque nas forminhas e sirva."
    ],
-   "history": "Brigadeiro de rapadura tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Brigadeiro de rapadura tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "brigadeiro-de-cachaca-e-limao",
@@ -13640,7 +13638,7 @@ window.CADERNO_CONTENT = {
     "Despeje em prato untado, deixe esfriar completamente e enrole bolinhas com as mãos untadas.",
     "Passe no açúcar, granulado ou coco, coloque nas forminhas e sirva."
    ],
-   "history": "Brigadeiro de cachaça e limão tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Brigadeiro de cachaça e limão tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "brigadeiro-de-chocolate-branco",
@@ -13667,7 +13665,7 @@ window.CADERNO_CONTENT = {
     "Despeje em prato untado, deixe esfriar completamente e enrole bolinhas com as mãos untadas.",
     "Passe no açúcar, granulado ou coco, coloque nas forminhas e sirva."
    ],
-   "history": "Brigadeiro de chocolate branco tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Brigadeiro de chocolate branco tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "mousse-de-maracuja",
@@ -13675,7 +13673,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mousse de maracujá",
    "cat": "Doces",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "8 porções",
@@ -13694,7 +13692,7 @@ window.CADERNO_CONTENT = {
     "Distribua em taças e leve à geladeira por pelo menos 4 horas, até firmar.",
     "Decore com hortelã (e um pouco mais do sabor principal, se tiver) e sirva bem gelado."
    ],
-   "history": "Mousse de maracujá tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Mousse de maracujá tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "sorvete-de-limao",
@@ -13721,7 +13719,7 @@ window.CADERNO_CONTENT = {
     "Volte ao congelador por pelo menos 6 horas (o ideal é de um dia para o outro).",
     "Retire 10 minutos antes de servir para ficar cremoso e faça as bolas com a colher molhada."
    ],
-   "history": "Sorvete de limão tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Sorvete de limão tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "mousse-de-abacaxi",
@@ -13729,7 +13727,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mousse de abacaxi",
    "cat": "Doces",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "8 porções",
@@ -13748,7 +13746,7 @@ window.CADERNO_CONTENT = {
     "Distribua em taças e leve à geladeira por pelo menos 4 horas, até firmar.",
     "Decore e sirva bem gelado."
    ],
-   "history": "Mousse de abacaxi tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Mousse de abacaxi tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "sorvete-de-coco",
@@ -13774,7 +13772,7 @@ window.CADERNO_CONTENT = {
     "Volte ao congelador por pelo menos 6 horas (o ideal é de um dia para o outro).",
     "Retire 10 minutos antes de servir para ficar cremoso e faça as bolas com a colher molhada."
    ],
-   "history": "Sorvete de coco tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Sorvete de coco tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "mousse-de-goiaba",
@@ -13782,7 +13780,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mousse de goiaba",
    "cat": "Doces",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "8 porções",
@@ -13801,7 +13799,7 @@ window.CADERNO_CONTENT = {
     "Distribua em taças e leve à geladeira por pelo menos 4 horas, até firmar.",
     "Decore com hortelã (e um pouco mais do sabor principal, se tiver) e sirva bem gelado."
    ],
-   "history": "Mousse de goiaba tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Mousse de goiaba tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "sorvete-de-banana-caramelizada",
@@ -13830,7 +13828,7 @@ window.CADERNO_CONTENT = {
     "Volte ao congelador por pelo menos 6 horas (o ideal é de um dia para o outro).",
     "Retire 10 minutos antes de servir para ficar cremoso e faça as bolas com a colher molhada."
    ],
-   "history": "Sorvete de banana caramelizada tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Sorvete de banana caramelizada tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "pudim-de-leite-ninho",
@@ -13838,7 +13836,7 @@ window.CADERNO_CONTENT = {
    "pt": "Pudim de leite ninho",
    "cat": "Doces",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "60 min de cozimento",
    "servings": "8 porções",
@@ -13856,7 +13854,7 @@ window.CADERNO_CONTENT = {
     "Despeje na forma caramelizada, cubra com papel-alumínio e asse em banho-maria a 180 °C por cerca de 1 hora, até firmar nas bordas.",
     "Espere esfriar, leve à geladeira por 4 horas e desenforme passando uma faca nas bordas."
    ],
-   "history": "Pudim de leite ninho tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Pudim de leite ninho tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "mousse-de-pacoca",
@@ -13864,7 +13862,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mousse de paçoca",
    "cat": "Doces",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "8 porções",
@@ -13882,7 +13880,7 @@ window.CADERNO_CONTENT = {
     "Distribua em taças e leve à geladeira por pelo menos 4 horas, até firmar.",
     "Decore e sirva bem gelado."
    ],
-   "history": "Mousse de paçoca tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Mousse de paçoca tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "pudim-de-chocolate-branco",
@@ -13908,7 +13906,7 @@ window.CADERNO_CONTENT = {
     "Despeje na forma caramelizada, cubra com papel-alumínio e asse em banho-maria a 180 °C por cerca de 1 hora, até firmar nas bordas.",
     "Espere esfriar, leve à geladeira por 4 horas e desenforme passando uma faca nas bordas."
    ],
-   "history": "Pudim de chocolate branco tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Pudim de chocolate branco tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "mousse-de-cupuacu",
@@ -13916,7 +13914,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mousse de cupuaçu",
    "cat": "Doces",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "8 porções",
@@ -13935,7 +13933,7 @@ window.CADERNO_CONTENT = {
     "Distribua em taças e leve à geladeira por pelo menos 4 horas, até firmar.",
     "Decore com hortelã (e um pouco mais do sabor principal, se tiver) e sirva bem gelado."
    ],
-   "history": "Mousse de cupuaçu tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Mousse de cupuaçu tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "sorvete-de-bacuri",
@@ -13962,7 +13960,7 @@ window.CADERNO_CONTENT = {
     "Volte ao congelador por pelo menos 6 horas (o ideal é de um dia para o outro).",
     "Retire 10 minutos antes de servir para ficar cremoso e faça as bolas com a colher molhada."
    ],
-   "history": "Sorvete de bacuri tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Sorvete de bacuri tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "pudim-de-acai",
@@ -13988,7 +13986,7 @@ window.CADERNO_CONTENT = {
     "Despeje na forma caramelizada, cubra com papel-alumínio e asse em banho-maria a 180 °C por cerca de 1 hora, até firmar nas bordas.",
     "Espere esfriar, leve à geladeira por 4 horas e desenforme passando uma faca nas bordas."
    ],
-   "history": "Pudim de açaí tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Pudim de açaí tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "mousse-de-buriti",
@@ -13996,7 +13994,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mousse de buriti",
    "cat": "Doces",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "8 porções",
@@ -14015,7 +14013,7 @@ window.CADERNO_CONTENT = {
     "Distribua em taças e leve à geladeira por pelo menos 4 horas, até firmar.",
     "Decore e sirva bem gelado."
    ],
-   "history": "Mousse de buriti tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Mousse de buriti tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "sorvete-de-caja",
@@ -14042,7 +14040,7 @@ window.CADERNO_CONTENT = {
     "Volte ao congelador por pelo menos 6 horas (o ideal é de um dia para o outro).",
     "Retire 10 minutos antes de servir para ficar cremoso e faça as bolas com a colher molhada."
    ],
-   "history": "Sorvete de cajá tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Sorvete de cajá tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "pudim-de-graviola",
@@ -14050,7 +14048,7 @@ window.CADERNO_CONTENT = {
    "pt": "Pudim de graviola",
    "cat": "Doces",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "60 min de cozimento",
    "servings": "8 porções",
@@ -14068,7 +14066,7 @@ window.CADERNO_CONTENT = {
     "Despeje na forma caramelizada, cubra com papel-alumínio e asse em banho-maria a 180 °C por cerca de 1 hora, até firmar nas bordas.",
     "Espere esfriar, leve à geladeira por 4 horas e desenforme passando uma faca nas bordas."
    ],
-   "history": "Pudim de graviola tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Pudim de graviola tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "mousse-de-tamarindo",
@@ -14076,7 +14074,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mousse de tamarindo",
    "cat": "Doces",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "8 porções",
@@ -14095,7 +14093,7 @@ window.CADERNO_CONTENT = {
     "Distribua em taças e leve à geladeira por pelo menos 4 horas, até firmar.",
     "Decore e sirva bem gelado."
    ],
-   "history": "Mousse de tamarindo tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Mousse de tamarindo tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "sorvete-de-castanha-do-para",
@@ -14121,7 +14119,7 @@ window.CADERNO_CONTENT = {
     "Volte ao congelador por pelo menos 6 horas (o ideal é de um dia para o outro).",
     "Retire 10 minutos antes de servir para ficar cremoso e faça as bolas com a colher molhada."
    ],
-   "history": "Sorvete de castanha-do-pará tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Sorvete de castanha-do-pará tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "pudim-de-queijo-com-goiabada",
@@ -14129,7 +14127,7 @@ window.CADERNO_CONTENT = {
    "pt": "Pudim de queijo com goiabada",
    "cat": "Doces",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "60 min de cozimento",
    "servings": "8 porções",
@@ -14147,7 +14145,7 @@ window.CADERNO_CONTENT = {
     "Despeje na forma, cubra com papel-alumínio e asse em banho-maria a 180 °C por cerca de 1 hora.",
     "Espere esfriar, leve à geladeira por 4 horas e desenforme."
    ],
-   "history": "Pudim de queijo com goiabada tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Pudim de queijo com goiabada tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "mousse-de-rapadura",
@@ -14155,7 +14153,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mousse de rapadura",
    "cat": "Doces",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "8 porções",
@@ -14175,7 +14173,7 @@ window.CADERNO_CONTENT = {
     "Distribua em taças e leve à geladeira por pelo menos 4 horas, até firmar.",
     "Decore e sirva bem gelado."
    ],
-   "history": "Mousse de rapadura tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Mousse de rapadura tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "sorvete-de-milho-verde",
@@ -14201,7 +14199,7 @@ window.CADERNO_CONTENT = {
     "Volte ao congelador por pelo menos 6 horas (o ideal é de um dia para o outro).",
     "Retire 10 minutos antes de servir para ficar cremoso e faça as bolas com a colher molhada."
    ],
-   "history": "Sorvete de milho verde tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Sorvete de milho verde tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "pudim-de-abobora-com-coco",
@@ -14228,7 +14226,7 @@ window.CADERNO_CONTENT = {
     "Despeje na forma, cubra com papel-alumínio e asse em banho-maria a 180 °C por cerca de 1 hora.",
     "Espere esfriar, leve à geladeira por 4 horas e desenforme."
    ],
-   "history": "Pudim de abóbora com coco tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Pudim de abóbora com coco tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "mousse-de-batata-doce",
@@ -14236,7 +14234,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mousse de batata-doce",
    "cat": "Doces",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "8 porções",
@@ -14255,7 +14253,7 @@ window.CADERNO_CONTENT = {
     "Distribua em taças e leve à geladeira por pelo menos 4 horas, até firmar.",
     "Decore e sirva bem gelado."
    ],
-   "history": "Mousse de batata-doce tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Mousse de batata-doce tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "sorvete-de-mandioca",
@@ -14281,7 +14279,7 @@ window.CADERNO_CONTENT = {
     "Volte ao congelador por pelo menos 6 horas (o ideal é de um dia para o outro).",
     "Retire 10 minutos antes de servir para ficar cremoso e faça as bolas com a colher molhada."
    ],
-   "history": "Sorvete de mandioca tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Sorvete de mandioca tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "pudim-de-tapioca",
@@ -14309,7 +14307,7 @@ window.CADERNO_CONTENT = {
     "Despeje na forma, cubra com papel-alumínio e asse em banho-maria a 180 °C por cerca de 50 minutos.",
     "Espere esfriar, leve à geladeira por 4 horas e desenforme."
    ],
-   "history": "Pudim de tapioca tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Pudim de tapioca tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "mousse-de-cuscuz-de-tapioca",
@@ -14337,7 +14335,7 @@ window.CADERNO_CONTENT = {
     "Distribua em taças e leve à geladeira por pelo menos 4 horas, até firmar.",
     "Decore e sirva bem gelado."
    ],
-   "history": "Mousse de cuscuz de tapioca tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Mousse de cuscuz de tapioca tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "sorvete-de-sagu-de-leite-de-coco",
@@ -14363,7 +14361,7 @@ window.CADERNO_CONTENT = {
     "Leve ao congelador por 2 horas, retire e mexa bem para quebrar os cristais de gelo.",
     "Volte ao congelador por pelo menos 6 horas e retire 10 minutos antes de servir."
    ],
-   "history": "Sorvete de sagu de leite de coco tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Sorvete de sagu de leite de coco tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "pudim-de-canjica-cremosa",
@@ -14389,7 +14387,7 @@ window.CADERNO_CONTENT = {
     "Despeje na forma, cubra com papel-alumínio e asse em banho-maria a 180 °C por cerca de 1 hora.",
     "Espere esfriar, leve à geladeira por 4 horas e desenforme."
    ],
-   "history": "Pudim de canjica cremosa tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Pudim de canjica cremosa tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "escondidinho-de-carne-moida-com-batata",
@@ -14418,7 +14416,7 @@ window.CADERNO_CONTENT = {
     "Cubra com o queijo e leve ao forno a 200 °C por 20 minutos, até gratinar e borbulhar.",
     "Deixe descansar 5 minutos e sirva com arroz branco e salada."
    ],
-   "history": "Escondidinho de carne moída com batata tem origem em Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Escondidinho de carne moída com batata tem origem no Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "escondidinho-de-frango-desfiado-com-mandioca",
@@ -14447,7 +14445,7 @@ window.CADERNO_CONTENT = {
     "Cubra com o queijo e leve ao forno a 200 °C por 20 minutos, até gratinar e borbulhar.",
     "Deixe descansar 5 minutos e sirva com arroz branco e salada."
    ],
-   "history": "Escondidinho de frango desfiado com mandioca tem origem em Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Escondidinho de frango desfiado com mandioca tem origem no Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "escondidinho-de-camarao-com-abobora",
@@ -14476,7 +14474,7 @@ window.CADERNO_CONTENT = {
     "Cubra com o queijo e leve ao forno a 200 °C por 20 minutos, até gratinar e borbulhar.",
     "Deixe descansar 5 minutos e sirva com arroz branco e salada."
    ],
-   "history": "Escondidinho de camarão com abóbora tem origem em Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Escondidinho de camarão com abóbora tem origem no Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "escondidinho-de-carne-seca-com-abobora",
@@ -14486,7 +14484,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil — Nordeste",
    "emoji": "🍖",
    "time": "30 min de preparo",
-   "cook": "70 min",
+   "cook": "70 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "600 g de carne-seca",
@@ -14505,7 +14503,7 @@ window.CADERNO_CONTENT = {
     "Cubra com o queijo e leve ao forno a 200 °C por 20 minutos, até gratinar e borbulhar.",
     "Deixe descansar 5 minutos e sirva com arroz branco e salada."
    ],
-   "history": "Escondidinho de carne-seca com abóbora tem origem em Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Escondidinho de carne-seca com abóbora tem origem no Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "escondidinho-de-bacalhau-com-batata",
@@ -14515,7 +14513,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil — Nordeste",
    "emoji": "🐟",
    "time": "30 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "600 g de bacalhau salgado",
@@ -14534,7 +14532,7 @@ window.CADERNO_CONTENT = {
     "Cubra com o queijo e leve ao forno a 200 °C por 20 minutos, até gratinar e borbulhar.",
     "Deixe descansar 5 minutos e sirva com arroz branco e salada."
    ],
-   "history": "Escondidinho de bacalhau com batata tem origem em Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Escondidinho de bacalhau com batata tem origem no Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "escondidinho-de-frango-com-catupiry-com-batata",
@@ -14564,7 +14562,7 @@ window.CADERNO_CONTENT = {
     "Cubra com o queijo e leve ao forno a 200 °C por 20 minutos, até gratinar e borbulhar.",
     "Deixe descansar 5 minutos e sirva com arroz branco e salada."
    ],
-   "history": "Escondidinho de frango com catupiry com batata tem origem em Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Escondidinho de frango com catupiry com batata tem origem no Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "escondidinho-de-calabresa-com-mandioca",
@@ -14572,7 +14570,7 @@ window.CADERNO_CONTENT = {
    "pt": "Escondidinho de calabresa com mandioca",
    "cat": "Salgados",
    "origin": "Brasil — Nordeste",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "30 min de preparo",
    "cook": "25 min de cozimento",
    "servings": "6 porções",
@@ -14593,7 +14591,7 @@ window.CADERNO_CONTENT = {
     "Cubra com o queijo e leve ao forno a 200 °C por 20 minutos, até gratinar e borbulhar.",
     "Deixe descansar 5 minutos e sirva com arroz branco e salada."
    ],
-   "history": "Escondidinho de calabresa com mandioca tem origem em Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Escondidinho de calabresa com mandioca tem origem no Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "escondidinho-de-legumes-com-batata-doce",
@@ -14601,7 +14599,7 @@ window.CADERNO_CONTENT = {
    "pt": "Escondidinho de legumes com batata-doce",
    "cat": "Salgados",
    "origin": "Brasil — Nordeste",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "30 min de preparo",
    "cook": "25 min de cozimento",
    "servings": "6 porções",
@@ -14622,7 +14620,7 @@ window.CADERNO_CONTENT = {
     "Cubra com o queijo e leve ao forno a 200 °C por 20 minutos, até gratinar e borbulhar.",
     "Deixe descansar 5 minutos e sirva com arroz branco e salada."
    ],
-   "history": "Escondidinho de legumes com batata-doce tem origem em Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Escondidinho de legumes com batata-doce tem origem no Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "escondidinho-de-peixe-com-mandioca",
@@ -14651,7 +14649,7 @@ window.CADERNO_CONTENT = {
     "Cubra com o queijo e leve ao forno a 200 °C por 20 minutos, até gratinar e borbulhar.",
     "Deixe descansar 5 minutos e sirva com arroz branco e salada."
    ],
-   "history": "Escondidinho de peixe com mandioca tem origem em Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Escondidinho de peixe com mandioca tem origem no Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "escondidinho-de-caranguejo-com-mandioca",
@@ -14671,7 +14669,8 @@ window.CADERNO_CONTENT = {
     "1 cebola picada",
     "2 dentes de alho picados",
     "200 g de queijo muçarela ou coalho ralado",
-    "Sal e pimenta-do-reino a gosto"
+    "Sal e pimenta-do-reino a gosto",
+    "Cheiro-verde picado a gosto"
    ],
    "steps": [
     "Cozinhe a base do purê em água com sal até desmanchar, escorra bem e amasse com a manteiga e o leite até ficar cremoso.",
@@ -14680,7 +14679,7 @@ window.CADERNO_CONTENT = {
     "Cubra com o queijo e leve ao forno a 200 °C por 20 minutos, até gratinar e borbulhar.",
     "Deixe descansar 5 minutos e sirva com arroz branco e salada."
    ],
-   "history": "Escondidinho de caranguejo com mandioca tem origem em Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Escondidinho de caranguejo com mandioca tem origem no Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "escondidinho-de-frango-caipira-com-polenta",
@@ -14690,7 +14689,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil — Nordeste",
    "emoji": "🍗",
    "time": "30 min de preparo",
-   "cook": "70 min",
+   "cook": "70 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "1 frango caipira em pedaços (cerca de 1,2 kg)",
@@ -14709,7 +14708,7 @@ window.CADERNO_CONTENT = {
     "Num refratário untado, espalhe metade da polenta, o frango e o restante da polenta; cubra com o queijo.",
     "Leve ao forno a 200 °C por 15 minutos, até gratinar, e sirva."
    ],
-   "history": "Escondidinho de frango caipira com polenta tem origem em Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Escondidinho de frango caipira com polenta tem origem no Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "escondidinho-de-rabada-com-mandioca",
@@ -14717,9 +14716,9 @@ window.CADERNO_CONTENT = {
    "pt": "Escondidinho de rabada com mandioca",
    "cat": "Salgados",
    "origin": "Brasil — Nordeste",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "30 min de preparo",
-   "cook": "80 min",
+   "cook": "80 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "1 kg de rabada em pedaços",
@@ -14738,7 +14737,7 @@ window.CADERNO_CONTENT = {
     "Cubra com o queijo e leve ao forno a 200 °C por 20 minutos, até gratinar e borbulhar.",
     "Deixe descansar 5 minutos e sirva com arroz branco e salada."
    ],
-   "history": "Escondidinho de rabada com mandioca tem origem em Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Escondidinho de rabada com mandioca tem origem no Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "escondidinho-de-linguica-com-batata",
@@ -14746,7 +14745,7 @@ window.CADERNO_CONTENT = {
    "pt": "Escondidinho de linguiça com batata",
    "cat": "Salgados",
    "origin": "Brasil — Nordeste",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "30 min de preparo",
    "cook": "25 min de cozimento",
    "servings": "6 porções",
@@ -14767,7 +14766,7 @@ window.CADERNO_CONTENT = {
     "Cubra com o queijo e leve ao forno a 200 °C por 20 minutos, até gratinar e borbulhar.",
     "Deixe descansar 5 minutos e sirva com arroz branco e salada."
    ],
-   "history": "Escondidinho de linguiça com batata tem origem em Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Escondidinho de linguiça com batata tem origem no Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "escondidinho-de-queijo-coalho-com-abobora",
@@ -14796,7 +14795,7 @@ window.CADERNO_CONTENT = {
     "Cubra com o queijo e leve ao forno a 200 °C por 20 minutos, até gratinar e borbulhar.",
     "Deixe descansar 5 minutos e sirva com arroz branco e salada."
    ],
-   "history": "Escondidinho de queijo coalho com abóbora tem origem em Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Escondidinho de queijo coalho com abóbora tem origem no Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "escondidinho-de-camarao-seco-com-mandioca",
@@ -14825,7 +14824,7 @@ window.CADERNO_CONTENT = {
     "Cubra com o queijo e leve ao forno a 200 °C por 20 minutos, até gratinar e borbulhar.",
     "Deixe descansar 5 minutos e sirva com arroz branco e salada."
    ],
-   "history": "Escondidinho de camarão seco com mandioca tem origem em Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Escondidinho de camarão seco com mandioca tem origem no Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "escondidinho-de-charque-com-abobora",
@@ -14835,7 +14834,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil — Nordeste",
    "emoji": "🎃",
    "time": "30 min de preparo",
-   "cook": "70 min",
+   "cook": "70 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "600 g de charque",
@@ -14854,7 +14853,7 @@ window.CADERNO_CONTENT = {
     "Cubra com o queijo e leve ao forno a 200 °C por 20 minutos, até gratinar e borbulhar.",
     "Deixe descansar 5 minutos e sirva com arroz branco e salada."
    ],
-   "history": "Escondidinho de charque com abóbora tem origem em Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Escondidinho de charque com abóbora tem origem no Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "escondidinho-de-frango-com-batata-doce",
@@ -14883,7 +14882,7 @@ window.CADERNO_CONTENT = {
     "Cubra com o queijo e leve ao forno a 200 °C por 20 minutos, até gratinar e borbulhar.",
     "Deixe descansar 5 minutos e sirva com arroz branco e salada."
    ],
-   "history": "Escondidinho de frango com batata-doce tem origem em Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Escondidinho de frango com batata-doce tem origem no Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "escondidinho-de-carne-de-panela-com-mandioca",
@@ -14893,7 +14892,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil — Nordeste",
    "emoji": "🍖",
    "time": "30 min de preparo",
-   "cook": "70 min",
+   "cook": "70 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "800 g de acém ou paleta em cubos (carne de panela)",
@@ -14912,7 +14911,7 @@ window.CADERNO_CONTENT = {
     "Cubra com o queijo e leve ao forno a 200 °C por 20 minutos, até gratinar e borbulhar.",
     "Deixe descansar 5 minutos e sirva com arroz branco e salada."
    ],
-   "history": "Escondidinho de carne de panela com mandioca tem origem em Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Escondidinho de carne de panela com mandioca tem origem no Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "escondidinho-de-siri-com-mandioca",
@@ -14932,7 +14931,8 @@ window.CADERNO_CONTENT = {
     "1 cebola picada",
     "2 dentes de alho picados",
     "200 g de queijo muçarela ou coalho ralado",
-    "Sal e pimenta-do-reino a gosto"
+    "Sal e pimenta-do-reino a gosto",
+    "Cheiro-verde picado a gosto"
    ],
    "steps": [
     "Cozinhe a base do purê em água com sal até desmanchar, escorra bem e amasse com a manteiga e o leite até ficar cremoso.",
@@ -14941,7 +14941,7 @@ window.CADERNO_CONTENT = {
     "Cubra com o queijo e leve ao forno a 200 °C por 20 minutos, até gratinar e borbulhar.",
     "Deixe descansar 5 minutos e sirva com arroz branco e salada."
    ],
-   "history": "Escondidinho de siri com mandioca tem origem em Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Escondidinho de siri com mandioca tem origem no Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "escondidinho-de-sururu-com-mandioca",
@@ -14961,7 +14961,8 @@ window.CADERNO_CONTENT = {
     "1 cebola picada",
     "2 dentes de alho picados",
     "200 g de queijo muçarela ou coalho ralado",
-    "Sal e pimenta-do-reino a gosto"
+    "Sal e pimenta-do-reino a gosto",
+    "Cheiro-verde picado a gosto"
    ],
    "steps": [
     "Cozinhe a base do purê em água com sal até desmanchar, escorra bem e amasse com a manteiga e o leite até ficar cremoso.",
@@ -14970,7 +14971,7 @@ window.CADERNO_CONTENT = {
     "Cubra com o queijo e leve ao forno a 200 °C por 20 minutos, até gratinar e borbulhar.",
     "Deixe descansar 5 minutos e sirva com arroz branco e salada."
    ],
-   "history": "Escondidinho de sururu com mandioca tem origem em Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Escondidinho de sururu com mandioca tem origem no Brasil — Nordeste. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "farofa-de-banana-da-terra",
@@ -14978,7 +14979,7 @@ window.CADERNO_CONTENT = {
    "pt": "Farofa de banana-da-terra",
    "cat": "Acompanhamentos",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "10 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "4 porções",
@@ -14997,7 +14998,7 @@ window.CADERNO_CONTENT = {
     "Tempere com sal e pimenta e continue mexendo por 5 a 8 minutos, até a farofa ficar crocante e dourada.",
     "Desligue, misture o cheiro-verde e sirva como acompanhamento."
    ],
-   "history": "Farofa de banana-da-terra tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Farofa de banana-da-terra tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "farofa-de-bacon-e-cebola",
@@ -15005,7 +15006,7 @@ window.CADERNO_CONTENT = {
    "pt": "Farofa de bacon e cebola",
    "cat": "Acompanhamentos",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "10 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "4 porções",
@@ -15024,7 +15025,7 @@ window.CADERNO_CONTENT = {
     "Tempere com sal e pimenta e continue mexendo por 5 a 8 minutos, até a farofa ficar crocante e dourada.",
     "Desligue, misture o cheiro-verde e sirva como acompanhamento."
    ],
-   "history": "Farofa de bacon e cebola tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Farofa de bacon e cebola tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "farofa-de-alho-dourado",
@@ -15032,7 +15033,7 @@ window.CADERNO_CONTENT = {
    "pt": "Farofa de alho dourado",
    "cat": "Acompanhamentos",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "10 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "4 porções",
@@ -15050,7 +15051,7 @@ window.CADERNO_CONTENT = {
     "Tempere com sal e pimenta e continue mexendo por 5 a 8 minutos, até a farofa ficar crocante e dourada.",
     "Desligue, misture o cheiro-verde e sirva como acompanhamento."
    ],
-   "history": "Farofa de alho dourado tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Farofa de alho dourado tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "farofa-de-ovo-mexido",
@@ -15058,7 +15059,7 @@ window.CADERNO_CONTENT = {
    "pt": "Farofa de ovo mexido",
    "cat": "Acompanhamentos",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "10 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "4 porções",
@@ -15077,7 +15078,7 @@ window.CADERNO_CONTENT = {
     "Tempere com sal e pimenta e continue mexendo por 5 a 8 minutos, até a farofa ficar crocante e dourada.",
     "Desligue, misture o cheiro-verde e sirva como acompanhamento."
    ],
-   "history": "Farofa de ovo mexido tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Farofa de ovo mexido tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "farofa-de-couve-fatiada",
@@ -15085,7 +15086,7 @@ window.CADERNO_CONTENT = {
    "pt": "Farofa de couve fatiada",
    "cat": "Acompanhamentos",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "10 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "4 porções",
@@ -15104,7 +15105,7 @@ window.CADERNO_CONTENT = {
     "Tempere com sal e pimenta e continue mexendo por 5 a 8 minutos, até a farofa ficar crocante e dourada.",
     "Desligue, misture o cheiro-verde e sirva como acompanhamento."
    ],
-   "history": "Farofa de couve fatiada tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Farofa de couve fatiada tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "farofa-de-cenoura-ralada",
@@ -15112,7 +15113,7 @@ window.CADERNO_CONTENT = {
    "pt": "Farofa de cenoura ralada",
    "cat": "Acompanhamentos",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "10 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "4 porções",
@@ -15131,7 +15132,7 @@ window.CADERNO_CONTENT = {
     "Tempere com sal e pimenta e continue mexendo por 5 a 8 minutos, até a farofa ficar crocante e dourada.",
     "Desligue, misture o cheiro-verde e sirva como acompanhamento."
    ],
-   "history": "Farofa de cenoura ralada tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Farofa de cenoura ralada tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "farofa-de-abacaxi",
@@ -15139,7 +15140,7 @@ window.CADERNO_CONTENT = {
    "pt": "Farofa de abacaxi",
    "cat": "Acompanhamentos",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "10 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "4 porções",
@@ -15158,7 +15159,7 @@ window.CADERNO_CONTENT = {
     "Tempere com sal e pimenta e continue mexendo por 5 a 8 minutos, até a farofa ficar crocante e dourada.",
     "Desligue, misture o cheiro-verde e sirva como acompanhamento."
    ],
-   "history": "Farofa de abacaxi tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Farofa de abacaxi tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "farofa-de-castanha-do-para",
@@ -15166,7 +15167,7 @@ window.CADERNO_CONTENT = {
    "pt": "Farofa de castanha-do-pará",
    "cat": "Acompanhamentos",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "10 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "4 porções",
@@ -15185,7 +15186,7 @@ window.CADERNO_CONTENT = {
     "Tempere com sal e pimenta e continue mexendo por 5 a 8 minutos, até a farofa ficar crocante e dourada.",
     "Desligue, misture a castanha-do-pará picada e o cheiro-verde e sirva como acompanhamento."
    ],
-   "history": "Farofa de castanha-do-pará tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Farofa de castanha-do-pará tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "farofa-de-castanha-de-caju",
@@ -15193,7 +15194,7 @@ window.CADERNO_CONTENT = {
    "pt": "Farofa de castanha de caju",
    "cat": "Acompanhamentos",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "10 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "4 porções",
@@ -15212,7 +15213,7 @@ window.CADERNO_CONTENT = {
     "Tempere com sal e pimenta e continue mexendo por 5 a 8 minutos, até a farofa ficar crocante e dourada.",
     "Desligue, misture a castanha de caju picada e o cheiro-verde e sirva como acompanhamento."
    ],
-   "history": "Farofa de castanha de caju tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Farofa de castanha de caju tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "farofa-de-linguica-calabresa",
@@ -15220,7 +15221,7 @@ window.CADERNO_CONTENT = {
    "pt": "Farofa de linguiça calabresa",
    "cat": "Acompanhamentos",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "10 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "4 porções",
@@ -15239,7 +15240,7 @@ window.CADERNO_CONTENT = {
     "Tempere com sal e pimenta e continue mexendo por 5 a 8 minutos, até a farofa ficar crocante e dourada.",
     "Desligue, misture o cheiro-verde e sirva como acompanhamento."
    ],
-   "history": "Farofa de linguiça calabresa tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Farofa de linguiça calabresa tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "farofa-de-carne-seca",
@@ -15266,7 +15267,7 @@ window.CADERNO_CONTENT = {
     "Tempere com sal e pimenta e continue mexendo por 5 a 8 minutos, até a farofa ficar crocante e dourada.",
     "Desligue, misture o cheiro-verde e sirva como acompanhamento."
    ],
-   "history": "Farofa de carne-seca tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Farofa de carne-seca tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "farofa-de-camarao-seco",
@@ -15293,7 +15294,7 @@ window.CADERNO_CONTENT = {
     "Tempere com sal e pimenta e continue mexendo por 5 a 8 minutos, até a farofa ficar crocante e dourada.",
     "Desligue, misture o cheiro-verde e sirva como acompanhamento."
    ],
-   "history": "Farofa de camarão seco tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Farofa de camarão seco tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "farofa-de-dende-e-cebola",
@@ -15301,7 +15302,7 @@ window.CADERNO_CONTENT = {
    "pt": "Farofa de dendê e cebola",
    "cat": "Acompanhamentos",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "10 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "4 porções",
@@ -15319,7 +15320,7 @@ window.CADERNO_CONTENT = {
     "Tempere com sal e pimenta e continue mexendo por 5 a 8 minutos, até a farofa ficar crocante e dourada.",
     "Desligue, misture o cheiro-verde e sirva como acompanhamento."
    ],
-   "history": "Farofa de dendê e cebola tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Farofa de dendê e cebola tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "farofa-de-farinha-d-agua-com-manteiga-de-garrafa",
@@ -15327,7 +15328,7 @@ window.CADERNO_CONTENT = {
    "pt": "Farofa de farinha d'água com manteiga de garrafa",
    "cat": "Acompanhamentos",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "10 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "4 porções",
@@ -15345,7 +15346,7 @@ window.CADERNO_CONTENT = {
     "Tempere com sal e pimenta e continue mexendo por 5 a 8 minutos, até a farofa ficar crocante e dourada.",
     "Desligue, misture o cheiro-verde e sirva como acompanhamento."
    ],
-   "history": "Farofa de farinha d'água com manteiga de garrafa tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Farofa de farinha d'água com manteiga de garrafa tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "farofa-de-milho-verde",
@@ -15372,7 +15373,7 @@ window.CADERNO_CONTENT = {
     "Tempere com sal e pimenta e continue mexendo por 5 a 8 minutos, até a farofa ficar crocante e dourada.",
     "Desligue, misture o cheiro-verde e sirva como acompanhamento."
    ],
-   "history": "Farofa de milho verde tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Farofa de milho verde tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "farofa-de-ervilha-e-cenoura",
@@ -15380,7 +15381,7 @@ window.CADERNO_CONTENT = {
    "pt": "Farofa de ervilha e cenoura",
    "cat": "Acompanhamentos",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "10 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "4 porções",
@@ -15400,7 +15401,7 @@ window.CADERNO_CONTENT = {
     "Tempere com sal e pimenta e continue mexendo por 5 a 8 minutos, até a farofa ficar crocante e dourada.",
     "Desligue, misture a ervilha e o cheiro-verde e sirva como acompanhamento."
    ],
-   "history": "Farofa de ervilha e cenoura tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Farofa de ervilha e cenoura tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "farofa-de-queijo-coalho",
@@ -15408,7 +15409,7 @@ window.CADERNO_CONTENT = {
    "pt": "Farofa de queijo coalho",
    "cat": "Acompanhamentos",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "10 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "4 porções",
@@ -15427,7 +15428,7 @@ window.CADERNO_CONTENT = {
     "Tempere com sal e pimenta e continue mexendo por 5 a 8 minutos, até a farofa ficar crocante e dourada.",
     "Desligue, misture o queijo coalho dourado e o cheiro-verde e sirva como acompanhamento."
    ],
-   "history": "Farofa de queijo coalho tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Farofa de queijo coalho tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "farofa-de-amendoim",
@@ -15435,7 +15436,7 @@ window.CADERNO_CONTENT = {
    "pt": "Farofa de amendoim",
    "cat": "Acompanhamentos",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "10 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "4 porções",
@@ -15454,7 +15455,7 @@ window.CADERNO_CONTENT = {
     "Tempere com sal e pimenta e continue mexendo por 5 a 8 minutos, até a farofa ficar crocante e dourada.",
     "Desligue, misture o amendoim picado e o cheiro-verde e sirva como acompanhamento."
    ],
-   "history": "Farofa de amendoim tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Farofa de amendoim tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "farofa-de-uva-passa-e-nozes",
@@ -15462,7 +15463,7 @@ window.CADERNO_CONTENT = {
    "pt": "Farofa de uva-passa e nozes",
    "cat": "Acompanhamentos",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "10 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "4 porções",
@@ -15482,7 +15483,7 @@ window.CADERNO_CONTENT = {
     "Tempere com sal e pimenta e continue mexendo por 5 a 8 minutos, até a farofa ficar crocante e dourada.",
     "Desligue, misture as nozes, a uva-passa e o cheiro-verde e sirva como acompanhamento."
    ],
-   "history": "Farofa de uva-passa e nozes tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Farofa de uva-passa e nozes tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "farofa-de-cebola-caramelizada",
@@ -15490,9 +15491,9 @@ window.CADERNO_CONTENT = {
    "pt": "Farofa de cebola caramelizada",
    "cat": "Acompanhamentos",
    "origin": "Brasil",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "10 min de preparo",
-   "cook": "30 min",
+   "cook": "30 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "2 cebolas grandes fatiadas finas",
@@ -15508,7 +15509,7 @@ window.CADERNO_CONTENT = {
     "Tempere com sal e pimenta e continue mexendo por 5 a 8 minutos, até a farofa ficar crocante e dourada.",
     "Desligue, misture o cheiro-verde e sirva como acompanhamento."
    ],
-   "history": "Farofa de cebola caramelizada tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Farofa de cebola caramelizada tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "arroz-de-galinha-caipira",
@@ -15518,7 +15519,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍗",
    "time": "10 min de preparo",
-   "cook": "55 min",
+   "cook": "55 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "1 galinha caipira em pedaços (cerca de 1,2 kg)",
@@ -15537,7 +15538,7 @@ window.CADERNO_CONTENT = {
     "Desligue e deixe descansar tampado por 10 minutos para o arroz terminar no vapor.",
     "Solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz de galinha caipira tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Arroz de galinha caipira tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "arroz-de-carreteiro-de-charque",
@@ -15596,7 +15597,7 @@ window.CADERNO_CONTENT = {
     "Espalhe o camarão reservado sobre o arroz quente antes do descanso, para terminar no vapor.",
     "Solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz de camarão tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Arroz de camarão tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "arroz-de-peixe",
@@ -15627,7 +15628,7 @@ window.CADERNO_CONTENT = {
     "Espalhe o peixe reservado sobre o arroz quente antes do descanso, para terminar no vapor.",
     "Solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz de peixe tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Arroz de peixe tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "arroz-de-frango-desfiado",
@@ -15656,7 +15657,7 @@ window.CADERNO_CONTENT = {
     "Desligue e deixe descansar tampado por 10 minutos para o arroz terminar no vapor.",
     "Solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz de frango desfiado tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Arroz de frango desfiado tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "arroz-de-linguica-e-couve",
@@ -15687,7 +15688,7 @@ window.CADERNO_CONTENT = {
     "Espalhe a couve fatiada sobre o arroz quente antes do descanso, para murchar no vapor.",
     "Solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz de linguiça e couve tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Arroz de linguiça e couve tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "arroz-de-carne-seca-e-abobora",
@@ -15717,7 +15718,7 @@ window.CADERNO_CONTENT = {
     "Desligue e deixe descansar tampado por 10 minutos para o arroz terminar no vapor.",
     "Solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz de carne-seca e abóbora tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Arroz de carne-seca e abóbora tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "arroz-de-pequi",
@@ -15778,7 +15779,7 @@ window.CADERNO_CONTENT = {
     "Espalhe a ervilha sobre o arroz quente antes do descanso.",
     "Solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz de milho e ervilha tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Arroz de milho e ervilha tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "arroz-de-brocolis",
@@ -15808,7 +15809,7 @@ window.CADERNO_CONTENT = {
     "Espalhe os floretes de brócolis sobre o arroz quente antes do descanso, para cozinharem no vapor e ficarem verdes.",
     "Solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz de brócolis tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Arroz de brócolis tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "arroz-de-cenoura-e-vagem",
@@ -15838,7 +15839,7 @@ window.CADERNO_CONTENT = {
     "Desligue e deixe descansar tampado por 10 minutos para o arroz terminar no vapor.",
     "Solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz de cenoura e vagem tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Arroz de cenoura e vagem tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "arroz-de-coco-e-camarao-seco",
@@ -15868,7 +15869,7 @@ window.CADERNO_CONTENT = {
     "Desligue e deixe descansar tampado por 10 minutos para o arroz terminar no vapor.",
     "Solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz de coco e camarão seco tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Arroz de coco e camarão seco tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "arroz-de-dende-e-camarao-seco",
@@ -15898,7 +15899,7 @@ window.CADERNO_CONTENT = {
     "Desligue e deixe descansar tampado por 10 minutos para o arroz terminar no vapor.",
     "Solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz de dendê e camarão seco tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Arroz de dendê e camarão seco tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "arroz-de-castanha-do-para",
@@ -15927,7 +15928,7 @@ window.CADERNO_CONTENT = {
     "Desligue e deixe descansar tampado por 10 minutos para o arroz terminar no vapor.",
     "Solte com um garfo, misture a castanha-do-pará picada e o cheiro-verde e sirva."
    ],
-   "history": "Arroz de castanha-do-pará tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Arroz de castanha-do-pará tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "arroz-de-palmito",
@@ -15957,7 +15958,7 @@ window.CADERNO_CONTENT = {
     "Espalhe o palmito sobre o arroz quente antes do descanso, só para aquecer.",
     "Solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz de palmito tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Arroz de palmito tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "arroz-de-frutos-do-mar",
@@ -15987,7 +15988,7 @@ window.CADERNO_CONTENT = {
     "Espalhe os frutos do mar com o caldo sobre o arroz quente antes do descanso, para terminarem no vapor.",
     "Solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz de frutos do mar tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Arroz de frutos do mar tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "arroz-de-bacalhau",
@@ -16016,7 +16017,7 @@ window.CADERNO_CONTENT = {
     "Desligue e deixe descansar tampado por 10 minutos para o arroz terminar no vapor.",
     "Solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz de bacalhau tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Arroz de bacalhau tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "arroz-de-peru-desfiado",
@@ -16045,7 +16046,7 @@ window.CADERNO_CONTENT = {
     "Desligue e deixe descansar tampado por 10 minutos para o arroz terminar no vapor.",
     "Solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz de peru desfiado tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Arroz de peru desfiado tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "arroz-de-legumes-da-horta",
@@ -16075,7 +16076,7 @@ window.CADERNO_CONTENT = {
     "Desligue e deixe descansar tampado por 10 minutos para o arroz terminar no vapor.",
     "Solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz de legumes da horta tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Arroz de legumes da horta tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "arroz-de-alho-e-cheiro-verde",
@@ -16104,7 +16105,7 @@ window.CADERNO_CONTENT = {
     "Desligue e deixe descansar tampado por 10 minutos para o arroz terminar no vapor.",
     "Solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz de alho e cheiro-verde tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Arroz de alho e cheiro-verde tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "feijao-carioca-com-bacon",
@@ -16133,7 +16134,7 @@ window.CADERNO_CONTENT = {
     "Cozinhe mais 10 minutos em fogo baixo, ajuste o sal e finalize com cheiro-verde.",
     "Sirva com arroz branco, farofa e couve fatiada fina."
    ],
-   "history": "Feijão carioca com bacon tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Feijão carioca com bacon tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "feijao-preto-com-linguica",
@@ -16162,7 +16163,7 @@ window.CADERNO_CONTENT = {
     "Cozinhe mais 10 minutos em fogo baixo, ajuste o sal e finalize com cheiro-verde.",
     "Sirva com arroz branco, farofa, couve fatiada e laranja."
    ],
-   "history": "Feijão preto com linguiça tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Feijão preto com linguiça tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "feijao-fradinho-com-vinagrete",
@@ -16172,7 +16173,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🫘",
    "time": "15 min de preparo",
-   "cook": "25 min",
+   "cook": "25 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "2 xícaras de feijão fradinho escolhido",
@@ -16189,7 +16190,7 @@ window.CADERNO_CONTENT = {
     "Junte o feijão frio ao vinagrete, misture o cheiro-verde e ajuste o sal.",
     "Leve à geladeira por 30 minutos e sirva frio ou em temperatura ambiente, como salada ou acompanhamento."
    ],
-   "history": "Feijão fradinho com vinagrete tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Feijão fradinho com vinagrete tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "feijao-de-corda-com-queijo-coalho",
@@ -16217,7 +16218,7 @@ window.CADERNO_CONTENT = {
     "Cozinhe mais 10 minutos em fogo baixo e ajuste o sal (o queijo já é salgado).",
     "Desligue o fogo, misture os cubos de queijo coalho e o cheiro-verde, tampe por 3 minutos para o queijo amolecer e sirva."
    ],
-   "history": "Feijão de corda com queijo coalho tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Feijão de corda com queijo coalho tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "feijao-tropeiro-mineiro",
@@ -16286,7 +16287,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🫘",
    "time": "15 min de preparo",
-   "cook": "60 min",
+   "cook": "60 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "2 xícaras de feijão branco demolhado",
@@ -16306,7 +16307,7 @@ window.CADERNO_CONTENT = {
     "Misture as carnes ao feijão e cozinhe em fogo baixo por 20 minutos, até o caldo engrossar; ajuste o sal e finalize com cheiro-verde.",
     "Sirva com arroz branco, farofa, couve fatiada e laranja."
    ],
-   "history": "Feijoada de feijão branco tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Feijoada de feijão branco tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "feijao-verde-com-nata",
@@ -16316,7 +16317,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🫘",
    "time": "15 min de preparo",
-   "cook": "25 min",
+   "cook": "25 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "500 g de feijão verde fresco debulhado",
@@ -16332,7 +16333,7 @@ window.CADERNO_CONTENT = {
     "Abaixe o fogo, junte a nata e mexa por 2 minutos, sem deixar ferver forte, até ficar cremoso.",
     "Ajuste o sal, finalize com cheiro-verde e sirva."
    ],
-   "history": "Feijão verde com nata tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Feijão verde com nata tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "feijao-com-mocoto",
@@ -16342,7 +16343,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🫘",
    "time": "15 min de preparo",
-   "cook": "90 min",
+   "cook": "90 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "1 kg de mocotó limpo em pedaços",
@@ -16359,7 +16360,7 @@ window.CADERNO_CONTENT = {
     "Refogue a cebola e o alho no óleo até dourar, misture ao feijão e amasse alguns grãos para engrossar.",
     "Cozinhe mais 10 minutos em fogo baixo, ajuste o sal e finalize com cheiro-verde."
    ],
-   "history": "Feijão com mocotó tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Feijão com mocotó tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "feijao-com-rabada",
@@ -16369,7 +16370,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🫘",
    "time": "15 min de preparo",
-   "cook": "80 min",
+   "cook": "80 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "1 kg de rabada em pedaços",
@@ -16386,7 +16387,7 @@ window.CADERNO_CONTENT = {
     "Refogue a cebola e o alho até dourar, misture ao feijão e amasse alguns grãos para engrossar.",
     "Cozinhe mais 10 minutos em fogo baixo, ajuste o sal e finalize com cheiro-verde."
    ],
-   "history": "Feijão com rabada tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Feijão com rabada tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "feijao-com-carne-seca-e-abobora",
@@ -16396,7 +16397,7 @@ window.CADERNO_CONTENT = {
    "origin": "Brasil",
    "emoji": "🍖",
    "time": "15 min de preparo",
-   "cook": "60 min",
+   "cook": "60 min de cozimento",
    "servings": "6 porções",
    "ingredients": [
     "2 xícaras de feijão carioca demolhado",
@@ -16414,7 +16415,7 @@ window.CADERNO_CONTENT = {
     "Refogue a cebola e o alho, junte a carne-seca e frite até dourar; misture ao feijão.",
     "Acrescente a abóbora em cubos e cozinhe em fogo baixo por 15 minutos, até a abóbora ficar macia sem desmanchar; ajuste o sal e finalize com cheiro-verde."
    ],
-   "history": "Feijão com carne-seca e abóbora tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Feijão com carne-seca e abóbora tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "feijao-andu-com-bacon",
@@ -16443,7 +16444,7 @@ window.CADERNO_CONTENT = {
     "Cozinhe mais 10 minutos em fogo baixo, ajuste o sal e finalize com cheiro-verde.",
     "Sirva com arroz branco, farofa e couve fatiada fina."
    ],
-   "history": "Feijão andu com bacon tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Feijão andu com bacon tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "feijao-manteiguinha-com-camarao-seco",
@@ -16471,7 +16472,7 @@ window.CADERNO_CONTENT = {
     "Misture o refogado ao feijão com um pouco do caldo e cozinhe mais 10 minutos em fogo baixo.",
     "Ajuste o sal e finalize com cheiro-verde ou coentro; sirva com arroz branco e farinha d'água."
    ],
-   "history": "Feijão manteiguinha com camarão seco tem origem em Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
+   "history": "Feijão manteiguinha com camarão seco tem origem no Brasil. É daquelas receitas afetivas que passam de mãe para filha e aparecem na mesa de domingo e nas festas de família."
   },
   {
    "id": "sopa-de-cebola-gratinada",
@@ -16481,7 +16482,7 @@ window.CADERNO_CONTENT = {
    "origin": "França — Paris",
    "emoji": "🍜",
    "time": "15 min de preparo",
-   "cook": "70 min",
+   "cook": "70 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "800 g de cebola fatiada fina",
@@ -16501,7 +16502,7 @@ window.CADERNO_CONTENT = {
     "Torre as fatias de pão, distribua a sopa em tigelas que vão ao forno, cubra com o pão torrado e o queijo ralado.",
     "Gratine no forno bem quente (220 °C) ou no grill por 5 a 8 minutos, até o queijo dourar e borbulhar, e sirva na hora."
    ],
-   "history": "Sopa de cebola gratinada tem origem em França — Paris. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Sopa de cebola gratinada tem origem na França — Paris. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "sopa-de-cenoura-e-laranja",
@@ -16529,17 +16530,17 @@ window.CADERNO_CONTENT = {
     "Bata no liquidificador até virar um creme liso e volte à panela.",
     "Junte o suco e as raspas de laranja, aqueça sem ferver, ajuste o sal e sirva com cheiro-verde e um fio de azeite."
    ],
-   "history": "Sopa de cenoura e laranja tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Sopa de cenoura e laranja tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "sopa-de-sopa-de-peixe-mediterranea",
    "name": "Sopa de peixe mediterrânea (bouillabaisse simplificada)",
-   "pt": "Sopa de sopa de peixe mediterrânea",
+   "pt": "Sopa de peixe mediterrânea",
    "cat": "Salgados",
    "origin": "França — Marselha",
    "emoji": "🍜",
    "time": "15 min de preparo",
-   "cook": "45 min",
+   "cook": "45 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "800 g de peixes firmes em postas (cação, robalo ou pescada), limpos",
@@ -16568,7 +16569,7 @@ window.CADERNO_CONTENT = {
   {
    "id": "sopa-de-sopa-de-batata-e-alho-poro",
    "name": "Sopa de batata e alho-poró",
-   "pt": "Sopa de sopa de batata e alho-poró",
+   "pt": "Sopa de batata e alho-poró",
    "cat": "Salgados",
    "origin": "França",
    "emoji": "🍜",
@@ -16590,7 +16591,7 @@ window.CADERNO_CONTENT = {
     "Bata no liquidificador até virar um creme liso e volte à panela.",
     "Junte o creme de leite, aqueça sem ferver, ajuste o sal e sirva com cebolinha. Pode ser servida quente ou gelada (vichyssoise)."
    ],
-   "history": "Sopa de sopa de batata e alho-poró tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Sopa de batata e alho-poró tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "bolo-de-pera-e-chocolate",
@@ -16620,7 +16621,7 @@ window.CADERNO_CONTENT = {
     "Despeje na forma e asse por 35 a 45 minutos, até o palito sair limpo.",
     "Espere 10 minutos, desenforme e sirva morno ou em temperatura ambiente."
    ],
-   "history": "Bolo de pera e chocolate tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Bolo de pera e chocolate tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "croque-monsieur",
@@ -16628,9 +16629,9 @@ window.CADERNO_CONTENT = {
    "pt": "Sanduíche gratinado de presunto e queijo",
    "cat": "Salgados",
    "origin": "França — Paris",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
-   "cook": "15 min",
+   "cook": "15 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "8 fatias de pão de forma (pain de mie)",
@@ -16657,7 +16658,7 @@ window.CADERNO_CONTENT = {
    "origin": "França — Nice",
    "emoji": "🐟",
    "time": "15 min de preparo",
-   "cook": "10 min",
+   "cook": "10 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "4 pães redondos (tipo pão francês redondo ou brioche salgado)",
@@ -16707,7 +16708,7 @@ window.CADERNO_CONTENT = {
     "Se quiser creme, bata metade (ou tudo) no liquidificador e volte à panela para ajustar o sal.",
     "Sirva quente com cheiro-verde e um fio de azeite; acompanha pão torrado."
    ],
-   "history": "Soupe de potiron tem origem em França — Provença. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Soupe de potiron tem origem na França — Provença. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "soupe-de-carottes-au-cumin",
@@ -16715,7 +16716,7 @@ window.CADERNO_CONTENT = {
    "pt": "Sopa de cenoura com cominho",
    "cat": "Salgados",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "4 porções",
@@ -16734,7 +16735,7 @@ window.CADERNO_CONTENT = {
     "Adicione a cenoura, a batata e o caldo quente; tempere e cozinhe por 25 minutos, até ficar macio.",
     "Bata no liquidificador até virar um creme liso, ajuste o sal e sirva com cheiro-verde e um fio de azeite."
    ],
-   "history": "Soupe de carottes au cumin tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Soupe de carottes au cumin tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "soupe-de-poireaux-et-pommes-de-terre",
@@ -16742,7 +16743,7 @@ window.CADERNO_CONTENT = {
    "pt": "Sopa de alho-poró e batata",
    "cat": "Salgados",
    "origin": "França — Normandia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "4 porções",
@@ -16760,7 +16761,7 @@ window.CADERNO_CONTENT = {
     "Adicione a batata e o caldo quente, tempere e cozinhe por 25 minutos, até a batata desmanchar.",
     "Bata metade (ou tudo) no liquidificador, volte à panela, ajuste o sal e sirva com cebolinha e pão torrado."
    ],
-   "history": "Soupe de poireaux et pommes de terre tem origem em França — Normandia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Soupe de poireaux et pommes de terre tem origem na França — Normandia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "soupe-de-lentilles-corail",
@@ -16768,9 +16769,9 @@ window.CADERNO_CONTENT = {
    "pt": "Sopa de lentilha vermelha",
    "cat": "Salgados",
    "origin": "França — Borgonha",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
-   "cook": "25 min",
+   "cook": "25 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "200 g de lentilha vermelha (corail) lavada",
@@ -16787,7 +16788,7 @@ window.CADERNO_CONTENT = {
     "Adicione a lentilha vermelha lavada e o caldo quente; tempere e cozinhe em fogo baixo por 20 minutos, até a lentilha desmanchar.",
     "Bata metade (ou tudo) no liquidificador, ajuste o sal e sirva com cheiro-verde, um fio de azeite e pão torrado."
    ],
-   "history": "Soupe de lentilles corail tem origem em França — Borgonha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Soupe de lentilles corail tem origem na França — Borgonha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "soupe-de-champignons",
@@ -16795,7 +16796,7 @@ window.CADERNO_CONTENT = {
    "pt": "Sopa de cogumelos",
    "cat": "Salgados",
    "origin": "França — Alsácia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "4 porções",
@@ -16815,7 +16816,7 @@ window.CADERNO_CONTENT = {
     "Bata no liquidificador até virar um creme, volte à panela, junte o creme de leite e aqueça sem ferver.",
     "Ajuste o sal e sirva com salsinha e os cogumelos reservados."
    ],
-   "history": "Soupe de champignons tem origem em França — Alsácia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Soupe de champignons tem origem na França — Alsácia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "soupe-de-tomates-roties",
@@ -16823,9 +16824,9 @@ window.CADERNO_CONTENT = {
    "pt": "Sopa de tomate assado",
    "cat": "Salgados",
    "origin": "França — Lyon",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
-   "cook": "40 min",
+   "cook": "40 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "800 g de tomate maduro cortado ao meio",
@@ -16841,7 +16842,7 @@ window.CADERNO_CONTENT = {
     "Retire a casca do alho assado e bata tudo no liquidificador com o caldo quente até virar um creme liso.",
     "Volte à panela, aqueça, ajuste o sal e o açúcar se precisar, e sirva com manjericão e um fio de azeite."
    ],
-   "history": "Soupe de tomates rôties tem origem em França — Lyon. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Soupe de tomates rôties tem origem na França — Lyon. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "soupe-de-oignons-gratinee",
@@ -16849,9 +16850,9 @@ window.CADERNO_CONTENT = {
    "pt": "Sopa de cebola gratinada",
    "cat": "Salgados",
    "origin": "França — Paris",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
-   "cook": "70 min",
+   "cook": "70 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "800 g de cebola fatiada fina",
@@ -16871,7 +16872,7 @@ window.CADERNO_CONTENT = {
     "Torre as fatias de pão, distribua a sopa em tigelas que vão ao forno, cubra com o pão torrado e o queijo ralado.",
     "Gratine no forno bem quente (220 °C) ou no grill por 5 a 8 minutos, até o queijo dourar e borbulhar, e sirva na hora."
    ],
-   "history": "Soupe de oignons gratinée tem origem em França — Paris. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Soupe de oignons gratinée tem origem na França — Paris. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "soupe-de-courgettes-au-basilic",
@@ -16879,9 +16880,9 @@ window.CADERNO_CONTENT = {
    "pt": "Sopa de abobrinha com manjericão",
    "cat": "Salgados",
    "origin": "França — Bordéus",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
-   "cook": "20 min",
+   "cook": "20 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "600 g de abobrinha em cubos",
@@ -16899,7 +16900,7 @@ window.CADERNO_CONTENT = {
     "Desligue o fogo, junte as folhas de manjericão e bata no liquidificador até virar um creme verde liso.",
     "Ajuste o sal e sirva com um fio de azeite e pão torrado."
    ],
-   "history": "Soupe de courgettes au basilic tem origem em França — Bordéus. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Soupe de courgettes au basilic tem origem na França — Bordéus. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "soupe-de-pois-casses",
@@ -16907,9 +16908,9 @@ window.CADERNO_CONTENT = {
    "pt": "Sopa de ervilha seca",
    "cat": "Salgados",
    "origin": "França — Sudoeste",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
-   "cook": "60 min",
+   "cook": "60 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "250 g de ervilha seca partida (pois cassés), demolhada por 2 horas",
@@ -16926,7 +16927,7 @@ window.CADERNO_CONTENT = {
     "Junte a ervilha seca escorrida, o caldo quente, o louro e o tomilho; cozinhe em fogo baixo por 45 a 60 minutos, até a ervilha desmanchar.",
     "Retire o louro, bata metade (ou tudo) no liquidificador, ajuste o sal e sirva com um fio de azeite e pão torrado."
    ],
-   "history": "Soupe de pois cassés tem origem em França — Sudoeste. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Soupe de pois cassés tem origem na França — Sudoeste. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "soupe-de-celeri-rave",
@@ -16934,7 +16935,7 @@ window.CADERNO_CONTENT = {
    "pt": "Sopa de aipo-rábano",
    "cat": "Salgados",
    "origin": "França — Vale do Loire",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "4 porções",
@@ -16955,7 +16956,7 @@ window.CADERNO_CONTENT = {
     "Se quiser creme, bata metade (ou tudo) no liquidificador e volte à panela para ajustar o sal.",
     "Sirva quente com cheiro-verde e um fio de azeite; acompanha pão torrado."
    ],
-   "history": "Soupe de céleri-rave tem origem em França — Vale do Loire. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Soupe de céleri-rave tem origem na França — Vale do Loire. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "soupe-de-chou-fleur",
@@ -16984,7 +16985,7 @@ window.CADERNO_CONTENT = {
     "Se quiser creme, bata metade (ou tudo) no liquidificador e volte à panela para ajustar o sal.",
     "Sirva quente com cheiro-verde e um fio de azeite; acompanha pão torrado."
    ],
-   "history": "Soupe de chou-fleur tem origem em França — Languedoc. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Soupe de chou-fleur tem origem na França — Languedoc. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "soupe-de-betterave",
@@ -16992,7 +16993,7 @@ window.CADERNO_CONTENT = {
    "pt": "Sopa de beterraba",
    "cat": "Salgados",
    "origin": "França — Picardia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "4 porções",
@@ -17013,7 +17014,7 @@ window.CADERNO_CONTENT = {
     "Se quiser creme, bata metade (ou tudo) no liquidificador e volte à panela para ajustar o sal.",
     "Sirva quente com cheiro-verde e um fio de azeite; acompanha pão torrado."
    ],
-   "history": "Soupe de betterave tem origem em França — Picardia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Soupe de betterave tem origem na França — Picardia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "soupe-de-asperges",
@@ -17021,9 +17022,9 @@ window.CADERNO_CONTENT = {
    "pt": "Sopa de aspargos",
    "cat": "Salgados",
    "origin": "França — Provença",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
-   "cook": "35 min",
+   "cook": "35 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "500 g de aspargos, sem a parte dura do talo, picados (pontas reservadas)",
@@ -17040,7 +17041,7 @@ window.CADERNO_CONTENT = {
     "Bata no liquidificador até virar um creme, volte à panela e junte as pontas de aspargo por 2 minutos.",
     "Ajuste o sal e sirva com cebolinha e um fio de azeite."
    ],
-   "history": "Soupe de asperges tem origem em França — Provença. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Soupe de asperges tem origem na França — Provença. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "soupe-de-epinards",
@@ -17048,9 +17049,9 @@ window.CADERNO_CONTENT = {
    "pt": "Sopa de espinafre",
    "cat": "Salgados",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
-   "cook": "25 min",
+   "cook": "25 min de cozimento",
    "servings": "4 porções",
    "ingredients": [
     "300 g de folhas de espinafre lavadas",
@@ -17068,7 +17069,7 @@ window.CADERNO_CONTENT = {
     "Bata no liquidificador até virar um creme, volte à panela, junte o creme de leite e a noz-moscada e aqueça sem ferver.",
     "Ajuste o sal e sirva com pão torrado."
    ],
-   "history": "Soupe de épinards tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Soupe de épinards tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "soupe-de-panais",
@@ -17076,7 +17077,7 @@ window.CADERNO_CONTENT = {
    "pt": "Sopa de pastinaca",
    "cat": "Salgados",
    "origin": "França — Normandia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "4 porções",
@@ -17097,7 +17098,7 @@ window.CADERNO_CONTENT = {
     "Se quiser creme, bata metade (ou tudo) no liquidificador e volte à panela para ajustar o sal.",
     "Sirva quente com cheiro-verde e um fio de azeite; acompanha pão torrado."
    ],
-   "history": "Soupe de panais tem origem em França — Normandia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Soupe de panais tem origem na França — Normandia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "soupe-de-marrons",
@@ -17105,7 +17106,7 @@ window.CADERNO_CONTENT = {
    "pt": "Sopa de castanhas portuguesas",
    "cat": "Salgados",
    "origin": "França — Borgonha",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "4 porções",
@@ -17117,7 +17118,8 @@ window.CADERNO_CONTENT = {
     "800 ml de caldo de legumes ou água quente",
     "2 colheres (sopa) de manteiga",
     "100 g de creme de leite",
-    "Sal, pimenta-do-reino e salsinha a gosto"
+    "Sal, pimenta-do-reino e salsinha a gosto",
+    "Azeite para finalizar"
    ],
    "steps": [
     "Derreta a manteiga e refogue a cebola, o alho e o salsão por 5 minutos, sem dourar.",
@@ -17125,7 +17127,7 @@ window.CADERNO_CONTENT = {
     "Bata no liquidificador até virar um creme bem liso, volte à panela, junte o creme de leite e aqueça sem ferver.",
     "Ajuste o sal e sirva com salsinha e um fio de azeite."
    ],
-   "history": "Soupe de marrons tem origem em França — Borgonha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Soupe de marrons tem origem na França — Borgonha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "quiche-lorraine",
@@ -17133,7 +17135,7 @@ window.CADERNO_CONTENT = {
    "pt": "Torta salgada de bacon da Lorena (tradicional, sem queijo)",
    "cat": "Salgados",
    "origin": "França — Lorena",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "25 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "4 porções",
@@ -17160,7 +17162,7 @@ window.CADERNO_CONTENT = {
    "pt": "Torta salgada de alho-poró",
    "cat": "Salgados",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "25 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "4 porções",
@@ -17180,7 +17182,7 @@ window.CADERNO_CONTENT = {
     "Asse a 180 °C por 30 a 35 minutos, até firmar e dourar levemente.",
     "Espere 10 minutos antes de desenformar; sirva morna ou em temperatura ambiente, com salada verde."
    ],
-   "history": "Quiche aux poireaux tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Quiche aux poireaux tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "quiche-aux-champignons",
@@ -17188,7 +17190,7 @@ window.CADERNO_CONTENT = {
    "pt": "Torta salgada de cogumelos",
    "cat": "Salgados",
    "origin": "França — Normandia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "25 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "4 porções",
@@ -17203,12 +17205,12 @@ window.CADERNO_CONTENT = {
    ],
    "steps": [
     "Forre uma forma de fundo removível com a massa, fure o fundo com garfo e asse 12 minutos a 190 °C (pré-assar evita massa crua).",
-    "Prepare cogumelos refogado e bem seco e espalhe sobre a massa pré-assada.",
+    "Prepare cogumelos refogados e bem secos e espalhe sobre a massa pré-assada.",
     "Bata ovos, creme, leite, queijo e temperos e despeje sobre o recheio.",
     "Asse a 180 °C por 30 a 35 minutos, até firmar e dourar levemente.",
     "Espere 10 minutos antes de desenformar; sirva morna ou em temperatura ambiente, com salada verde."
    ],
-   "history": "Quiche aux champignons tem origem em França — Normandia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Quiche aux champignons tem origem na França — Normandia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "quiche-au-saumon-fume",
@@ -17216,7 +17218,7 @@ window.CADERNO_CONTENT = {
    "pt": "Torta salgada de salmão defumado",
    "cat": "Salgados",
    "origin": "França — Borgonha",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "25 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "4 porções",
@@ -17237,7 +17239,7 @@ window.CADERNO_CONTENT = {
     "Asse a 180 °C por 30 a 35 minutos, até firmar e dourar levemente.",
     "Espere 10 minutos antes de desenformar; sirva morna ou em temperatura ambiente, com salada verde."
    ],
-   "history": "Quiche au saumon fumé tem origem em França — Borgonha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Quiche au saumon fumé tem origem na França — Borgonha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "quiche-aux-epinards-et-chevre",
@@ -17245,7 +17247,7 @@ window.CADERNO_CONTENT = {
    "pt": "Torta salgada de espinafre e queijo de cabra",
    "cat": "Salgados",
    "origin": "França — Alsácia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "25 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "4 porções",
@@ -17265,7 +17267,7 @@ window.CADERNO_CONTENT = {
     "Asse a 180 °C por 30 a 35 minutos, até firmar e dourar levemente.",
     "Espere 10 minutos antes de desenformar; sirva morna ou em temperatura ambiente, com salada verde."
    ],
-   "history": "Quiche aux épinards et chèvre tem origem em França — Alsácia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Quiche aux épinards et chèvre tem origem na França — Alsácia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "quiche-aux-tomates-cerises",
@@ -17273,7 +17275,7 @@ window.CADERNO_CONTENT = {
    "pt": "Torta salgada de tomate-cereja",
    "cat": "Salgados",
    "origin": "França — Lyon",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "25 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "4 porções",
@@ -17293,7 +17295,7 @@ window.CADERNO_CONTENT = {
     "Asse a 180 °C por 30 a 35 minutos, até firmar e dourar levemente.",
     "Espere 10 minutos antes de desenformar; sirva morna ou em temperatura ambiente, com salada verde."
    ],
-   "history": "Quiche aux tomates cerises tem origem em França — Lyon. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Quiche aux tomates cerises tem origem na França — Lyon. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "quiche-au-thon",
@@ -17301,7 +17303,7 @@ window.CADERNO_CONTENT = {
    "pt": "Torta salgada de atum",
    "cat": "Salgados",
    "origin": "França — Paris",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "25 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "4 porções",
@@ -17321,7 +17323,7 @@ window.CADERNO_CONTENT = {
     "Asse a 180 °C por 30 a 35 minutos, até firmar e dourar levemente.",
     "Espere 10 minutos antes de desenformar; sirva morna ou em temperatura ambiente, com salada verde."
    ],
-   "history": "Quiche au thon tem origem em França — Paris. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Quiche au thon tem origem na França — Paris. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "quiche-aux-courgettes",
@@ -17329,7 +17331,7 @@ window.CADERNO_CONTENT = {
    "pt": "Torta salgada de abobrinha",
    "cat": "Salgados",
    "origin": "França — Bordéus",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "25 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "4 porções",
@@ -17344,12 +17346,12 @@ window.CADERNO_CONTENT = {
    ],
    "steps": [
     "Forre uma forma de fundo removível com a massa, fure o fundo com garfo e asse 12 minutos a 190 °C (pré-assar evita massa crua).",
-    "Prepare abobrinha refogado e bem seco e espalhe sobre a massa pré-assada.",
+    "Prepare abobrinha refogada e bem seca e espalhe sobre a massa pré-assada.",
     "Bata ovos, creme, leite, queijo e temperos e despeje sobre o recheio.",
     "Asse a 180 °C por 30 a 35 minutos, até firmar e dourar levemente.",
     "Espere 10 minutos antes de desenformar; sirva morna ou em temperatura ambiente, com salada verde."
    ],
-   "history": "Quiche aux courgettes tem origem em França — Bordéus. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Quiche aux courgettes tem origem na França — Bordéus. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "quiche-au-poulet",
@@ -17357,7 +17359,7 @@ window.CADERNO_CONTENT = {
    "pt": "Torta salgada de frango",
    "cat": "Salgados",
    "origin": "França — Sudoeste",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "25 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "4 porções",
@@ -17377,7 +17379,7 @@ window.CADERNO_CONTENT = {
     "Asse a 180 °C por 30 a 35 minutos, até firmar e dourar levemente.",
     "Espere 10 minutos antes de desenformar; sirva morna ou em temperatura ambiente, com salada verde."
    ],
-   "history": "Quiche au poulet tem origem em França — Sudoeste. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Quiche au poulet tem origem na França — Sudoeste. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "quiche-aux-oignons",
@@ -17385,7 +17387,7 @@ window.CADERNO_CONTENT = {
    "pt": "Torta salgada de cebola",
    "cat": "Salgados",
    "origin": "França — Vale do Loire",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "25 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "4 porções",
@@ -17405,7 +17407,7 @@ window.CADERNO_CONTENT = {
     "Asse a 180 °C por 30 a 35 minutos, até firmar e dourar levemente.",
     "Espere 10 minutos antes de desenformar; sirva morna ou em temperatura ambiente, com salada verde."
    ],
-   "history": "Quiche aux oignons tem origem em França — Vale do Loire. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Quiche aux oignons tem origem na França — Vale do Loire. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "quiche-aux-asperges",
@@ -17413,7 +17415,7 @@ window.CADERNO_CONTENT = {
    "pt": "Torta salgada de aspargos",
    "cat": "Salgados",
    "origin": "França — Languedoc",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "25 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "4 porções",
@@ -17433,7 +17435,7 @@ window.CADERNO_CONTENT = {
     "Asse a 180 °C por 30 a 35 minutos, até firmar e dourar levemente.",
     "Espere 10 minutos antes de desenformar; sirva morna ou em temperatura ambiente, com salada verde."
    ],
-   "history": "Quiche aux asperges tem origem em França — Languedoc. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Quiche aux asperges tem origem na França — Languedoc. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "quiche-au-jambon-et-fromage",
@@ -17441,7 +17443,7 @@ window.CADERNO_CONTENT = {
    "pt": "Torta salgada de presunto e queijo",
    "cat": "Salgados",
    "origin": "França",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "25 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "4 porções",
@@ -17461,7 +17463,7 @@ window.CADERNO_CONTENT = {
     "Asse a 180 °C por 30 a 35 minutos, até firmar e dourar levemente.",
     "Espere 10 minutos antes de desenformar; sirva morna ou em temperatura ambiente, com salada verde."
    ],
-   "history": "Quiche au jambon et fromage tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Quiche au jambon et fromage tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "quiche-aux-legumes-du-soleil",
@@ -17469,7 +17471,7 @@ window.CADERNO_CONTENT = {
    "pt": "Torta salgada de legumes provençais",
    "cat": "Salgados",
    "origin": "França — Provença",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "25 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "4 porções",
@@ -17489,7 +17491,7 @@ window.CADERNO_CONTENT = {
     "Asse a 180 °C por 30 a 35 minutos, até firmar e dourar levemente.",
     "Espere 10 minutos antes de desenformar; sirva morna ou em temperatura ambiente, com salada verde."
    ],
-   "history": "Quiche aux légumes du soleil tem origem em França — Provença. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Quiche aux légumes du soleil tem origem na França — Provença. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "quiche-au-roquefort-et-noix",
@@ -17497,7 +17499,7 @@ window.CADERNO_CONTENT = {
    "pt": "Torta salgada de roquefort e nozes",
    "cat": "Salgados",
    "origin": "França — Sudoeste",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "25 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "4 porções",
@@ -17517,7 +17519,7 @@ window.CADERNO_CONTENT = {
     "Asse a 180 °C por 30 a 35 minutos, até firmar e dourar levemente.",
     "Espere 10 minutos antes de desenformar; sirva morna, com salada verde."
    ],
-   "history": "Quiche au roquefort et noix tem origem em França — Sudoeste. O roquefort é o queijo de ovelha de Roquefort-sur-Soulzon, no Aveyron."
+   "history": "Quiche au roquefort et noix tem origem na França — Sudoeste. O roquefort é o queijo de ovelha de Roquefort-sur-Soulzon, no Aveyron."
   },
   {
    "id": "quiche-aux-fruits-de-mer",
@@ -17525,7 +17527,7 @@ window.CADERNO_CONTENT = {
    "pt": "Torta salgada de frutos do mar",
    "cat": "Salgados",
    "origin": "França — Normandia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "25 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "4 porções",
@@ -17545,7 +17547,7 @@ window.CADERNO_CONTENT = {
     "Asse a 180 °C por 30 a 35 minutos, até firmar e dourar levemente.",
     "Espere 10 minutos antes de desenformar; sirva morna, com salada verde."
    ],
-   "history": "Quiche aux fruits de mer tem origem em França — Normandia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Quiche aux fruits de mer tem origem na França — Normandia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "quiche-a-la-ratatouille",
@@ -17553,7 +17555,7 @@ window.CADERNO_CONTENT = {
    "pt": "Torta salgada de ratatouille",
    "cat": "Salgados",
    "origin": "França — Provença",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "25 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "4 porções",
@@ -17573,7 +17575,7 @@ window.CADERNO_CONTENT = {
     "Asse a 180 °C por 30 a 35 minutos, até firmar e dourar levemente.",
     "Espere 10 minutos antes de desenformar; sirva morna, com salada verde."
    ],
-   "history": "Quiche à la ratatouille tem origem em França — Provença. A ratatouille é o cozido de legumes de verão da Provença, de Nice."
+   "history": "Quiche à la ratatouille tem origem na França — Provença. A ratatouille é o cozido de legumes de verão da Provença, de Nice."
   },
   {
    "id": "galette-complete-jambon-uf-fromage",
@@ -17581,7 +17583,7 @@ window.CADERNO_CONTENT = {
    "pt": "Galette bretã de presunto, ovo e queijo",
    "cat": "Salgados",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo (+1 h de descanso)",
    "cook": "15 min de cozimento",
    "servings": "4 porções",
@@ -17602,7 +17604,7 @@ window.CADERNO_CONTENT = {
     "Vire a galette, quebre 1 ovo no centro, espalhe a clara sem furar a gema, ponha presunto e queijo em volta e cozinhe em fogo baixo 3 a 4 minutos, até a clara firmar e a gema seguir mole.",
     "Dobre as quatro bordas para o centro, deixando o meio à mostra, e sirva na hora."
    ],
-   "history": "Galette complète (jambon, œuf, fromage) tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Galette complète (jambon, œuf, fromage) tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "galette-au-sarrasin-et-andouille",
@@ -17610,7 +17612,7 @@ window.CADERNO_CONTENT = {
    "pt": "Galette bretã de trigo-sarraceno e andouille (linguiça de tripas)",
    "cat": "Salgados",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo (+1 h de descanso)",
    "cook": "15 min de cozimento",
    "servings": "4 porções",
@@ -17630,7 +17632,7 @@ window.CADERNO_CONTENT = {
     "Vire a galette, espalhe cebola e andouille no centro e aqueça 1 minuto.",
     "Dobre as quatro bordas para o centro, deixando o meio à mostra, e sirva na hora."
    ],
-   "history": "Galette au sarrasin et andouille tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Galette au sarrasin et andouille tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "galette-aux-champignons-et-creme",
@@ -17638,7 +17640,7 @@ window.CADERNO_CONTENT = {
    "pt": "Galette bretã de cogumelos e creme",
    "cat": "Salgados",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo (+1 h de descanso)",
    "cook": "15 min de cozimento",
    "servings": "4 porções",
@@ -17660,7 +17662,7 @@ window.CADERNO_CONTENT = {
     "Vire a galette, coloque os cogumelos com creme no centro e aqueça 1 minuto.",
     "Dobre as quatro bordas para o centro, deixando o meio à mostra, e sirva na hora."
    ],
-   "history": "Galette aux champignons et crème tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Galette aux champignons et crème tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "galette-au-saumon-fume",
@@ -17668,7 +17670,7 @@ window.CADERNO_CONTENT = {
    "pt": "Galette bretã de salmão defumado",
    "cat": "Salgados",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo (+1 h de descanso)",
    "cook": "15 min de cozimento",
    "servings": "4 porções",
@@ -17689,7 +17691,7 @@ window.CADERNO_CONTENT = {
     "Vire a galette, espalhe o creme, cubra com o salmão defumado só para amornar, sem cozinhar.",
     "Dobre as quatro bordas para o centro, deixando o meio à mostra, e sirva na hora."
    ],
-   "history": "Galette au saumon fumé tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Galette au saumon fumé tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "galette-aux-epinards-et-chevre",
@@ -17697,7 +17699,7 @@ window.CADERNO_CONTENT = {
    "pt": "Galette bretã de espinafre e queijo de cabra",
    "cat": "Salgados",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo (+1 h de descanso)",
    "cook": "15 min de cozimento",
    "servings": "4 porções",
@@ -17719,7 +17721,7 @@ window.CADERNO_CONTENT = {
     "Vire a galette, espalhe o espinafre, ponha o queijo de cabra por cima e aqueça até começar a derreter.",
     "Dobre as quatro bordas para o centro, deixando o meio à mostra, e sirva na hora."
    ],
-   "history": "Galette aux épinards et chèvre tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Galette aux épinards et chèvre tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "galette-a-la-ratatouille",
@@ -17727,7 +17729,7 @@ window.CADERNO_CONTENT = {
    "pt": "Galette bretã de ratatouille",
    "cat": "Salgados",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo (+1 h de descanso)",
    "cook": "15 min de cozimento",
    "servings": "4 porções",
@@ -17746,7 +17748,7 @@ window.CADERNO_CONTENT = {
     "Vire a galette, espalhe a ratatouille no centro, polvilhe o queijo se quiser e aqueça 1 a 2 minutos.",
     "Dobre as quatro bordas para o centro, deixando o meio à mostra, e sirva na hora."
    ],
-   "history": "Galette à la ratatouille tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Galette à la ratatouille tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "galette-au-poulet-et-cidra",
@@ -17754,7 +17756,7 @@ window.CADERNO_CONTENT = {
    "pt": "Galette bretã de frango e sidra",
    "cat": "Salgados",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo (+1 h de descanso)",
    "cook": "15 min de cozimento",
    "servings": "4 porções",
@@ -17777,7 +17779,7 @@ window.CADERNO_CONTENT = {
     "Vire a galette, coloque o frango com o molho de sidra no centro e aqueça 1 minuto.",
     "Dobre as quatro bordas para o centro, deixando o meio à mostra, e sirva na hora."
    ],
-   "history": "Galette au poulet et cidra tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Galette au poulet et cidra tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "galette-aux-poireaux",
@@ -17785,7 +17787,7 @@ window.CADERNO_CONTENT = {
    "pt": "Galette bretã de alho-poró",
    "cat": "Salgados",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo (+1 h de descanso)",
    "cook": "15 min de cozimento",
    "servings": "4 porções",
@@ -17806,7 +17808,7 @@ window.CADERNO_CONTENT = {
     "Vire a galette, espalhe o alho-poró cremoso no centro e aqueça 1 minuto.",
     "Dobre as quatro bordas para o centro, deixando o meio à mostra, e sirva na hora."
    ],
-   "history": "Galette aux poireaux tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Galette aux poireaux tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "crepe-au-sucre-et-citron",
@@ -17814,7 +17816,7 @@ window.CADERNO_CONTENT = {
    "pt": "Crepe de açúcar e limão",
    "cat": "Doces",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "8 porções",
@@ -17835,7 +17837,7 @@ window.CADERNO_CONTENT = {
     "Passe manteiga em cada crepe quente, polvilhe açúcar e raspas de limão e regue com gotas do suco.",
     "Dobre em quatro e sirva na hora."
    ],
-   "history": "Crêpe au sucre et citron tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Crêpe au sucre et citron tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "crepe-au-chocolat",
@@ -17843,7 +17845,7 @@ window.CADERNO_CONTENT = {
    "pt": "Crepe de chocolate",
    "cat": "Doces",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "8 porções",
@@ -17862,7 +17864,7 @@ window.CADERNO_CONTENT = {
     "Numa frigideira antiaderente quente e untada, espalhe uma concha fina de massa girando a frigideira; doure 1 minuto de cada lado.",
     "Recheie, dobre em quatro (ou enrole) e sirva na hora."
    ],
-   "history": "Crêpe au chocolat tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Crêpe au chocolat tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "crepe-a-la-confiture-de-fraise",
@@ -17870,7 +17872,7 @@ window.CADERNO_CONTENT = {
    "pt": "Crepe de geleia de morango",
    "cat": "Doces",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "8 porções",
@@ -17889,7 +17891,7 @@ window.CADERNO_CONTENT = {
     "Numa frigideira antiaderente quente e untada, espalhe uma concha fina de massa girando a frigideira; doure 1 minuto de cada lado.",
     "Recheie, dobre em quatro (ou enrole) e sirva na hora."
    ],
-   "history": "Crêpe à la confiture de fraise tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Crêpe à la confiture de fraise tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "crepe-au-caramel-beurre-sale",
@@ -17897,7 +17899,7 @@ window.CADERNO_CONTENT = {
    "pt": "Crepe de caramelo de manteiga salgada",
    "cat": "Doces",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "8 porções",
@@ -17918,7 +17920,7 @@ window.CADERNO_CONTENT = {
     "Numa frigideira antiaderente quente e untada, espalhe uma concha fina de massa girando a frigideira; doure cerca de 1 minuto de cada lado.",
     "Regue cada crepe com o caramelo morno, dobre em quatro e sirva."
    ],
-   "history": "Crêpe au caramel beurre salé tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Crêpe au caramel beurre salé tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "crepe-aux-pommes-caramelisees",
@@ -17926,7 +17928,7 @@ window.CADERNO_CONTENT = {
    "pt": "Crepe de maçã caramelizada",
    "cat": "Doces",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "8 porções",
@@ -17948,7 +17950,7 @@ window.CADERNO_CONTENT = {
     "Numa frigideira antiaderente quente e untada, espalhe uma concha fina de massa girando a frigideira; doure cerca de 1 minuto de cada lado.",
     "Recheie com as maçãs mornas, dobre em quatro e sirva."
    ],
-   "history": "Crêpe aux pommes caramélisées tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Crêpe aux pommes caramélisées tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "crepe-a-la-creme-de-marrons",
@@ -17956,7 +17958,7 @@ window.CADERNO_CONTENT = {
    "pt": "Crepe de creme de castanha portuguesa",
    "cat": "Doces",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "8 porções",
@@ -17975,7 +17977,7 @@ window.CADERNO_CONTENT = {
     "Numa frigideira antiaderente quente e untada, espalhe uma concha fina de massa girando a frigideira; doure 1 minuto de cada lado.",
     "Recheie, dobre em quatro (ou enrole) e sirva na hora."
    ],
-   "history": "Crêpe à la crème de marrons tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Crêpe à la crème de marrons tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "crepe-aux-fruits-rouges",
@@ -17983,7 +17985,7 @@ window.CADERNO_CONTENT = {
    "pt": "Crepe de frutas vermelhas",
    "cat": "Doces",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "8 porções",
@@ -18002,7 +18004,7 @@ window.CADERNO_CONTENT = {
     "Numa frigideira antiaderente quente e untada, espalhe uma concha fina de massa girando a frigideira; doure 1 minuto de cada lado.",
     "Recheie, dobre em quatro (ou enrole) e sirva na hora."
    ],
-   "history": "Crêpe aux fruits rouges tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Crêpe aux fruits rouges tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "crepe-au-miel-et-noix",
@@ -18010,7 +18012,7 @@ window.CADERNO_CONTENT = {
    "pt": "Crepe de mel e nozes",
    "cat": "Doces",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "8 porções",
@@ -18030,7 +18032,7 @@ window.CADERNO_CONTENT = {
     "Regue cada crepe com um fio de mel e polvilhe as nozes.",
     "Dobre em quatro e sirva na hora."
    ],
-   "history": "Crêpe au miel et noix tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Crêpe au miel et noix tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "crepe-a-la-banane-et-chocolat",
@@ -18038,7 +18040,7 @@ window.CADERNO_CONTENT = {
    "pt": "Crepe de banana e chocolate",
    "cat": "Doces",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "8 porções",
@@ -18057,7 +18059,7 @@ window.CADERNO_CONTENT = {
     "Numa frigideira antiaderente quente e untada, espalhe uma concha fina de massa girando a frigideira; doure 1 minuto de cada lado.",
     "Recheie, dobre em quatro (ou enrole) e sirva na hora."
    ],
-   "history": "Crêpe à la banane et chocolat tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Crêpe à la banane et chocolat tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "crepe-au-fromage-et-jambon",
@@ -18065,7 +18067,7 @@ window.CADERNO_CONTENT = {
    "pt": "Crepe de queijo e presunto",
    "cat": "Salgados",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "4 porções",
@@ -18084,7 +18086,7 @@ window.CADERNO_CONTENT = {
     "Numa frigideira antiaderente quente e untada, espalhe uma concha fina de massa girando a frigideira; doure 1 minuto de cada lado.",
     "Recheie, dobre em quatro (ou enrole) e sirva na hora."
    ],
-   "history": "Crêpe au fromage et jambon tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Crêpe au fromage et jambon tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "crepe-aux-champignons",
@@ -18092,7 +18094,7 @@ window.CADERNO_CONTENT = {
    "pt": "Crepe de cogumelos",
    "cat": "Salgados",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "4 porções",
@@ -18111,7 +18113,7 @@ window.CADERNO_CONTENT = {
     "Numa frigideira antiaderente quente e untada, espalhe uma concha fina de massa girando a frigideira; doure 1 minuto de cada lado.",
     "Recheie, dobre em quatro (ou enrole) e sirva na hora."
    ],
-   "history": "Crêpe aux champignons tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Crêpe aux champignons tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "crepe-suzette-a-l-orange",
@@ -18119,7 +18121,7 @@ window.CADERNO_CONTENT = {
    "pt": "Crepe de laranja flambada",
    "cat": "Doces",
    "origin": "França — Paris",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "4 porções",
@@ -18168,7 +18170,7 @@ window.CADERNO_CONTENT = {
     "Polvilhe açúcar e canela e distribua a manteiga.",
     "Asse 40 a 45 minutos, até a massa dourar e a maçã ficar macia. Sirva morna."
    ],
-   "history": "Tarte aux pommes tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Tarte aux pommes tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "tarte-au-citron-meringuee",
@@ -18193,7 +18195,7 @@ window.CADERNO_CONTENT = {
     "Despeje o creme de limão na massa assada e leve à geladeira 1 hora.",
     "Bata as 2 claras com 50 g de açúcar até merengue firme, espalhe sobre a torta e doure 5 minutos no forno a 200 °C ou com maçarico."
    ],
-   "history": "Tarte au citron meringuée tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Tarte au citron meringuée tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "tarte-aux-fraises",
@@ -18220,7 +18222,7 @@ window.CADERNO_CONTENT = {
     "Espalhe o creme na massa fria e arrume os morangos por cima, inteiros ou ao meio.",
     "Sirva no mesmo dia, bem gelada."
    ],
-   "history": "Tarte aux fraises tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Tarte aux fraises tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "tarte-aux-poires-et-amandes",
@@ -18247,7 +18249,7 @@ window.CADERNO_CONTENT = {
     "Arrume as fatias de pera sobre o creme e polvilhe amêndoas laminadas.",
     "Asse 35 a 40 minutos, até o creme firmar e dourar. Sirva morna ou fria."
    ],
-   "history": "Tarte aux poires et amandes tem origem em França — Paris. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Tarte aux poires et amandes tem origem na França — Paris. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "tarte-aux-abricots",
@@ -18272,7 +18274,7 @@ window.CADERNO_CONTENT = {
     "Polvilhe o açúcar e distribua a manteiga.",
     "Asse 35 a 40 minutos, até a massa dourar e a fruta ficar macia. Sirva morna."
    ],
-   "history": "Tarte aux abricots tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Tarte aux abricots tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "tarte-aux-prunes",
@@ -18297,7 +18299,7 @@ window.CADERNO_CONTENT = {
     "Polvilhe o açúcar e distribua a manteiga.",
     "Asse 35 a 40 minutos, até a massa dourar e a fruta ficar macia. Sirva morna."
    ],
-   "history": "Tarte aux prunes tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Tarte aux prunes tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "tarte-aux-figues",
@@ -18322,7 +18324,7 @@ window.CADERNO_CONTENT = {
     "Polvilhe o açúcar e distribua a manteiga.",
     "Asse 35 a 40 minutos, até a massa dourar e a fruta ficar macia. Sirva morna."
    ],
-   "history": "Tarte aux figues tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Tarte aux figues tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "tarte-au-chocolat",
@@ -18347,7 +18349,7 @@ window.CADERNO_CONTENT = {
     "Despeje a ganache na massa fria e alise.",
     "Leve à geladeira pelo menos 2 horas, até firmar. Sirva em fatias finas."
    ],
-   "history": "Tarte au chocolat tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Tarte au chocolat tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "tarte-aux-noix",
@@ -18373,7 +18375,7 @@ window.CADERNO_CONTENT = {
     "Despeje na massa pré-assada e asse mais 20 a 25 minutos, até firmar.",
     "Deixe esfriar antes de cortar."
    ],
-   "history": "Tarte aux noix tem origem em França — Sudoeste. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Tarte aux noix tem origem na França — Sudoeste. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "tarte-aux-fruits-rouges",
@@ -18400,7 +18402,7 @@ window.CADERNO_CONTENT = {
     "Espalhe o creme na massa fria e cubra com as frutas vermelhas.",
     "Sirva no mesmo dia, bem gelada."
    ],
-   "history": "Tarte aux fruits rouges tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Tarte aux fruits rouges tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "tarte-tatin-aux-pommes",
@@ -18426,7 +18428,7 @@ window.CADERNO_CONTENT = {
     "Cubra com a massa, dobrando as bordas para dentro, e fure com garfo.",
     "Asse 30 a 35 minutos, até a massa dourar. Espere 10 minutos e vire sobre um prato. Sirva morna."
    ],
-   "history": "Tarte Tatin aux pommes tem origem em França — Vale do Loire. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Tarte Tatin aux pommes tem origem na França — Vale do Loire. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "tarte-aux-tomates-et-moutarde",
@@ -18452,7 +18454,7 @@ window.CADERNO_CONTENT = {
     "Polvilhe metade do queijo, arrume os tomates, regue com azeite, tempere e cubra com o resto do queijo.",
     "Asse 30 a 35 minutos, até a massa dourar. Sirva morna."
    ],
-   "history": "Tarte aux tomates et moutarde tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Tarte aux tomates et moutarde tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "tarte-aux-oignons",
@@ -18478,7 +18480,7 @@ window.CADERNO_CONTENT = {
     "Misture ovos e creme, junte as cebolas e despeje na massa.",
     "Asse 30 a 35 minutos, até firmar e dourar. Sirva morna."
    ],
-   "history": "Tarte aux oignons tem origem em França — Alsácia. Na Alsácia, a tarte à l’oignon acompanha um vinho branco seco."
+   "history": "Tarte aux oignons tem origem na França — Alsácia. Na Alsácia, a tarte à l’oignon acompanha um vinho branco seco."
   },
   {
    "id": "tarte-aux-courgettes-et-chevre",
@@ -18505,7 +18507,7 @@ window.CADERNO_CONTENT = {
     "Arrume abobrinha e queijo de cabra na massa; bata ovos, creme, sal, pimenta e tomilho e despeje por cima.",
     "Asse a 180 °C por 25 a 30 minutos, até firmar."
    ],
-   "history": "Tarte aux courgettes et chèvre tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Tarte aux courgettes et chèvre tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "tarte-aux-champignons",
@@ -18513,7 +18515,7 @@ window.CADERNO_CONTENT = {
    "pt": "Torta de cogumelos",
    "cat": "Salgados",
    "origin": "França",
-   "emoji": "🍰",
+   "emoji": "🥧",
    "time": "25 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "4 porções",
@@ -18528,12 +18530,12 @@ window.CADERNO_CONTENT = {
    ],
    "steps": [
     "Forre uma forma de fundo removível com a massa, fure o fundo com garfo e asse 12 minutos a 190 °C (pré-assar evita massa crua).",
-    "Prepare cogumelos refogado e bem seco e espalhe sobre a massa pré-assada.",
+    "Prepare cogumelos refogados e bem secos e espalhe sobre a massa pré-assada.",
     "Bata ovos, creme, leite, queijo e temperos e despeje sobre o recheio.",
     "Asse a 180 °C por 30 a 35 minutos, até firmar e dourar levemente.",
     "Espere 10 minutos antes de desenformar; sirva morna ou em temperatura ambiente, com salada verde."
    ],
-   "history": "Tarte aux champignons tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Tarte aux champignons tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "tarte-au-potiron",
@@ -18560,7 +18562,7 @@ window.CADERNO_CONTENT = {
     "Despeje na massa e asse 35 a 40 minutos, até firmar no centro.",
     "Deixe amornar antes de cortar."
    ],
-   "history": "Tarte au potiron tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Tarte au potiron tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "tarte-aux-epinards",
@@ -18588,7 +18590,7 @@ window.CADERNO_CONTENT = {
     "Asse a 180 °C por 30 a 35 minutos, até firmar e dourar levemente.",
     "Espere 10 minutos antes de desenformar; sirva morna, com salada verde."
    ],
-   "history": "Tarte aux épinards tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Tarte aux épinards tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "tarte-a-la-ratatouille",
@@ -18616,7 +18618,7 @@ window.CADERNO_CONTENT = {
     "Asse a 180 °C por 30 a 35 minutos, até firmar e dourar levemente.",
     "Espere 10 minutos antes de desenformar; sirva morna, com salada verde."
    ],
-   "history": "Tarte à la ratatouille tem origem em França — Provença. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Tarte à la ratatouille tem origem na França — Provença. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "gratin-dauphinois",
@@ -18624,7 +18626,7 @@ window.CADERNO_CONTENT = {
    "pt": "Gratinado de batata e creme",
    "cat": "Acompanhamentos",
    "origin": "França — Dauphiné",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "20 min de preparo",
    "cook": "1 h 15 min de cozimento",
    "servings": "6 porções",
@@ -18651,7 +18653,7 @@ window.CADERNO_CONTENT = {
    "pt": "Gratinado de abobrinha",
    "cat": "Acompanhamentos",
    "origin": "França",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "20 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "6 porções",
@@ -18670,7 +18672,7 @@ window.CADERNO_CONTENT = {
     "Asse por 30 a 35 minutos, até borbulhar e dourar por cima.",
     "Descanse 5 minutos antes de servir."
    ],
-   "history": "Gratin de courgettes tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Gratin de courgettes tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "gratin-de-chou-fleur",
@@ -18678,7 +18680,7 @@ window.CADERNO_CONTENT = {
    "pt": "Gratinado de couve-flor",
    "cat": "Acompanhamentos",
    "origin": "França",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "20 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "6 porções",
@@ -18697,7 +18699,7 @@ window.CADERNO_CONTENT = {
     "Asse por 30 a 35 minutos, até borbulhar e dourar por cima.",
     "Descanse 5 minutos antes de servir."
    ],
-   "history": "Gratin de chou-fleur tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Gratin de chou-fleur tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "gratin-de-poireaux",
@@ -18705,7 +18707,7 @@ window.CADERNO_CONTENT = {
    "pt": "Gratinado de alho-poró",
    "cat": "Acompanhamentos",
    "origin": "França",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "20 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "6 porções",
@@ -18724,7 +18726,7 @@ window.CADERNO_CONTENT = {
     "Asse por 30 a 35 minutos, até borbulhar e dourar por cima.",
     "Descanse 5 minutos antes de servir."
    ],
-   "history": "Gratin de poireaux tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Gratin de poireaux tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "gratin-de-potiron",
@@ -18732,7 +18734,7 @@ window.CADERNO_CONTENT = {
    "pt": "Gratinado de abóbora",
    "cat": "Acompanhamentos",
    "origin": "França",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "20 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "6 porções",
@@ -18751,7 +18753,7 @@ window.CADERNO_CONTENT = {
     "Asse por 40 a 45 minutos, até borbulhar e dourar por cima.",
     "Descanse 5 minutos antes de servir."
    ],
-   "history": "Gratin de potiron tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Gratin de potiron tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "gratin-d-aubergines",
@@ -18759,7 +18761,7 @@ window.CADERNO_CONTENT = {
    "pt": "Gratinado de berinjela",
    "cat": "Acompanhamentos",
    "origin": "França",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "20 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "6 porções",
@@ -18778,7 +18780,7 @@ window.CADERNO_CONTENT = {
     "Asse por 30 a 35 minutos, até borbulhar e dourar por cima.",
     "Descanse 5 minutos antes de servir."
    ],
-   "history": "Gratin d'aubergines tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Gratin d'aubergines tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "gratin-de-pommes-de-terre-au-fromage",
@@ -18786,7 +18788,7 @@ window.CADERNO_CONTENT = {
    "pt": "Gratinado de batata com queijo",
    "cat": "Acompanhamentos",
    "origin": "França",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "20 min de preparo",
    "cook": "1 h de cozimento",
    "servings": "6 porções",
@@ -18805,7 +18807,7 @@ window.CADERNO_CONTENT = {
     "Asse 50 a 60 minutos, até a batata ficar macia e o topo bem dourado.",
     "Descanse 10 minutos antes de servir."
    ],
-   "history": "Gratin de pommes de terre au fromage tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Gratin de pommes de terre au fromage tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "gratin-de-brocoli",
@@ -18813,7 +18815,7 @@ window.CADERNO_CONTENT = {
    "pt": "Gratinado de brócolis",
    "cat": "Acompanhamentos",
    "origin": "França",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "20 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "6 porções",
@@ -18832,7 +18834,7 @@ window.CADERNO_CONTENT = {
     "Asse por 20 a 25 minutos, até borbulhar e dourar por cima.",
     "Descanse 5 minutos antes de servir."
    ],
-   "history": "Gratin de brocoli tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Gratin de brocoli tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "gratin-de-fenouil",
@@ -18840,7 +18842,7 @@ window.CADERNO_CONTENT = {
    "pt": "Gratinado de funcho (erva-doce)",
    "cat": "Acompanhamentos",
    "origin": "França",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "20 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "6 porções",
@@ -18859,7 +18861,7 @@ window.CADERNO_CONTENT = {
     "Asse por 30 a 35 minutos, até borbulhar e dourar por cima.",
     "Descanse 5 minutos antes de servir."
    ],
-   "history": "Gratin de fenouil tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Gratin de fenouil tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "gratin-de-celeri-rave",
@@ -18867,7 +18869,7 @@ window.CADERNO_CONTENT = {
    "pt": "Gratinado de aipo-rábano",
    "cat": "Acompanhamentos",
    "origin": "França",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "20 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "6 porções",
@@ -18886,7 +18888,7 @@ window.CADERNO_CONTENT = {
     "Asse por 45 a 50 minutos, até borbulhar e dourar por cima.",
     "Descanse 5 minutos antes de servir."
    ],
-   "history": "Gratin de céleri-rave tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Gratin de céleri-rave tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "gratin-de-blettes",
@@ -18894,7 +18896,7 @@ window.CADERNO_CONTENT = {
    "pt": "Gratinado de acelga",
    "cat": "Acompanhamentos",
    "origin": "França",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "20 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "6 porções",
@@ -18913,7 +18915,7 @@ window.CADERNO_CONTENT = {
     "Asse por 20 a 25 minutos, até borbulhar e dourar por cima.",
     "Descanse 5 minutos antes de servir."
    ],
-   "history": "Gratin de blettes tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Gratin de blettes tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "gratin-de-champignons",
@@ -18921,7 +18923,7 @@ window.CADERNO_CONTENT = {
    "pt": "Gratinado de cogumelos",
    "cat": "Acompanhamentos",
    "origin": "França",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "20 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "6 porções",
@@ -18940,7 +18942,7 @@ window.CADERNO_CONTENT = {
     "Asse por 15 a 20 minutos, até borbulhar e dourar por cima.",
     "Descanse 5 minutos antes de servir."
    ],
-   "history": "Gratin de champignons tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Gratin de champignons tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "gratin-de-patates-douces",
@@ -18948,7 +18950,7 @@ window.CADERNO_CONTENT = {
    "pt": "Gratinado de batata-doce",
    "cat": "Acompanhamentos",
    "origin": "França",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "20 min de preparo",
    "cook": "55 min de cozimento",
    "servings": "6 porções",
@@ -18967,7 +18969,7 @@ window.CADERNO_CONTENT = {
     "Asse 45 a 55 minutos, até ficar macio e dourado.",
     "Descanse 10 minutos antes de servir."
    ],
-   "history": "Gratin de patates douces tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Gratin de patates douces tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "gratin-de-legumes-provencaux",
@@ -18975,7 +18977,7 @@ window.CADERNO_CONTENT = {
    "pt": "Gratinado de legumes provençais",
    "cat": "Acompanhamentos",
    "origin": "França — Provença",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "20 min de preparo",
    "cook": "30 min de cozimento",
    "servings": "6 porções",
@@ -18993,7 +18995,7 @@ window.CADERNO_CONTENT = {
     "Monte camadas dos legumes com ervas, sal e pimenta, despeje o creme e polvilhe o queijo.",
     "Asse 25 a 30 minutos, até borbulhar e dourar."
    ],
-   "history": "Gratin de légumes provençaux tem origem em França — Provença. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Gratin de légumes provençaux tem origem na França — Provença. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "salade-nicoise",
@@ -19023,7 +19025,7 @@ window.CADERNO_CONTENT = {
     "Monte a alface numa travessa e arrume batata, vagem, tomate, atum, ovos e azeitonas por cima, sem misturar tudo.",
     "Misture azeite, limão, sal e pimenta e regue na hora de servir."
    ],
-   "history": "Salade niçoise tem origem em França — Provença. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Salade niçoise tem origem na França — Provença. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "salade-lyonnaise",
@@ -19051,7 +19053,7 @@ window.CADERNO_CONTENT = {
     "Misture mostarda, vinagre, azeite, sal e pimenta e tempere a frisée.",
     "Junte bacon e croutons, ponha um ovo pochê sobre cada porção e sirva na hora, morna."
    ],
-   "history": "Salade lyonnaise tem origem em França — Lyon. É a salada dos bouchons de Lyon: frisée, bacon, croutons e ovo pochê com vinagrete de mostarda."
+   "history": "Salade lyonnaise tem origem na França — Lyon. É a salada dos bouchons de Lyon: frisée, bacon, croutons e ovo pochê com vinagrete de mostarda."
   },
   {
    "id": "salade-de-chevre-chaud",
@@ -19078,7 +19080,7 @@ window.CADERNO_CONTENT = {
     "Tempere as folhas e os tomates com azeite, vinagre, sal e pimenta.",
     "Monte a salada, ponha as torradas com queijo quente por cima, regue com mel e sirva na hora."
    ],
-   "history": "Salade de chèvre chaud tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Salade de chèvre chaud tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "salade-de-lentilles",
@@ -19106,7 +19108,7 @@ window.CADERNO_CONTENT = {
     "Junte lentilha morna, cebola e salsinha ao molho e misture.",
     "Sirva morna ou em temperatura ambiente."
    ],
-   "history": "Salade de lentilles tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Salade de lentilles tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "salade-de-betterave-et-noix",
@@ -19134,7 +19136,7 @@ window.CADERNO_CONTENT = {
     "Coloque beterraba e nozes por cima, de forma caprichada.",
     "Misture azeite, limão, sal e pimenta, regue só na hora de servir e misture delicadamente."
    ],
-   "history": "Salade de betterave et noix tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Salade de betterave et noix tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "salade-de-carottes-rapees",
@@ -19158,7 +19160,7 @@ window.CADERNO_CONTENT = {
     "Junte a cenoura ralada e a salsinha e misture bem.",
     "Descanse 15 minutos na geladeira para pegar o tempero e sirva."
    ],
-   "history": "Salade de carottes râpées tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Salade de carottes râpées tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "salade-de-pommes-de-terre",
@@ -19185,7 +19187,7 @@ window.CADERNO_CONTENT = {
     "Junte as batatas mornas, a cebola e as ervas ao molho e misture com cuidado.",
     "Sirva morna ou em temperatura ambiente."
    ],
-   "history": "Salade de pommes de terre tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Salade de pommes de terre tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "salade-de-haricots-verts",
@@ -19210,7 +19212,7 @@ window.CADERNO_CONTENT = {
     "Misture mostarda, vinagre, azeite, sal e pimenta.",
     "Junte vagem e cebola ao molho, misture e sirva."
    ],
-   "history": "Salade de haricots verts tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Salade de haricots verts tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "salade-de-tomates-anciennes",
@@ -19235,7 +19237,7 @@ window.CADERNO_CONTENT = {
     "Espalhe a cebola e o manjericão por cima.",
     "Regue com azeite e vinagre, tempere com pimenta e sirva."
    ],
-   "history": "Salade de tomates anciennes tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Salade de tomates anciennes tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "salade-de-concombre-a-la-creme",
@@ -19259,7 +19261,7 @@ window.CADERNO_CONTENT = {
     "Misture o crème fraîche com limão, ervas, sal e pimenta.",
     "Junte o pepino ao creme, misture e leve à geladeira 30 minutos antes de servir."
    ],
-   "history": "Salade de concombre à la crème tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Salade de concombre à la crème tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "salade-de-fruits-de-mer",
@@ -19284,7 +19286,7 @@ window.CADERNO_CONTENT = {
     "Misture azeite, limão, sal, pimenta e salsinha e envolva os frutos do mar.",
     "Monte sobre as folhas com os tomates e sirva gelada."
    ],
-   "history": "Salade de fruits de mer tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Salade de fruits de mer tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "salade-de-poulet-roti",
@@ -19312,7 +19314,7 @@ window.CADERNO_CONTENT = {
     "Coloque frango assado por cima, de forma caprichada.",
     "Misture azeite, limão, sal e pimenta, regue só na hora de servir e misture delicadamente."
    ],
-   "history": "Salade de poulet rôti tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Salade de poulet rôti tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "salade-de-quinoa-aux-herbes",
@@ -19338,7 +19340,7 @@ window.CADERNO_CONTENT = {
     "Misture azeite, limão, sal e pimenta.",
     "Junte quinoa, pepino, tomate e ervas ao molho e misture. Sirva fria ou em temperatura ambiente."
    ],
-   "history": "Salade de quinoa aux herbes tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Salade de quinoa aux herbes tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "salade-de-mache-et-betterave",
@@ -19364,7 +19366,7 @@ window.CADERNO_CONTENT = {
     "Monte a alface-de-cordeiro numa travessa e espalhe a beterraba e as nozes.",
     "Regue com o molho na hora de servir."
    ],
-   "history": "Salade de mâche et betterave tem origem em França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Salade de mâche et betterave tem origem na França. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "coq-au-vin",
@@ -19394,7 +19396,7 @@ window.CADERNO_CONTENT = {
     "Volte frango e bacon, despeje o vinho, junte louro e tomilho e cozinhe tampado em fogo baixo por 1 hora a 1 hora e 15 minutos, até o frango ficar macio.",
     "Destampe e reduza o molho 10 minutos, ajuste o sal e sirva com batatas cozidas ou massa."
    ],
-   "history": "Coq au vin tem origem em França — Borgonha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Coq au vin tem origem na França — Borgonha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "boeuf-bourguignon",
@@ -19425,7 +19427,7 @@ window.CADERNO_CONTENT = {
     "Cozinhe tampado em fogo bem baixo (ou forno a 160 °C) por 2 horas e 30 minutos a 3 horas, até a carne desmanchar no garfo.",
     "Doure cogumelos e cebolinhas à parte, junte à panela nos últimos 20 minutos, ajuste o sal e sirva com batatas ou massa."
    ],
-   "history": "Boeuf bourguignon tem origem em França — Borgonha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Boeuf bourguignon tem origem na França — Borgonha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "blanquette-de-veau",
@@ -19433,7 +19435,7 @@ window.CADERNO_CONTENT = {
    "pt": "Vitela em molho branco",
    "cat": "Salgados",
    "origin": "França",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "1 h 30 min de cozimento",
    "servings": "6 porções",
@@ -19457,7 +19459,7 @@ window.CADERNO_CONTENT = {
     "Escorra a vitela e os legumes guardando o caldo; derreta a manteiga, junte a farinha sem dourar e despeje 700 ml do caldo quente mexendo até virar molho.",
     "Fora do fogo, misture creme, gema e limão com uma concha do molho quente e junte à panela sem ferver. Volte vitela, legumes e cogumelos, aqueça e sirva com arroz branco."
    ],
-   "history": "Blanquette de veau tem origem em França. É o cozido branco de vitela dos almoços de domingo, com molho de creme ligado com gema."
+   "history": "Blanquette de veau tem origem na França. É o cozido branco de vitela dos almoços de domingo, com molho de creme ligado com gema."
   },
   {
    "id": "cassoulet-toulousain",
@@ -19465,7 +19467,7 @@ window.CADERNO_CONTENT = {
    "pt": "Feijão branco com carnes",
    "cat": "Salgados",
    "origin": "França — Sudoeste",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "30 min de preparo (+ molho do feijão)",
    "cook": "2 h 45 min de cozimento",
    "servings": "6 porções",
@@ -19487,7 +19489,7 @@ window.CADERNO_CONTENT = {
     "Numa travessa de forno, monte camadas de feijão e carnes com o pato, cubra com caldo quente, louro e tomilho e tempere.",
     "Asse a 160 °C por 1 hora e 30 minutos a 2 horas, quebrando a crosta que se forma e empurrando para dentro 2 ou 3 vezes; polvilhe farinha de rosca no fim e gratine."
    ],
-   "history": "Cassoulet toulousain tem origem em França — Sudoeste. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Cassoulet toulousain tem origem na França — Sudoeste. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "bouillabaisse-marseillaise",
@@ -19495,7 +19497,7 @@ window.CADERNO_CONTENT = {
    "pt": "Sopa de peixes de Marselha",
    "cat": "Salgados",
    "origin": "França — Provença",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "30 min de preparo",
    "cook": "45 min de cozimento",
    "servings": "6 porções",
@@ -19518,7 +19520,7 @@ window.CADERNO_CONTENT = {
     "Volte o caldo ao fogo, tempere e cozinhe as postas de peixe por 8 a 10 minutos, só até firmarem.",
     "Sirva primeiro o caldo sobre o pão torrado com alho e depois o peixe numa travessa, com um fio de azeite."
    ],
-   "history": "Bouillabaisse marseillaise tem origem em França — Provença. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Bouillabaisse marseillaise tem origem na França — Provença. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "ratatouille-provencale",
@@ -19526,7 +19528,7 @@ window.CADERNO_CONTENT = {
    "pt": "Legumes provençais",
    "cat": "Salgados",
    "origin": "França — Provença",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "45 min de cozimento",
    "servings": "6 porções",
@@ -19546,7 +19548,7 @@ window.CADERNO_CONTENT = {
     "Volte berinjela e abobrinha, tempere com sal, pimenta e ervas e cozinhe tampado em fogo baixo 20 a 25 minutos, até tudo macio sem desmanchar.",
     "Sirva quente ou morna, com pão ou arroz."
    ],
-   "history": "Ratatouille provençale tem origem em França — Provença. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Ratatouille provençale tem origem na França — Provença. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "poulet-roti-aux-herbes",
@@ -19554,7 +19556,7 @@ window.CADERNO_CONTENT = {
    "pt": "Frango assado com ervas",
    "cat": "Salgados",
    "origin": "França — Paris",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "60 min de cozimento",
    "servings": "6 porções",
@@ -19575,7 +19577,7 @@ window.CADERNO_CONTENT = {
     "Retire o papel e asse mais 25 a 35 minutos, regando com o caldo da assadeira, até dourar bem.",
     "Deixe descansar 10 minutos antes de fatiar, para os sucos se redistribuírem."
    ],
-   "history": "Poulet rôti aux herbes tem origem em França — Paris. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Poulet rôti aux herbes tem origem na França — Paris. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "canard-a-l-orange",
@@ -19583,7 +19585,7 @@ window.CADERNO_CONTENT = {
    "pt": "Pato com laranja",
    "cat": "Salgados",
    "origin": "França — Paris",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "1 h 30 min de cozimento",
    "servings": "6 porções",
@@ -19602,7 +19604,7 @@ window.CADERNO_CONTENT = {
     "Junte as raspas e a manteiga fora do fogo, ajuste o sal e coe se quiser.",
     "Fatie o pato, regue com o molho de laranja e sirva com batatas."
    ],
-   "history": "Canard à l'orange tem origem em França — Paris. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Canard à l'orange tem origem na França — Paris. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "magret-de-canard-au-miel",
@@ -19610,7 +19612,7 @@ window.CADERNO_CONTENT = {
    "pt": "Peito de pato com mel",
    "cat": "Salgados",
    "origin": "França — Sudoeste",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "4 porções",
@@ -19626,7 +19628,7 @@ window.CADERNO_CONTENT = {
     "Vire e cozinhe 2 a 3 minutos do outro lado; o centro deve ficar rosado. Descanse 5 minutos.",
     "Na frigideira, ferva mel e vinagre 1 minuto até virar calda; fatie o magret e regue."
    ],
-   "history": "Magret de canard au miel tem origem em França — Sudoeste. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Magret de canard au miel tem origem na França — Sudoeste. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "lapin-a-la-moutarde",
@@ -19634,7 +19636,7 @@ window.CADERNO_CONTENT = {
    "pt": "Coelho com mostarda",
    "cat": "Salgados",
    "origin": "França — Borgonha",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "50 min de cozimento",
    "servings": "6 porções",
@@ -19654,7 +19656,7 @@ window.CADERNO_CONTENT = {
     "Cozinhe tampado em fogo baixo 40 a 45 minutos, até a carne macia.",
     "Junte o creme e mais 1 colher de mostarda, ferva 2 minutos e sirva com batatas ou massa."
    ],
-   "history": "Lapin à la moutarde tem origem em França — Borgonha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Lapin à la moutarde tem origem na França — Borgonha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "porc-au-cidre",
@@ -19662,7 +19664,7 @@ window.CADERNO_CONTENT = {
    "pt": "Porco com sidra",
    "cat": "Salgados",
    "origin": "França — Normandia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "1 h de cozimento",
    "servings": "6 porções",
@@ -19682,7 +19684,7 @@ window.CADERNO_CONTENT = {
     "Junte as maçãs e cozinhe mais 10 minutos, até macias.",
     "Junte o creme, reduza o molho 5 minutos, ajuste o sal e sirva com batatas."
    ],
-   "history": "Porc au cidre tem origem em França — Normandia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Porc au cidre tem origem na França — Normandia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "moules-marinieres",
@@ -19690,7 +19692,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mexilhões no vinho branco",
    "cat": "Salgados",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "4 porções",
@@ -19708,7 +19710,7 @@ window.CADERNO_CONTENT = {
     "Junte os mexilhões, tampe e cozinhe em fogo alto 5 a 8 minutos, sacudindo a panela, até abrirem; descarte os que não abrirem.",
     "Polvilhe salsinha e sirva na hora com o caldo e pão ou batatas fritas."
    ],
-   "history": "Moules marinières tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Moules marinières tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "sole-meuniere",
@@ -19716,7 +19718,7 @@ window.CADERNO_CONTENT = {
    "pt": "Linguado na manteiga",
    "cat": "Salgados",
    "origin": "França — Normandia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "4 porções",
@@ -19733,7 +19735,7 @@ window.CADERNO_CONTENT = {
     "Na mesma frigideira, derreta o resto da manteiga até espumar e dourar de leve (beurre noisette), junte o limão e a salsinha.",
     "Regue o peixe com a manteiga de limão e sirva na hora."
    ],
-   "history": "Sole meunière tem origem em França — Normandia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Sole meunière tem origem na França — Normandia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "truite-aux-amandes",
@@ -19741,7 +19743,7 @@ window.CADERNO_CONTENT = {
    "pt": "Truta com amêndoas",
    "cat": "Salgados",
    "origin": "França — Vale do Loire",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "4 porções",
@@ -19759,7 +19761,7 @@ window.CADERNO_CONTENT = {
     "Na mesma frigideira, doure as amêndoas na manteiga restante, junte o limão e a salsinha.",
     "Regue a truta com as amêndoas e sirva na hora."
    ],
-   "history": "Truite aux amandes tem origem em França — Vale do Loire. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Truite aux amandes tem origem na França — Vale do Loire. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "saumon-en-papillote",
@@ -19767,7 +19769,7 @@ window.CADERNO_CONTENT = {
    "pt": "Salmão no papelote",
    "cat": "Salgados",
    "origin": "França — Bretanha",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "4 porções",
@@ -19786,7 +19788,7 @@ window.CADERNO_CONTENT = {
     "Feche bem os papelotes dobrando as bordas para não escapar vapor e ponha numa assadeira.",
     "Asse 12 a 15 minutos, conforme a grossura do filé; abra na mesa com cuidado com o vapor."
    ],
-   "history": "Saumon en papillote tem origem em França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Saumon en papillote tem origem na França — Bretanha. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "cabillaud-au-beurre-blanc",
@@ -19794,7 +19796,7 @@ window.CADERNO_CONTENT = {
    "pt": "Bacalhau fresco (cod) com beurre blanc, molho de manteiga emulsionada",
    "cat": "Salgados",
    "origin": "França — Vale do Loire",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "20 min de cozimento",
    "servings": "4 porções",
@@ -19812,7 +19814,7 @@ window.CADERNO_CONTENT = {
     "Em fogo bem baixo, junte a manteiga gelada aos poucos mexendo sempre, sem deixar ferver, até virar molho cremoso; tempere.",
     "Regue o peixe com o beurre blanc e sirva na hora."
    ],
-   "history": "Cabillaud au beurre blanc tem origem em França — Vale do Loire. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Cabillaud au beurre blanc tem origem na França — Vale do Loire. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "agneau-roti-au-romarin",
@@ -19820,7 +19822,7 @@ window.CADERNO_CONTENT = {
    "pt": "Cordeiro assado com alecrim",
    "cat": "Salgados",
    "origin": "França — Provença",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "1 h 20 min de cozimento",
    "servings": "6 porções",
@@ -19840,7 +19842,7 @@ window.CADERNO_CONTENT = {
     "Asse o cordeiro 20 minutos a 200 °C, baixe para 180 °C e asse mais 45 a 60 minutos, regando com o caldo, até dourar e ficar macio.",
     "Descanse 15 minutos antes de fatiar."
    ],
-   "history": "Agneau rôti au romarin tem origem em França — Provença. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Agneau rôti au romarin tem origem na França — Provença. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "veau-marengo",
@@ -19848,7 +19850,7 @@ window.CADERNO_CONTENT = {
    "pt": "Vitela com tomate e cogumelos",
    "cat": "Salgados",
    "origin": "França",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "1 h 15 min de cozimento",
    "servings": "6 porções",
@@ -19869,7 +19871,7 @@ window.CADERNO_CONTENT = {
     "Cozinhe tampado em fogo baixo 1 hora a 1 hora e 15 minutos, até a vitela macia.",
     "Ajuste o sal e sirva com arroz ou batatas."
    ],
-   "history": "Veau marengo tem origem em França. O nome lembra a batalha de Marengo, de 1800; o prato é vitela cozida com tomate e cogumelos."
+   "history": "Veau marengo tem origem na França. O nome lembra a batalha de Marengo, de 1800; o prato é vitela cozida com tomate e cogumelos."
   },
   {
    "id": "poulet-basquaise",
@@ -19877,7 +19879,7 @@ window.CADERNO_CONTENT = {
    "pt": "Frango com pimentões basco",
    "cat": "Salgados",
    "origin": "França — País Basco",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "50 min de cozimento",
    "servings": "6 porções",
@@ -19897,7 +19899,7 @@ window.CADERNO_CONTENT = {
     "Volte o frango, despeje o vinho, junte tomilho e cozinhe tampado 30 a 35 minutos.",
     "Ajuste o sal e sirva com arroz branco."
    ],
-   "history": "Poulet basquaise tem origem em França — País Basco. O frango basco leva pimentões e tomate, as cores da bandeira basca."
+   "history": "Poulet basquaise tem origem na França — País Basco. O frango basco leva pimentões e tomate, as cores da bandeira basca."
   },
   {
    "id": "piperade-basquaise",
@@ -19905,7 +19907,7 @@ window.CADERNO_CONTENT = {
    "pt": "Pimentões com ovos basco",
    "cat": "Salgados",
    "origin": "França — País Basco",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "30 min de cozimento",
    "servings": "4 porções",
@@ -19924,7 +19926,7 @@ window.CADERNO_CONTENT = {
     "Mexa devagar até os ovos ficarem cremosos, sem secar.",
     "Sirva na hora, com pão ou presunto cru."
    ],
-   "history": "Piperade basquaise tem origem em França — País Basco. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Piperade basquaise tem origem na França — País Basco. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "choucroute-garnie",
@@ -19932,7 +19934,7 @@ window.CADERNO_CONTENT = {
    "pt": "Chucrute com carnes",
    "cat": "Salgados",
    "origin": "França — Alsácia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "1 h 30 min de cozimento",
    "servings": "6 porções",
@@ -19952,7 +19954,7 @@ window.CADERNO_CONTENT = {
     "Junte as salsichas nos últimos 15 minutos, só para aquecer.",
     "Sirva o chucrute com as carnes por cima e as batatas cozidas ao lado, com mostarda."
    ],
-   "history": "Choucroute garnie tem origem em França — Alsácia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Choucroute garnie tem origem na França — Alsácia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "baeckeoffe-alsacien",
@@ -19960,7 +19962,7 @@ window.CADERNO_CONTENT = {
    "pt": "Carnes e batata de forno",
    "cat": "Salgados",
    "origin": "França — Alsácia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "30 min de preparo (+ marinada de véspera)",
    "cook": "3 h de cozimento",
    "servings": "6 porções",
@@ -19981,7 +19983,7 @@ window.CADERNO_CONTENT = {
     "Despeje a marinada até quase cobrir, tampe bem (sele a borda com a massa de farinha e água, se quiser o jeito tradicional).",
     "Asse a 170 °C por 3 horas, sem abrir. Sirva direto da terrina, com salada verde."
    ],
-   "history": "Baeckeoffe alsacien tem origem em França — Alsácia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Baeckeoffe alsacien tem origem na França — Alsácia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "tartiflette-savoyarde",
@@ -19989,7 +19991,7 @@ window.CADERNO_CONTENT = {
    "pt": "Batata, queijo reblochon e bacon",
    "cat": "Salgados",
    "origin": "França — Saboia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "45 min de cozimento",
    "servings": "6 porções",
@@ -20007,7 +20009,7 @@ window.CADERNO_CONTENT = {
     "Num refratário, monte batatas com bacon e cebola, tempere e cubra com o reblochon cortado ao meio no sentido do comprimento, com a casca para cima.",
     "Asse a 190 °C por 25 a 30 minutos, até o queijo derreter e dourar. Sirva com salada verde."
    ],
-   "history": "Tartiflette savoyarde tem origem em França — Saboia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Tartiflette savoyarde tem origem na França — Saboia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "fondue-savoyarde",
@@ -20015,7 +20017,7 @@ window.CADERNO_CONTENT = {
    "pt": "Fondue de queijos da Saboia",
    "cat": "Salgados",
    "origin": "França — Saboia",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
    "cook": "15 min de cozimento",
    "servings": "4 porções",
@@ -20035,7 +20037,7 @@ window.CADERNO_CONTENT = {
     "Misture o amido com um pouco de vinho frio, junte à panela e mexa até ficar cremoso e liso; tempere com noz-moscada e pimenta.",
     "Sirva borbulhando de leve, espetando os cubos de pão e mergulhando no queijo."
    ],
-   "history": "Fondue savoyarde tem origem em França — Saboia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Fondue savoyarde tem origem na França — Saboia. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "soupe-au-pistou",
@@ -20043,7 +20045,7 @@ window.CADERNO_CONTENT = {
    "pt": "Sopa de legumes com pesto provençal",
    "cat": "Salgados",
    "origin": "França — Provença",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "15 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "6 porções",
@@ -20066,7 +20068,7 @@ window.CADERNO_CONTENT = {
     "Bata ou amasse manjericão, alho, azeite e parmesão até virar o pistou.",
     "Fora do fogo, misture o pistou na sopa e sirva na hora."
    ],
-   "history": "Soupe au pistou tem origem em França — Provença. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Soupe au pistou tem origem na França — Provença. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "pissaladiere-nicoise",
@@ -20074,7 +20076,7 @@ window.CADERNO_CONTENT = {
    "pt": "Torta de cebola de Nice",
    "cat": "Salgados",
    "origin": "França — Provença",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "25 min de preparo",
    "cook": "1 h de cozimento",
    "servings": "4 porções",
@@ -20092,7 +20094,7 @@ window.CADERNO_CONTENT = {
     "Espalhe as cebolas sobre a massa e arrume anchovas em grade e azeitonas nos cruzamentos.",
     "Asse 20 a 25 minutos, até a massa dourar. Sirva morna."
    ],
-   "history": "Pissaladière niçoise tem origem em França — Provença. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Pissaladière niçoise tem origem na França — Provença. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "socca-nicoise",
@@ -20100,7 +20102,7 @@ window.CADERNO_CONTENT = {
    "pt": "Panqueca de grão-de-bico de Nice",
    "cat": "Salgados",
    "origin": "França — Provença",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo (+ descanso)",
    "cook": "15 min de cozimento",
    "servings": "4 porções",
@@ -20117,7 +20119,7 @@ window.CADERNO_CONTENT = {
     "Unte a forma quente com azeite, despeje a massa em camada fina (2 a 3 mm) e asse 10 a 15 minutos, até dourar e tostar nas bordas.",
     "Corte em pedaços, polvilhe pimenta e sirva na hora, bem quente."
    ],
-   "history": "Socca niçoise tem origem em França — Provença. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Socca niçoise tem origem na França — Provença. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "quenelles-de-brochet",
@@ -20145,7 +20147,7 @@ window.CADERNO_CONTENT = {
     "Refogue os cogumelos na manteiga, junte o leite e ferva até encorpar de leve; tempere.",
     "Ponha as quenelles num refratário, cubra com o molho de cogumelos e gratine 10 minutos a 200 °C."
    ],
-   "history": "Quenelles de brochet tem origem em França — Lyon. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Quenelles de brochet tem origem na França — Lyon. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "saucisson-brioche-lyonnais",
@@ -20153,7 +20155,7 @@ window.CADERNO_CONTENT = {
    "pt": "Linguiça envolta em massa brioche, de Lyon",
    "cat": "Salgados",
    "origin": "França — Lyon",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "1 h 10 min de cozimento",
    "servings": "6 porções",
@@ -20168,7 +20170,7 @@ window.CADERNO_CONTENT = {
     "Pincele com a gema e asse a 180 °C por 30 a 35 minutos, até dourar.",
     "Descanse 10 minutos e fatie; sirva morno, com salada verde."
    ],
-   "history": "Saucisson brioché lyonnais tem origem em França — Lyon. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
+   "history": "Saucisson brioché lyonnais tem origem na França — Lyon. Na França, é prato de família e de bistrô: técnica simples, ingrediente bom e tempo respeitado."
   },
   {
    "id": "sorvete-de-acai",
@@ -20257,7 +20259,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mousse de pupunha",
    "cat": "Doces",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "50 min de cozimento (pupunha)",
    "servings": "8 porções",
@@ -20311,7 +20313,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mousse de graviola",
    "cat": "Doces",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "8 porções",
@@ -20421,7 +20423,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mousse de maracujá do mato",
    "cat": "Doces",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "8 porções",
@@ -20531,7 +20533,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mousse de laranja",
    "cat": "Doces",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "8 porções",
@@ -20636,7 +20638,7 @@ window.CADERNO_CONTENT = {
    "pt": "Suco de cupuaçu paraense",
    "cat": "Outros",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "4 porções",
@@ -20659,7 +20661,7 @@ window.CADERNO_CONTENT = {
    "pt": "Suco de bacuri paraense",
    "cat": "Outros",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "4 porções",
@@ -20682,7 +20684,7 @@ window.CADERNO_CONTENT = {
    "pt": "Suco de muruci paraense",
    "cat": "Outros",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "4 porções",
@@ -20705,7 +20707,7 @@ window.CADERNO_CONTENT = {
    "pt": "Suco de taperebá paraense",
    "cat": "Outros",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "4 porções",
@@ -20728,7 +20730,7 @@ window.CADERNO_CONTENT = {
    "pt": "Suco de pupunha paraense",
    "cat": "Outros",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "50 min de cozimento (pupunha)",
    "servings": "4 porções",
@@ -20751,7 +20753,7 @@ window.CADERNO_CONTENT = {
    "pt": "Suco de castanha-do-pará paraense",
    "cat": "Outros",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "4 porções",
@@ -20774,7 +20776,7 @@ window.CADERNO_CONTENT = {
    "pt": "Suco de buriti paraense",
    "cat": "Outros",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "4 porções",
@@ -20797,7 +20799,7 @@ window.CADERNO_CONTENT = {
    "pt": "Suco de cajá paraense",
    "cat": "Outros",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "4 porções",
@@ -20820,7 +20822,7 @@ window.CADERNO_CONTENT = {
    "pt": "Suco de graviola paraense",
    "cat": "Outros",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "4 porções",
@@ -20843,7 +20845,7 @@ window.CADERNO_CONTENT = {
    "pt": "Suco de mangaba paraense",
    "cat": "Outros",
    "origin": "Brasil — Cerrado",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "4 porções",
@@ -20866,7 +20868,7 @@ window.CADERNO_CONTENT = {
    "pt": "Suco de umbu paraense",
    "cat": "Outros",
    "origin": "Brasil — Caatinga",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "4 porções",
@@ -20972,7 +20974,7 @@ window.CADERNO_CONTENT = {
   },
   {
    "id": "pescada-amarela-assado-na-folha-de-bananeira",
-   "name": "Pescada amarela assado na folha de bananeira",
+   "name": "Pescada amarela assada na folha de bananeira",
    "pt": "Pescada amarela assado na folha de bananeira",
    "cat": "Salgados",
    "origin": "Belém do Pará",
@@ -20991,7 +20993,7 @@ window.CADERNO_CONTENT = {
     "Cheiro-verde, sal e pimenta-do-reino a gosto"
    ],
    "steps": [
-    "Tempere o pescada amarela com alho, limão, sal e pimenta e deixe marinar só 20 minutos (limão por horas cozinha e resseca o peixe).",
+    "Tempere a pescada amarela com alho, limão, sal e pimenta e deixe marinar só 20 minutos (limão por horas cozinha e resseca o peixe).",
     "Passe as folhas de bananeira rapidamente sobre a chama ou em água quente para amolecerem sem rachar.",
     "Monte o pacote: folha aberta, camada de cebola e tomate, o peixe por cima, cheiro-verde e azeite; feche bem dobrando as folhas e amarre se precisar.",
     "Asse em forno a 200 °C por 25 a 35 minutos, conforme a grossura, até o peixe lascar e ficar opaco no centro.",
@@ -21001,11 +21003,11 @@ window.CADERNO_CONTENT = {
   },
   {
    "id": "dourada-assado-na-folha-de-bananeira",
-   "name": "Dourada assado na folha de bananeira",
+   "name": "Dourada assada na folha de bananeira",
    "pt": "Dourada assado na folha de bananeira",
    "cat": "Salgados",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🐟",
    "time": "20 min de preparo",
    "cook": "30 min de cozimento",
    "servings": "6 porções",
@@ -21034,7 +21036,7 @@ window.CADERNO_CONTENT = {
    "pt": "Tucunaré assado na folha de bananeira",
    "cat": "Salgados",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🐟",
    "time": "20 min de preparo",
    "cook": "30 min de cozimento",
    "servings": "6 porções",
@@ -21063,7 +21065,7 @@ window.CADERNO_CONTENT = {
    "pt": "Surubim assado na folha de bananeira",
    "cat": "Salgados",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🐟",
    "time": "20 min de preparo",
    "cook": "30 min de cozimento",
    "servings": "6 porções",
@@ -21092,7 +21094,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mapará assado na folha de bananeira",
    "cat": "Salgados",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🐟",
    "time": "20 min de preparo",
    "cook": "30 min de cozimento",
    "servings": "6 porções",
@@ -21121,7 +21123,7 @@ window.CADERNO_CONTENT = {
    "pt": "Aruanã assado na folha de bananeira",
    "cat": "Salgados",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "30 min de cozimento",
    "servings": "6 porções",
@@ -21150,7 +21152,7 @@ window.CADERNO_CONTENT = {
    "pt": "Pacu assado na folha de bananeira",
    "cat": "Salgados",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "30 min de cozimento",
    "servings": "6 porções",
@@ -21179,7 +21181,7 @@ window.CADERNO_CONTENT = {
    "pt": "Jaraqui assado na folha de bananeira",
    "cat": "Salgados",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "30 min de cozimento",
    "servings": "6 porções",
@@ -21208,7 +21210,7 @@ window.CADERNO_CONTENT = {
    "pt": "Matrinxã assado na folha de bananeira",
    "cat": "Salgados",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "30 min de cozimento",
    "servings": "6 porções",
@@ -21644,7 +21646,7 @@ window.CADERNO_CONTENT = {
     "1 xícara de farinha d'água para acompanhar"
    ],
    "steps": [
-    "Tempere o pescada amarela com sal, pimenta e páprica e deixe 15 minutos.",
+    "Tempere a pescada amarela com sal, pimenta e páprica e deixe 15 minutos.",
     "Refogue cebola, alho, tomate e pimentão no óleo até murchar.",
     "Junte o tucupi já fervido e deixe ferver 5 minutos; acerte o sal.",
     "Acomode as postas de pescada amarela no caldo, tampe e cozinhe em fogo baixo por 10 a 12 minutos, sem mexer muito.",
@@ -21659,7 +21661,7 @@ window.CADERNO_CONTENT = {
    "pt": "Dourada no tucupi com jambu",
    "cat": "Salgados",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🐟",
    "time": "20 min de preparo",
    "cook": "25 min de cozimento",
    "servings": "6 porções",
@@ -21692,7 +21694,7 @@ window.CADERNO_CONTENT = {
    "pt": "Tucunaré no tucupi com jambu",
    "cat": "Salgados",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🐟",
    "time": "20 min de preparo",
    "cook": "25 min de cozimento",
    "servings": "6 porções",
@@ -21725,7 +21727,7 @@ window.CADERNO_CONTENT = {
    "pt": "Surubim no tucupi com jambu",
    "cat": "Salgados",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🐟",
    "time": "20 min de preparo",
    "cook": "25 min de cozimento",
    "servings": "6 porções",
@@ -21758,7 +21760,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mapará no tucupi com jambu",
    "cat": "Salgados",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🐟",
    "time": "20 min de preparo",
    "cook": "25 min de cozimento",
    "servings": "6 porções",
@@ -21953,7 +21955,7 @@ window.CADERNO_CONTENT = {
    "pt": "Língua bovina no tucupi",
    "cat": "Salgados",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "1 h 15 min de cozimento",
    "servings": "6 porções",
@@ -21987,7 +21989,7 @@ window.CADERNO_CONTENT = {
    "pt": "Rabada no tucupi",
    "cat": "Salgados",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "1 h 10 min de cozimento",
    "servings": "6 porções",
@@ -22081,7 +22083,7 @@ window.CADERNO_CONTENT = {
    "pt": "Maniçoba",
    "cat": "Salgados",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "40 min de preparo",
    "cook": "3 dias de fervura + 4 h com as carnes",
    "servings": "6 porções",
@@ -22114,7 +22116,7 @@ window.CADERNO_CONTENT = {
    "pt": "Vatapá paraense",
    "cat": "Salgados",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "30 min de cozimento",
    "servings": "6 porções",
@@ -22148,7 +22150,7 @@ window.CADERNO_CONTENT = {
    "pt": "Caruru paraense",
    "cat": "Salgados",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "40 min de cozimento",
    "servings": "6 porções",
@@ -22508,7 +22510,7 @@ window.CADERNO_CONTENT = {
    "pt": "Farofa de farinha d'água com castanha-do-pará",
    "cat": "Acompanhamentos",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "10 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "4 porções",
@@ -22920,7 +22922,7 @@ window.CADERNO_CONTENT = {
    "pt": "Farofa paraense de castanha-do-pará",
    "cat": "Acompanhamentos",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "10 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "4 porções",
@@ -22975,7 +22977,7 @@ window.CADERNO_CONTENT = {
    "pt": "Farofa paraense de banana pacovã",
    "cat": "Acompanhamentos",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "10 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "4 porções",
@@ -23003,7 +23005,7 @@ window.CADERNO_CONTENT = {
    "pt": "Farofa paraense de jambu",
    "cat": "Acompanhamentos",
    "origin": "Belém do Pará",
-   "emoji": "🍎",
+   "emoji": "🍲",
    "time": "10 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "4 porções",
@@ -23050,7 +23052,7 @@ window.CADERNO_CONTENT = {
     "Volte ao congelador por pelo menos 6 horas (o ideal é de um dia para o outro).",
     "Retire 10 minutos antes de servir para ficar cremoso e faça as bolas com a colher molhada."
    ],
-   "history": "Sorvete maranhense de bacuri tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Sorvete maranhense de bacuri tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "mousse-maranhense-de-jucara",
@@ -23077,7 +23079,7 @@ window.CADERNO_CONTENT = {
     "Distribua em taças e leve à geladeira por pelo menos 4 horas, até firmar.",
     "Decore com hortelã (e um pouco mais do sabor principal, se tiver) e sirva bem gelado."
    ],
-   "history": "Mousse maranhense de juçara tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Mousse maranhense de juçara tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "bolo-maranhense-de-cupuacu",
@@ -23107,7 +23109,7 @@ window.CADERNO_CONTENT = {
     "Despeje na forma e asse por 35 a 45 minutos, até o palito sair limpo.",
     "Espere 10 minutos, desenforme e sirva morno ou em temperatura ambiente."
    ],
-   "history": "Bolo maranhense de cupuaçu tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Bolo maranhense de cupuaçu tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "brigadeiro-maranhense-de-muruci",
@@ -23134,7 +23136,7 @@ window.CADERNO_CONTENT = {
     "Despeje em prato untado, deixe esfriar completamente e enrole bolinhas com as mãos untadas.",
     "Passe no açúcar ou coco ralado, coloque nas forminhas e sirva."
    ],
-   "history": "Brigadeiro maranhense de muruci tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Brigadeiro maranhense de muruci tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "sorvete-maranhense-de-buriti",
@@ -23161,7 +23163,7 @@ window.CADERNO_CONTENT = {
     "Volte ao congelador por pelo menos 6 horas (o ideal é de um dia para o outro).",
     "Retire 10 minutos antes de servir para ficar cremoso e faça as bolas com a colher molhada."
    ],
-   "history": "Sorvete maranhense de buriti tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Sorvete maranhense de buriti tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "mousse-maranhense-de-caja",
@@ -23169,7 +23171,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mousse maranhense de cajá",
    "cat": "Doces",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "8 porções",
@@ -23188,7 +23190,7 @@ window.CADERNO_CONTENT = {
     "Distribua em taças e leve à geladeira por pelo menos 4 horas, até firmar.",
     "Decore com hortelã (e um pouco mais do sabor principal, se tiver) e sirva bem gelado."
    ],
-   "history": "Mousse maranhense de cajá tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Mousse maranhense de cajá tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "bolo-maranhense-de-tamarindo",
@@ -23218,7 +23220,7 @@ window.CADERNO_CONTENT = {
     "Despeje na forma e asse por 35 a 45 minutos, até o palito sair limpo.",
     "Espere 10 minutos, desenforme e sirva morno ou em temperatura ambiente."
    ],
-   "history": "Bolo maranhense de tamarindo tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Bolo maranhense de tamarindo tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "brigadeiro-maranhense-de-mangaba",
@@ -23245,7 +23247,7 @@ window.CADERNO_CONTENT = {
     "Despeje em prato untado, deixe esfriar completamente e enrole bolinhas com as mãos untadas.",
     "Passe no açúcar ou coco ralado, coloque nas forminhas e sirva."
    ],
-   "history": "Brigadeiro maranhense de mangaba tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Brigadeiro maranhense de mangaba tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "sorvete-maranhense-de-umbu",
@@ -23272,7 +23274,7 @@ window.CADERNO_CONTENT = {
     "Volte ao congelador por pelo menos 6 horas (o ideal é de um dia para o outro).",
     "Retire 10 minutos antes de servir para ficar cremoso e faça as bolas com a colher molhada."
    ],
-   "history": "Sorvete maranhense de umbu tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Sorvete maranhense de umbu tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "mousse-maranhense-de-graviola",
@@ -23280,7 +23282,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mousse maranhense de graviola",
    "cat": "Doces",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "8 porções",
@@ -23299,7 +23301,7 @@ window.CADERNO_CONTENT = {
     "Distribua em taças e leve à geladeira por pelo menos 4 horas, até firmar.",
     "Decore com hortelã (e um pouco mais do sabor principal, se tiver) e sirva bem gelado."
    ],
-   "history": "Mousse maranhense de graviola tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Mousse maranhense de graviola tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "bolo-maranhense-de-acai",
@@ -23329,7 +23331,7 @@ window.CADERNO_CONTENT = {
     "Despeje na forma e asse por 35 a 45 minutos, até o palito sair limpo.",
     "Espere 10 minutos, desenforme e sirva morno ou em temperatura ambiente."
    ],
-   "history": "Bolo maranhense de açaí tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Bolo maranhense de açaí tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "brigadeiro-maranhense-de-cacau",
@@ -23355,7 +23357,7 @@ window.CADERNO_CONTENT = {
     "Despeje em prato untado, deixe esfriar completamente e enrole bolinhas com as mãos untadas.",
     "Passe no granulado, coloque nas forminhas e sirva."
    ],
-   "history": "Brigadeiro maranhense de cacau tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Brigadeiro maranhense de cacau tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "sorvete-maranhense-de-banana",
@@ -23382,7 +23384,7 @@ window.CADERNO_CONTENT = {
     "Volte ao congelador por pelo menos 6 horas (o ideal é de um dia para o outro).",
     "Retire 10 minutos antes de servir para ficar cremoso e faça as bolas com a colher molhada."
    ],
-   "history": "Sorvete maranhense de banana tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Sorvete maranhense de banana tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "mousse-maranhense-de-abacaxi",
@@ -23390,7 +23392,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mousse maranhense de abacaxi",
    "cat": "Doces",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "10 min de cozimento",
    "servings": "8 porções",
@@ -23409,7 +23411,7 @@ window.CADERNO_CONTENT = {
     "Distribua em taças e leve à geladeira por pelo menos 4 horas, até firmar.",
     "Decore com hortelã e sirva bem gelado."
    ],
-   "history": "Mousse maranhense de abacaxi tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Mousse maranhense de abacaxi tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "bolo-maranhense-de-laranja",
@@ -23438,7 +23440,7 @@ window.CADERNO_CONTENT = {
     "Despeje na forma e asse por 35 a 45 minutos, até o palito sair limpo.",
     "Espere 10 minutos, desenforme e sirva morno ou em temperatura ambiente."
    ],
-   "history": "Bolo maranhense de laranja tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Bolo maranhense de laranja tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "brigadeiro-maranhense-de-mamao",
@@ -23465,7 +23467,7 @@ window.CADERNO_CONTENT = {
     "Junte o mamão cozido e continue mexendo até voltar ao ponto de enrolar.",
     "Despeje em prato untado, deixe esfriar, enrole bolinhas e passe no açúcar ou coco ralado."
    ],
-   "history": "Brigadeiro maranhense de mamão tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Brigadeiro maranhense de mamão tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "sorvete-maranhense-de-maracuja",
@@ -23491,7 +23493,7 @@ window.CADERNO_CONTENT = {
     "Volte ao congelador por pelo menos 6 horas (o ideal é de um dia para o outro).",
     "Retire 10 minutos antes de servir para ficar cremoso e faça as bolas com a colher molhada."
    ],
-   "history": "Sorvete maranhense de maracujá tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Sorvete maranhense de maracujá tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "mousse-maranhense-de-limao",
@@ -23499,7 +23501,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mousse maranhense de limão",
    "cat": "Doces",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "8 porções",
@@ -23516,7 +23518,7 @@ window.CADERNO_CONTENT = {
     "Distribua em taças e leve à geladeira por pelo menos 4 horas, até firmar.",
     "Decore com raspas de limão e hortelã e sirva bem gelado."
    ],
-   "history": "Mousse maranhense de limão tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Mousse maranhense de limão tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "bolo-maranhense-de-coco-babacu",
@@ -23545,7 +23547,7 @@ window.CADERNO_CONTENT = {
     "Despeje na forma e asse por 35 a 45 minutos, até o palito sair limpo.",
     "Espere 10 minutos, desenforme e sirva morno ou em temperatura ambiente."
    ],
-   "history": "Bolo maranhense de coco babaçu tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Bolo maranhense de coco babaçu tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "brigadeiro-maranhense-de-castanha-de-caju",
@@ -23572,7 +23574,7 @@ window.CADERNO_CONTENT = {
     "Despeje em prato untado, deixe esfriar completamente e enrole bolinhas com as mãos untadas.",
     "Passe no granulado (ou coco/açúcar), coloque nas forminhas e sirva."
    ],
-   "history": "Brigadeiro maranhense de castanha de caju tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Brigadeiro maranhense de castanha de caju tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "suco-maranhense-de-bacuri",
@@ -23580,7 +23582,7 @@ window.CADERNO_CONTENT = {
    "pt": "Suco maranhense de bacuri",
    "cat": "Outros",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "4 porções",
@@ -23598,7 +23600,7 @@ window.CADERNO_CONTENT = {
     "Sirva em copo alto com bastante gelo e hortelã.",
     "Consuma na hora; se sobrar, guarde na geladeira por até 24 horas e mexa antes de servir."
    ],
-   "history": "Suco maranhense de bacuri tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Suco maranhense de bacuri tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "suco-maranhense-de-jucara",
@@ -23624,7 +23626,7 @@ window.CADERNO_CONTENT = {
     "Sirva em copo alto com bastante gelo e hortelã.",
     "Consuma na hora; se sobrar, guarde na geladeira por até 24 horas e mexa antes de servir."
    ],
-   "history": "Suco maranhense de juçara tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Suco maranhense de juçara tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "suco-maranhense-de-cupuacu",
@@ -23632,7 +23634,7 @@ window.CADERNO_CONTENT = {
    "pt": "Suco maranhense de cupuaçu",
    "cat": "Outros",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "4 porções",
@@ -23650,7 +23652,7 @@ window.CADERNO_CONTENT = {
     "Sirva em copo alto com bastante gelo e hortelã.",
     "Consuma na hora; se sobrar, guarde na geladeira por até 24 horas e mexa antes de servir."
    ],
-   "history": "Suco maranhense de cupuaçu tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Suco maranhense de cupuaçu tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "suco-maranhense-de-muruci",
@@ -23658,7 +23660,7 @@ window.CADERNO_CONTENT = {
    "pt": "Suco maranhense de muruci",
    "cat": "Outros",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "4 porções",
@@ -23676,7 +23678,7 @@ window.CADERNO_CONTENT = {
     "Sirva em copo alto com bastante gelo e hortelã.",
     "Consuma na hora; se sobrar, guarde na geladeira por até 24 horas e mexa antes de servir."
    ],
-   "history": "Suco maranhense de muruci tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Suco maranhense de muruci tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "suco-maranhense-de-buriti",
@@ -23684,7 +23686,7 @@ window.CADERNO_CONTENT = {
    "pt": "Suco maranhense de buriti",
    "cat": "Outros",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "4 porções",
@@ -23702,7 +23704,7 @@ window.CADERNO_CONTENT = {
     "Sirva em copo alto com bastante gelo e hortelã.",
     "Consuma na hora; se sobrar, guarde na geladeira por até 24 horas e mexa antes de servir."
    ],
-   "history": "Suco maranhense de buriti tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Suco maranhense de buriti tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "suco-maranhense-de-caja",
@@ -23710,7 +23712,7 @@ window.CADERNO_CONTENT = {
    "pt": "Suco maranhense de cajá",
    "cat": "Outros",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "4 porções",
@@ -23728,7 +23730,7 @@ window.CADERNO_CONTENT = {
     "Sirva em copo alto com bastante gelo e hortelã.",
     "Consuma na hora; se sobrar, guarde na geladeira por até 24 horas e mexa antes de servir."
    ],
-   "history": "Suco maranhense de cajá tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Suco maranhense de cajá tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "suco-maranhense-de-tamarindo",
@@ -23736,7 +23738,7 @@ window.CADERNO_CONTENT = {
    "pt": "Suco maranhense de tamarindo",
    "cat": "Outros",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "4 porções",
@@ -23754,7 +23756,7 @@ window.CADERNO_CONTENT = {
     "Sirva em copo alto com bastante gelo e hortelã.",
     "Consuma na hora; se sobrar, guarde na geladeira por até 24 horas e mexa antes de servir."
    ],
-   "history": "Suco maranhense de tamarindo tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Suco maranhense de tamarindo tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "suco-maranhense-de-mangaba",
@@ -23762,7 +23764,7 @@ window.CADERNO_CONTENT = {
    "pt": "Suco maranhense de mangaba",
    "cat": "Outros",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "4 porções",
@@ -23780,7 +23782,7 @@ window.CADERNO_CONTENT = {
     "Sirva em copo alto com bastante gelo e hortelã.",
     "Consuma na hora; se sobrar, guarde na geladeira por até 24 horas e mexa antes de servir."
    ],
-   "history": "Suco maranhense de mangaba tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Suco maranhense de mangaba tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "suco-maranhense-de-umbu",
@@ -23788,7 +23790,7 @@ window.CADERNO_CONTENT = {
    "pt": "Suco maranhense de umbu",
    "cat": "Outros",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "4 porções",
@@ -23806,7 +23808,7 @@ window.CADERNO_CONTENT = {
     "Sirva em copo alto com bastante gelo e hortelã.",
     "Consuma na hora; se sobrar, guarde na geladeira por até 24 horas e mexa antes de servir."
    ],
-   "history": "Suco maranhense de umbu tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Suco maranhense de umbu tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "suco-maranhense-de-graviola",
@@ -23814,7 +23816,7 @@ window.CADERNO_CONTENT = {
    "pt": "Suco maranhense de graviola",
    "cat": "Outros",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "4 porções",
@@ -23832,7 +23834,7 @@ window.CADERNO_CONTENT = {
     "Sirva em copo alto com bastante gelo e hortelã.",
     "Consuma na hora; se sobrar, guarde na geladeira por até 24 horas e mexa antes de servir."
    ],
-   "history": "Suco maranhense de graviola tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Suco maranhense de graviola tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "suco-maranhense-de-acai",
@@ -23858,7 +23860,7 @@ window.CADERNO_CONTENT = {
     "Sirva em copo alto com bastante gelo e hortelã.",
     "Consuma na hora; se sobrar, guarde na geladeira por até 24 horas e mexa antes de servir."
    ],
-   "history": "Suco maranhense de açaí tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Suco maranhense de açaí tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "suco-maranhense-de-cacau",
@@ -23866,7 +23868,7 @@ window.CADERNO_CONTENT = {
    "pt": "Suco maranhense de cacau",
    "cat": "Outros",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "10 min de preparo",
    "cook": "sem cozimento (geladeira/congelador)",
    "servings": "4 porções",
@@ -23884,7 +23886,7 @@ window.CADERNO_CONTENT = {
     "Sirva em copo alto com bastante gelo e hortelã.",
     "Consuma na hora; se sobrar, guarde na geladeira por até 24 horas e mexa antes de servir."
    ],
-   "history": "Suco maranhense de cacau tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Suco maranhense de cacau tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "peixada-maranhense-de-pescada-amarela",
@@ -23912,13 +23914,13 @@ window.CADERNO_CONTENT = {
     "1 xícara de farinha d'água para acompanhar"
    ],
    "steps": [
-    "Tempere o pescada amarela com limão, alho, sal e pimenta e deixe marinar por 15 minutos.",
+    "Tempere a pescada amarela com limão, alho, sal e pimenta e deixe marinar por 15 minutos.",
     "Numa panela larga, faça camadas de cebola, tomate e pimentão, coloque as postas e repita as camadas.",
     "Regue com o azeite e o leite de coco, tampe e cozinhe em fogo médio por 12 a 15 minutos, sem mexer muito.",
     "Junte as batatas cozidas e os ovos cozidos cortados ao meio e cozinhe mais 3 minutos só para aquecer.",
     "Acerte o sal, finalize com coentro e cheiro-verde e sirva com arroz branco e farinha d'água."
    ],
-   "history": "Peixada maranhense de pescada amarela tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Peixada maranhense de pescada amarela tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "peixada-maranhense-de-peixe-pedra",
@@ -23952,7 +23954,7 @@ window.CADERNO_CONTENT = {
     "Junte as batatas cozidas e os ovos cozidos cortados ao meio e cozinhe mais 3 minutos só para aquecer.",
     "Acerte o sal, finalize com coentro e cheiro-verde e sirva com arroz branco e farinha d'água."
    ],
-   "history": "Peixada maranhense de peixe-pedra tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Peixada maranhense de peixe-pedra tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "peixada-maranhense-de-robalo",
@@ -23986,7 +23988,7 @@ window.CADERNO_CONTENT = {
     "Junte as batatas cozidas e os ovos cozidos cortados ao meio e cozinhe mais 3 minutos só para aquecer.",
     "Acerte o sal, finalize com coentro e cheiro-verde e sirva com arroz branco e farinha d'água."
    ],
-   "history": "Peixada maranhense de robalo tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Peixada maranhense de robalo tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "peixada-maranhense-de-corvina",
@@ -24020,7 +24022,7 @@ window.CADERNO_CONTENT = {
     "Junte as batatas cozidas e os ovos cozidos cortados ao meio e cozinhe mais 3 minutos só para aquecer.",
     "Acerte o sal, finalize com coentro e cheiro-verde e sirva com arroz branco e farinha d'água."
    ],
-   "history": "Peixada maranhense de corvina tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Peixada maranhense de corvina tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "peixada-maranhense-de-tainha",
@@ -24054,7 +24056,7 @@ window.CADERNO_CONTENT = {
     "Junte as batatas cozidas e os ovos cozidos cortados ao meio e cozinhe mais 3 minutos só para aquecer.",
     "Acerte o sal, finalize com coentro e cheiro-verde e sirva com arroz branco e farinha d'água."
    ],
-   "history": "Peixada maranhense de tainha tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Peixada maranhense de tainha tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "peixada-maranhense-de-bagre",
@@ -24088,7 +24090,7 @@ window.CADERNO_CONTENT = {
     "Junte as batatas cozidas e os ovos cozidos cortados ao meio e cozinhe mais 3 minutos só para aquecer.",
     "Acerte o sal, finalize com coentro e cheiro-verde e sirva com arroz branco e farinha d'água."
    ],
-   "history": "Peixada maranhense de bagre tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Peixada maranhense de bagre tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "peixada-maranhense-de-pescadinha",
@@ -24122,7 +24124,7 @@ window.CADERNO_CONTENT = {
     "Junte as batatas cozidas e os ovos cozidos cortados ao meio e cozinhe mais 3 minutos só para aquecer.",
     "Acerte o sal, finalize com coentro e cheiro-verde e sirva com arroz branco e farinha d'água."
    ],
-   "history": "Peixada maranhense de pescadinha tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Peixada maranhense de pescadinha tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "peixada-maranhense-de-camurim",
@@ -24156,7 +24158,7 @@ window.CADERNO_CONTENT = {
     "Junte as batatas cozidas e os ovos cozidos cortados ao meio e cozinhe mais 3 minutos só para aquecer.",
     "Acerte o sal, finalize com coentro e cheiro-verde e sirva com arroz branco e farinha d'água."
    ],
-   "history": "Peixada maranhense de camurim tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Peixada maranhense de camurim tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "peixada-maranhense-de-pargo",
@@ -24190,7 +24192,7 @@ window.CADERNO_CONTENT = {
     "Junte as batatas cozidas e os ovos cozidos cortados ao meio e cozinhe mais 3 minutos só para aquecer.",
     "Acerte o sal, finalize com coentro e cheiro-verde e sirva com arroz branco e farinha d'água."
    ],
-   "history": "Peixada maranhense de pargo tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Peixada maranhense de pargo tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "peixada-maranhense-de-mero",
@@ -24224,7 +24226,7 @@ window.CADERNO_CONTENT = {
     "Junte as batatas cozidas e os ovos cozidos cortados ao meio e cozinhe mais 3 minutos só para aquecer.",
     "Acerte o sal, finalize com coentro e cheiro-verde e sirva com arroz branco e farinha d'água."
    ],
-   "history": "Peixada maranhense de mero tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Peixada maranhense de mero tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "pescada-amarela-assado-maranhense-com-farinha-d-agua",
@@ -24249,13 +24251,13 @@ window.CADERNO_CONTENT = {
     "Arroz branco para acompanhar"
    ],
    "steps": [
-    "Tempere o pescada amarela com alho, limão, azeite, cheiro-verde, sal e pimenta e deixe só 20 a 30 minutos (limão por horas 'cozinha' o peixe e resseca).",
+    "Tempere a pescada amarela com alho, limão, azeite, cheiro-verde, sal e pimenta e deixe só 20 a 30 minutos (limão por horas 'cozinha' o peixe e resseca).",
     "Preaqueça o forno a 200 °C e monte a assadeira com a cebola (e as batatas) como cama.",
     "Coloque o peixe por cima, cubra com papel-alumínio e asse por 20 minutos.",
     "Retire o papel e asse mais 10 a 15 minutos, até dourar e a carne ficar opaca e soltar em lascas (peixe de 1 kg não precisa de mais de 35 minutos).",
     "Sirva com a farinha d'água ao lado e arroz branco."
    ],
-   "history": "Pescada amarela assado maranhense com farinha d'água tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Pescada amarela assado maranhense com farinha d'água tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "peixe-pedra-assado-maranhense-com-farinha-d-agua",
@@ -24286,7 +24288,7 @@ window.CADERNO_CONTENT = {
     "Retire o papel e asse mais 10 a 15 minutos, até dourar e a carne ficar opaca e soltar em lascas (peixe de 1 kg não precisa de mais de 35 minutos).",
     "Sirva com a farinha d'água ao lado e arroz branco."
    ],
-   "history": "Peixe-pedra assado maranhense com farinha d'água tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Peixe-pedra assado maranhense com farinha d'água tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "robalo-assado-maranhense-com-farinha-d-agua",
@@ -24294,7 +24296,7 @@ window.CADERNO_CONTENT = {
    "pt": "Robalo assado maranhense com farinha d'água",
    "cat": "Salgados",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "6 porções",
@@ -24317,7 +24319,7 @@ window.CADERNO_CONTENT = {
     "Retire o papel e asse mais 10 a 15 minutos, até dourar e a carne ficar opaca e soltar em lascas (peixe de 1 kg não precisa de mais de 35 minutos).",
     "Sirva com a farinha d'água ao lado e arroz branco."
    ],
-   "history": "Robalo assado maranhense com farinha d'água tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Robalo assado maranhense com farinha d'água tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "corvina-assado-maranhense-com-farinha-d-agua",
@@ -24325,7 +24327,7 @@ window.CADERNO_CONTENT = {
    "pt": "Corvina assada maranhense com farinha d'água",
    "cat": "Salgados",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "6 porções",
@@ -24348,7 +24350,7 @@ window.CADERNO_CONTENT = {
     "Retire o papel e asse mais 10 a 15 minutos, até dourar e a carne ficar opaca e soltar em lascas (peixe de 1 kg não precisa de mais de 35 minutos).",
     "Sirva com a farinha d'água ao lado e arroz branco."
    ],
-   "history": "Corvina assado maranhense com farinha d'água tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Corvina assado maranhense com farinha d'água tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "tainha-assado-maranhense-com-farinha-d-agua",
@@ -24356,7 +24358,7 @@ window.CADERNO_CONTENT = {
    "pt": "Tainha assada maranhense com farinha d'água",
    "cat": "Salgados",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "6 porções",
@@ -24379,7 +24381,7 @@ window.CADERNO_CONTENT = {
     "Retire o papel e asse mais 10 a 15 minutos, até dourar e a carne ficar opaca e soltar em lascas (peixe de 1 kg não precisa de mais de 35 minutos).",
     "Sirva com a farinha d'água ao lado e arroz branco."
    ],
-   "history": "Tainha assado maranhense com farinha d'água tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Tainha assado maranhense com farinha d'água tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "bagre-assado-maranhense-com-farinha-d-agua",
@@ -24387,7 +24389,7 @@ window.CADERNO_CONTENT = {
    "pt": "Bagre assado maranhense com farinha d'água",
    "cat": "Salgados",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "6 porções",
@@ -24410,7 +24412,7 @@ window.CADERNO_CONTENT = {
     "Retire o papel e asse mais 10 a 15 minutos, até dourar e a carne ficar opaca e soltar em lascas (peixe de 1 kg não precisa de mais de 35 minutos).",
     "Sirva com a farinha d'água ao lado e arroz branco."
    ],
-   "history": "Bagre assado maranhense com farinha d'água tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Bagre assado maranhense com farinha d'água tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "pescadinha-assado-maranhense-com-farinha-d-agua",
@@ -24418,7 +24420,7 @@ window.CADERNO_CONTENT = {
    "pt": "Pescadinha assada maranhense com farinha d'água",
    "cat": "Salgados",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "6 porções",
@@ -24441,7 +24443,7 @@ window.CADERNO_CONTENT = {
     "Retire o papel e asse mais 10 a 15 minutos, até dourar e a carne ficar opaca e soltar em lascas (peixe de 1 kg não precisa de mais de 35 minutos).",
     "Sirva com a farinha d'água ao lado e arroz branco."
    ],
-   "history": "Pescadinha assado maranhense com farinha d'água tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Pescadinha assado maranhense com farinha d'água tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "camurim-assado-maranhense-com-farinha-d-agua",
@@ -24449,7 +24451,7 @@ window.CADERNO_CONTENT = {
    "pt": "Camurim assado maranhense com farinha d'água",
    "cat": "Salgados",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "35 min de cozimento",
    "servings": "6 porções",
@@ -24472,7 +24474,7 @@ window.CADERNO_CONTENT = {
     "Retire o papel e asse mais 10 a 15 minutos, até dourar e a carne ficar opaca e soltar em lascas (peixe de 1 kg não precisa de mais de 35 minutos).",
     "Sirva com a farinha d'água ao lado e arroz branco."
    ],
-   "history": "Camurim assado maranhense com farinha d'água tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Camurim assado maranhense com farinha d'água tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "caldeirada-maranhense-de-pescada-amarela",
@@ -24501,13 +24503,13 @@ window.CADERNO_CONTENT = {
     "1 xícara de farinha d'água para acompanhar"
    ],
    "steps": [
-    "Tempere o pescada amarela com limão, alho, sal e pimenta e deixe marinar por 15 minutos.",
+    "Tempere a pescada amarela com limão, alho, sal e pimenta e deixe marinar por 15 minutos.",
     "Numa panela larga, faça camadas de cebola, tomate e pimentão, coloque as postas e repita as camadas.",
     "Regue com o azeite e o leite de coco e a água quente, tampe e cozinhe em fogo médio por 12 a 15 minutos, sem mexer muito.",
     "Junte as batatas cozidas e os ovos cozidos cortados ao meio e cozinhe mais 3 minutos só para aquecer.",
     "Acerte o sal, finalize com coentro e cheiro-verde e sirva com arroz branco, pirão feito com o caldo e farinha d'água."
    ],
-   "history": "Caldeirada maranhense de pescada amarela tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Caldeirada maranhense de pescada amarela tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "caldeirada-maranhense-de-peixe-pedra",
@@ -24542,7 +24544,7 @@ window.CADERNO_CONTENT = {
     "Junte as batatas cozidas e os ovos cozidos cortados ao meio e cozinhe mais 3 minutos só para aquecer.",
     "Acerte o sal, finalize com coentro e cheiro-verde e sirva com arroz branco, pirão feito com o caldo e farinha d'água."
    ],
-   "history": "Caldeirada maranhense de peixe-pedra tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Caldeirada maranhense de peixe-pedra tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "caldeirada-maranhense-de-robalo",
@@ -24577,7 +24579,7 @@ window.CADERNO_CONTENT = {
     "Junte as batatas cozidas e os ovos cozidos cortados ao meio e cozinhe mais 3 minutos só para aquecer.",
     "Acerte o sal, finalize com coentro e cheiro-verde e sirva com arroz branco, pirão feito com o caldo e farinha d'água."
    ],
-   "history": "Caldeirada maranhense de robalo tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Caldeirada maranhense de robalo tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "caldeirada-maranhense-de-corvina",
@@ -24612,7 +24614,7 @@ window.CADERNO_CONTENT = {
     "Junte as batatas cozidas e os ovos cozidos cortados ao meio e cozinhe mais 3 minutos só para aquecer.",
     "Acerte o sal, finalize com coentro e cheiro-verde e sirva com arroz branco, pirão feito com o caldo e farinha d'água."
    ],
-   "history": "Caldeirada maranhense de corvina tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Caldeirada maranhense de corvina tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "caldeirada-maranhense-de-tainha",
@@ -24647,7 +24649,7 @@ window.CADERNO_CONTENT = {
     "Junte as batatas cozidas e os ovos cozidos cortados ao meio e cozinhe mais 3 minutos só para aquecer.",
     "Acerte o sal, finalize com coentro e cheiro-verde e sirva com arroz branco, pirão feito com o caldo e farinha d'água."
    ],
-   "history": "Caldeirada maranhense de tainha tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Caldeirada maranhense de tainha tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "caldeirada-maranhense-de-bagre",
@@ -24682,7 +24684,7 @@ window.CADERNO_CONTENT = {
     "Junte as batatas cozidas e os ovos cozidos cortados ao meio e cozinhe mais 3 minutos só para aquecer.",
     "Acerte o sal, finalize com coentro e cheiro-verde e sirva com arroz branco, pirão feito com o caldo e farinha d'água."
    ],
-   "history": "Caldeirada maranhense de bagre tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Caldeirada maranhense de bagre tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "caldeirada-maranhense-de-pescadinha",
@@ -24717,7 +24719,7 @@ window.CADERNO_CONTENT = {
     "Junte as batatas cozidas e os ovos cozidos cortados ao meio e cozinhe mais 3 minutos só para aquecer.",
     "Acerte o sal, finalize com coentro e cheiro-verde e sirva com arroz branco, pirão feito com o caldo e farinha d'água."
    ],
-   "history": "Caldeirada maranhense de pescadinha tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Caldeirada maranhense de pescadinha tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "caldeirada-maranhense-de-camurim",
@@ -24752,7 +24754,7 @@ window.CADERNO_CONTENT = {
     "Junte as batatas cozidas e os ovos cozidos cortados ao meio e cozinhe mais 3 minutos só para aquecer.",
     "Acerte o sal, finalize com coentro e cheiro-verde e sirva com arroz branco, pirão feito com o caldo e farinha d'água."
    ],
-   "history": "Caldeirada maranhense de camurim tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Caldeirada maranhense de camurim tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "arroz-de-cuxa",
@@ -24784,7 +24786,7 @@ window.CADERNO_CONTENT = {
     "Refogue cebola e alho no óleo, junte o camarão picado, depois a vinagreira, e cozinhe 5 minutos; junte a farofa de gergelim aos poucos até virar uma pasta verde e úmida (o cuxá).",
     "Misture o cuxá ao arroz quente, junte os camarões inteiros reservados, acerte o sal e finalize com cheiro-verde."
    ],
-   "history": "Arroz de cuxá tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Arroz de cuxá tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "cuxa-maranhense",
@@ -24815,7 +24817,7 @@ window.CADERNO_CONTENT = {
     "Junte a vinagreira e cozinhe 5 minutos; vá juntando a farofa de gergelim aos poucos, mexendo, até formar uma pasta verde, grossa e úmida.",
     "Acerte o sal, finalize com cheiro-verde e sirva com arroz branco e peixe frito."
    ],
-   "history": "Cuxá maranhense tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Cuxá maranhense tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "torta-de-camarao-maranhense",
@@ -24847,7 +24849,7 @@ window.CADERNO_CONTENT = {
     "Asse em forno preaquecido a 180 °C por 30 a 40 minutos, até dourar e firmar.",
     "Espere 10 minutos, desenforme e sirva morna."
    ],
-   "history": "Torta de camarão maranhense tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Torta de camarão maranhense tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "arroz-de-marisco-maranhense",
@@ -24876,7 +24878,7 @@ window.CADERNO_CONTENT = {
     "Desligue, misture o ingrediente principal já preparado por cima do arroz, tampe e deixe descansar 10 minutos no vapor (assim não fica borrachudo).",
     "Retire o louro, solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz de marisco maranhense tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Arroz de marisco maranhense tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "arroz-de-sururu",
@@ -24905,7 +24907,7 @@ window.CADERNO_CONTENT = {
     "Desligue, misture o ingrediente principal já preparado por cima do arroz, tampe e deixe descansar 10 minutos no vapor (assim não fica borrachudo).",
     "Retire o louro, solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz de sururu tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Arroz de sururu tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "vatapa-maranhense",
@@ -24913,7 +24915,7 @@ window.CADERNO_CONTENT = {
    "pt": "Vatapá maranhense",
    "cat": "Salgados",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "30 min de cozimento",
    "servings": "6 porções",
@@ -24940,7 +24942,7 @@ window.CADERNO_CONTENT = {
     "Junte o leite de coco, o dendê e os camarões reservados; cozinhe mais 5 minutos e acerte o sal.",
     "Finalize com cheiro-verde e sirva com arroz branco."
    ],
-   "history": "Vatapá maranhense tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Vatapá maranhense tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "caruru-maranhense",
@@ -24948,7 +24950,7 @@ window.CADERNO_CONTENT = {
    "pt": "Caruru maranhense",
    "cat": "Salgados",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "20 min de preparo",
    "cook": "40 min de cozimento",
    "servings": "6 porções",
@@ -24971,7 +24973,7 @@ window.CADERNO_CONTENT = {
     "Dissolva a farinha em um pouco de água fria e junte aos poucos, mexendo, até encorpar como um pirão mole.",
     "Cozinhe mais 5 minutos, acerte o sal, finalize com cheiro-verde e sirva com arroz branco."
    ],
-   "history": "Caruru maranhense tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Caruru maranhense tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "moqueca-maranhense-de-peixe",
@@ -25003,7 +25005,7 @@ window.CADERNO_CONTENT = {
     "Regue com o leite de coco, a água quente e o dendê, tampe e cozinhe em fogo médio por 12 a 15 minutos, sem mexer muito.",
     "Acerte o sal, finalize com coentro e cheiro-verde e sirva com arroz branco e farinha d'água."
    ],
-   "history": "Moqueca maranhense de peixe tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Moqueca maranhense de peixe tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "casquinha-de-caranguejo-maranhense",
@@ -25036,7 +25038,7 @@ window.CADERNO_CONTENT = {
     "Acerte o sal, misture o cheiro-verde e distribua em casquinhas ou potinhos que vão ao forno.",
     "Cubra com a farinha de rosca misturada ao parmesão e leve ao forno a 200 °C por 10 a 15 minutos, até gratinar. Sirva quente."
    ],
-   "history": "Casquinha de caranguejo maranhense tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Casquinha de caranguejo maranhense tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "caranguejo-toc-toc",
@@ -25065,7 +25067,7 @@ window.CADERNO_CONTENT = {
     "Escorra e sirva quente, inteiro, para quebrar a casca na mesa com martelinho (daí o 'toc-toc').",
     "Acompanhe com farinha d'água e vinagrete."
    ],
-   "history": "Caranguejo toc-toc tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Caranguejo toc-toc tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "galinha-caipira-maranhense",
@@ -25095,7 +25097,7 @@ window.CADERNO_CONTENT = {
     "Junte a água quente, tampe e cozinhe em fogo baixo por 60 a 80 minutos, pingando água se secar, até a carne ficar macia e o molho encorpar.",
     "Acerte o sal, finalize com cheiro-verde e sirva com arroz branco e farinha d'água."
    ],
-   "history": "Galinha caipira maranhense tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Galinha caipira maranhense tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "capote-maranhense",
@@ -25126,7 +25128,7 @@ window.CADERNO_CONTENT = {
     "Junte a água quente, tampe e cozinhe em fogo baixo por 80 a 90 minutos, pingando água se secar, até ficar macio (ou 40 minutos na pressão).",
     "Acerte o sal, finalize com cheiro-verde e sirva com arroz branco e farinha d'água."
    ],
-   "history": "Capote maranhense tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Capote maranhense tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "sarrabulho-maranhense",
@@ -25134,7 +25136,7 @@ window.CADERNO_CONTENT = {
    "pt": "Sarrabulho maranhense",
    "cat": "Salgados",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "30 min de preparo",
    "cook": "1 h 30 min de cozimento",
    "servings": "6 porções",
@@ -25161,7 +25163,7 @@ window.CADERNO_CONTENT = {
     "Junte o sangue coalhado em cubos e cozinhe mais 20 a 30 minutos, sem mexer muito para não desmanchar.",
     "Acerte o sal, finalize com cheiro-verde e sirva com arroz branco e farinha d'água."
    ],
-   "history": "Sarrabulho maranhense tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Sarrabulho maranhense tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "panelada-maranhense",
@@ -25169,7 +25171,7 @@ window.CADERNO_CONTENT = {
    "pt": "Panelada maranhense",
    "cat": "Salgados",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "40 min de preparo",
    "cook": "2 h de cozimento",
    "servings": "6 porções",
@@ -25195,7 +25197,7 @@ window.CADERNO_CONTENT = {
     "Junte tudo com o caldo do mocotó e apure em fogo baixo por 15 minutos, até o caldo encorpar.",
     "Acerte o sal, finalize com cheiro-verde e sirva com arroz branco e farinha d'água."
    ],
-   "history": "Panelada maranhense tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Panelada maranhense tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "buchada-maranhense",
@@ -25203,7 +25205,7 @@ window.CADERNO_CONTENT = {
    "pt": "Buchada maranhense",
    "cat": "Salgados",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "45 min de preparo",
    "cook": "1 h 15 min de cozimento",
    "servings": "6 porções",
@@ -25228,7 +25230,7 @@ window.CADERNO_CONTENT = {
     "Coloque a buchada na panela de pressão, cubra com água temperada com sal e cozinhe por 50 a 60 minutos após pegar pressão, até ficar macia.",
     "Retire a linha, fatie e sirva com o caldo, arroz branco e farinha d'água."
    ],
-   "history": "Buchada maranhense tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Buchada maranhense tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "mocoto-maranhense",
@@ -25236,7 +25238,7 @@ window.CADERNO_CONTENT = {
    "pt": "Mocotó maranhense",
    "cat": "Salgados",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍽️",
    "time": "25 min de preparo",
    "cook": "1 h 20 min de cozimento",
    "servings": "4 porções",
@@ -25260,7 +25262,7 @@ window.CADERNO_CONTENT = {
     "Junte as batatas e cozinhe sem pressão por 15 minutos, até amaciar.",
     "Acerte o sal, finalize com cheiro-verde e sirva quente, com arroz branco e farinha d'água."
    ],
-   "history": "Mocotó maranhense tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Mocotó maranhense tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "baiao-de-dois-maranhense",
@@ -25313,7 +25315,7 @@ window.CADERNO_CONTENT = {
     "Coloque na cuscuzeira sem apertar e cozinhe no vapor por 10 a 12 minutos, até perfumar e firmar.",
     "Desenforme, passe manteiga por cima ainda quente e sirva com queijo derretendo, se quiser."
    ],
-   "history": "Cuscuz de arroz maranhense tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Cuscuz de arroz maranhense tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "cuscuz-de-milho-maranhense",
@@ -25337,7 +25339,7 @@ window.CADERNO_CONTENT = {
     "Coloque na cuscuzeira sem apertar e cozinhe no vapor por 10 a 12 minutos, até perfumar e firmar.",
     "Desenforme, passe manteiga por cima ainda quente e sirva com queijo derretendo, se quiser."
    ],
-   "history": "Cuscuz de milho maranhense tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Cuscuz de milho maranhense tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "mingau-de-milho-maranhense",
@@ -25364,7 +25366,7 @@ window.CADERNO_CONTENT = {
     "Cozinhe por 15 a 20 minutos após ferver, até engrossar como um mingau cremoso.",
     "Retire a canela, passe para tigelas, polvilhe canela em pó e sirva morno ou gelado."
    ],
-   "history": "Mingau de milho maranhense tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Mingau de milho maranhense tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "mingau-de-tapioca-maranhense",
@@ -25391,7 +25393,7 @@ window.CADERNO_CONTENT = {
     "Cozinhe por 10 a 15 minutos, até os grãos ficarem macios e transparentes e o mingau cremoso.",
     "Retire a canela, passe para tigelas, polvilhe canela em pó e sirva morno ou gelado."
    ],
-   "history": "Mingau de tapioca maranhense tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Mingau de tapioca maranhense tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "bolo-de-tapioca-maranhense",
@@ -25420,7 +25422,7 @@ window.CADERNO_CONTENT = {
     "Despeje numa forma de furo central untada com óleo, alise, cubra com o restante do coco e leve à geladeira por pelo menos 4 horas.",
     "Desenforme e sirva bem gelado."
    ],
-   "history": "Bolo de tapioca maranhense tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Bolo de tapioca maranhense tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "bolo-de-macaxeira-maranhense",
@@ -25448,7 +25450,7 @@ window.CADERNO_CONTENT = {
     "Asse por 50 a 60 minutos, até dourar bem por cima e firmar; o palito pode sair úmido, pois o miolo é cremoso.",
     "Espere amornar para desenformar e sirva."
    ],
-   "history": "Bolo de macaxeira maranhense tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Bolo de macaxeira maranhense tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "beiju-maranhense-com-coco",
@@ -25474,7 +25476,7 @@ window.CADERNO_CONTENT = {
     "Quando as bordas soltarem (cerca de 1 minuto), dobre ao meio e deixe mais 30 segundos.",
     "Sirva na hora, com manteiga por cima se quiser. Repita com o restante."
    ],
-   "history": "Beiju maranhense com coco tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Beiju maranhense com coco tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "jucara-com-farinha-d-agua-e-peixe-frito",
@@ -25501,7 +25503,7 @@ window.CADERNO_CONTENT = {
     "Sirva o peixe frito quente com o juçara puro e gelado numa tigela ao lado, sem adoçar.",
     "Misture a farinha d'água no juçara na hora de comer, do jeito tradicional."
    ],
-   "history": "Juçara com farinha d'água e peixe frito tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Juçara com farinha d'água e peixe frito tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "doce-de-buriti",
@@ -25527,7 +25529,7 @@ window.CADERNO_CONTENT = {
     "Deixe esfriar e guarde em pote de vidro na geladeira.",
     "Sirva de colher, com queijo branco ou coalho."
    ],
-   "history": "Doce de buriti tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Doce de buriti tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "doce-de-bacuri",
@@ -25535,7 +25537,7 @@ window.CADERNO_CONTENT = {
    "pt": "Doce de bacuri",
    "cat": "Doces",
    "origin": "Maranhão",
-   "emoji": "🍎",
+   "emoji": "🍰",
    "time": "15 min de preparo",
    "cook": "30 min de cozimento",
    "servings": "8 porções",
@@ -25553,7 +25555,7 @@ window.CADERNO_CONTENT = {
     "Deixe esfriar e guarde em pote de vidro na geladeira.",
     "Sirva de colher, com queijo branco ou coalho."
    ],
-   "history": "Doce de bacuri tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Doce de bacuri tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "escondidinho-de-camarao-maranhense",
@@ -25585,7 +25587,7 @@ window.CADERNO_CONTENT = {
     "Cubra com o queijo e leve ao forno a 200 °C por 10 a 15 minutos, só até gratinar.",
     "Deixe descansar 5 minutos e sirva com arroz branco e salada."
    ],
-   "history": "Escondidinho de camarão maranhense tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Escondidinho de camarão maranhense tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "coxinha-de-camarao-maranhense",
@@ -25617,7 +25619,7 @@ window.CADERNO_CONTENT = {
     "Passe no ovo batido e depois na farinha de rosca.",
     "Frite em óleo quente (180 °C), poucas por vez, até dourar; escorra em papel-toalha e sirva quente."
    ],
-   "history": "Coxinha de camarão maranhense tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Coxinha de camarão maranhense tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "pastel-de-camarao-maranhense",
@@ -25645,7 +25647,7 @@ window.CADERNO_CONTENT = {
     "Frite em óleo quente (180 °C) até dourar dos dois lados e escorra em papel-toalha.",
     "Sirva quente."
    ],
-   "history": "Pastel de camarão maranhense tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Pastel de camarão maranhense tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "arroz-maranhense-de-camarao-seco-e-vinagreira",
@@ -25674,7 +25676,7 @@ window.CADERNO_CONTENT = {
     "Desligue, misture a vinagreira picada, tampe e deixe descansar 10 minutos no vapor.",
     "Solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz maranhense de camarão seco e vinagreira tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Arroz maranhense de camarão seco e vinagreira tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "arroz-maranhense-de-caranguejo",
@@ -25703,7 +25705,7 @@ window.CADERNO_CONTENT = {
     "Desligue, misture o ingrediente principal já preparado por cima do arroz, tampe e deixe descansar 10 minutos no vapor (assim não fica borrachudo).",
     "Retire o louro, solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz maranhense de caranguejo tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Arroz maranhense de caranguejo tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "arroz-maranhense-de-siri",
@@ -25732,7 +25734,7 @@ window.CADERNO_CONTENT = {
     "Desligue, misture o ingrediente principal já preparado por cima do arroz, tampe e deixe descansar 10 minutos no vapor (assim não fica borrachudo).",
     "Retire o louro, solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz maranhense de siri tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Arroz maranhense de siri tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "arroz-maranhense-de-peixe-desfiado",
@@ -25761,7 +25763,7 @@ window.CADERNO_CONTENT = {
     "Desligue, misture o ingrediente principal já preparado por cima do arroz, tampe e deixe descansar 10 minutos no vapor (assim não fica borrachudo).",
     "Retire o louro, solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz maranhense de peixe desfiado tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Arroz maranhense de peixe desfiado tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "arroz-maranhense-de-galinha-caipira",
@@ -25790,7 +25792,7 @@ window.CADERNO_CONTENT = {
     "Desligue e deixe descansar tampado por 10 minutos para o arroz terminar no vapor.",
     "Retire o louro, solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz maranhense de galinha caipira tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Arroz maranhense de galinha caipira tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "arroz-maranhense-de-capote",
@@ -25819,7 +25821,7 @@ window.CADERNO_CONTENT = {
     "Desligue e deixe descansar tampado por 10 minutos para o arroz terminar no vapor.",
     "Retire o louro, solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz maranhense de capote tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Arroz maranhense de capote tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "arroz-maranhense-de-charque-e-abobora",
@@ -25848,7 +25850,7 @@ window.CADERNO_CONTENT = {
     "Desligue e deixe descansar tampado por 10 minutos para o arroz terminar no vapor.",
     "Retire o louro, solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz maranhense de charque e abóbora tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Arroz maranhense de charque e abóbora tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "arroz-maranhense-de-marisco-e-camarao",
@@ -25877,7 +25879,7 @@ window.CADERNO_CONTENT = {
     "Desligue, misture o ingrediente principal já preparado por cima do arroz, tampe e deixe descansar 10 minutos no vapor (assim não fica borrachudo).",
     "Retire o louro, solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz maranhense de marisco e camarão tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Arroz maranhense de marisco e camarão tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "arroz-maranhense-de-sururu-e-camarao-seco",
@@ -25907,7 +25909,7 @@ window.CADERNO_CONTENT = {
     "Desligue, misture o sururu reservado por cima do arroz, tampe e deixe descansar 10 minutos no vapor.",
     "Retire o louro, solte com um garfo, finalize com cheiro-verde e sirva."
    ],
-   "history": "Arroz maranhense de sururu e camarão seco tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Arroz maranhense de sururu e camarão seco tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "arroz-maranhense-de-cuxa-com-peixe-frito",
@@ -25936,7 +25938,7 @@ window.CADERNO_CONTENT = {
     "Misture o cuxá pronto ao arroz quente até ficar esverdeado.",
     "Sirva o arroz de cuxá com o peixe frito por cima e cheiro-verde."
    ],
-   "history": "Arroz maranhense de cuxá com peixe frito tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Arroz maranhense de cuxá com peixe frito tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "tapioca-maranhense-de-queijo-coalho",
@@ -25960,7 +25962,7 @@ window.CADERNO_CONTENT = {
     "Quando as bordas soltarem (cerca de 1 minuto), espalhe o recheio numa metade, dobre ao meio e deixe mais 30 segundos de cada lado.",
     "Sirva na hora. Repita com o restante da goma e do recheio."
    ],
-   "history": "Tapioca maranhense de queijo coalho tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Tapioca maranhense de queijo coalho tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   },
   {
    "id": "tapioca-maranhense-de-camarao-seco-e-coco",
@@ -25987,7 +25989,7 @@ window.CADERNO_CONTENT = {
     "Quando as bordas soltarem (cerca de 1 minuto), espalhe o recheio numa metade, dobre ao meio e deixe mais 30 segundos de cada lado.",
     "Sirva na hora. Repita com o restante da goma e do recheio."
    ],
-   "history": "Tapioca maranhense de camarão seco e coco tem origem em Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
+   "history": "Tapioca maranhense de camarão seco e coco tem origem no Maranhão. É sabor de festa e de casa de vó maranhense, onde a farinha d'água e os frutos da terra mandam na mesa."
   }
  ],
  "techniques": [

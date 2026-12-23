@@ -712,3 +712,6 @@ body.dark .font-card span{color:#b8a78d}
 body.dark .muted{color:#b8a78d}
 body.dark .back-recipe-btn{color:#e8dcc4;border-color:rgba(200,162,74,.5)}
 body.dark .menus-head .visual-btn{background:rgba(44,35,24,.6);color:rgba(232,220,196,.75);border-color:rgba(200,162,74,.3)}
+
+#confirm-root .modal-back{z-index:80}
+.tech-card.behind{pointer-events:none}

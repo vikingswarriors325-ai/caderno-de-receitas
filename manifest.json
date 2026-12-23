@@ -1,1 +1,26 @@
-{"background_color": "#184028", "description": "O Caderno de Receitas de Luan Victor Silva Lima: receitas, menus, técnicas, lista de compras, conquistas e memórias.", "display": "standalone", "icons": [{"purpose": "any maskable", "sizes": "192x192", "src": "./icon-192.png", "type": "image/png"}, {"purpose": "any maskable", "sizes": "512x512", "src": "./icon-512.png", "type": "image/png"}], "lang": "pt-BR", "name": "Caderno de Receitas", "orientation": "portrait", "scope": "./", "short_name": "Caderno", "start_url": "./index.html", "theme_color": "#146c38"}
+{
+ "background_color": "#146c38",
+ "description": "O Caderno de Receitas de Luan Victor Silva Lima: receitas, menus, técnicas, lista de compras, conquistas e memórias.",
+ "display": "standalone",
+ "icons": [
+  {
+   "purpose": "any maskable",
+   "sizes": "192x192",
+   "src": "./icon-192.png",
+   "type": "image/png"
+  },
+  {
+   "purpose": "any maskable",
+   "sizes": "512x512",
+   "src": "./icon-512.png",
+   "type": "image/png"
+  }
+ ],
+ "lang": "pt-BR",
+ "name": "Caderno de Receitas",
+ "orientation": "portrait",
+ "scope": "./",
+ "short_name": "Caderno",
+ "start_url": "./index.html",
+ "theme_color": "#146c38"
+}
