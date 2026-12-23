@@ -14,10 +14,10 @@ const uid = ()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),2600)}
 
 const FONTS=[
- ["classica","Clássica","'Playfair Display',Georgia,serif"],["elegante","Elegante","'Cormorant Garamond',Georgia,serif"],
+ ["classica","Clássica do caderno","'Playfair Display',Georgia,serif"],["elegante","Elegante","'Cormorant Garamond',Georgia,serif"],
  ["livro","Livro antigo","'EB Garamond',Georgia,serif"],["serifa","Serifa suave","Lora,Georgia,serif"],
  ["merri","Merriweather","Merriweather,Georgia,serif"],["baskerville","Baskerville","'Libre Baskerville',Georgia,serif"],
- ["moderna","Moderna","Poppins,system-ui,sans-serif"],["montserrat","Montserrat","Montserrat,system-ui,sans-serif"],
+ ["moderna","Moderna e limpa","Poppins,system-ui,sans-serif"],["montserrat","Montserrat","Montserrat,system-ui,sans-serif"],
  ["redonda","Redondinha","Nunito,system-ui,sans-serif"],["quicksand","Quicksand","Quicksand,system-ui,sans-serif"],
  ["comfortaa","Comfortaa","Comfortaa,system-ui,sans-serif"],["sistema","Do celular","system-ui,sans-serif"],
  ["doce","Doce e charmosa","'Dancing Script',cursive"],["vibes","Caligrafia fina","'Great Vibes',cursive"],
@@ -412,8 +412,9 @@ function profileHTML(){
   </div>
  </section>`;
 }
-function pageHead(title){
- return `<div class="page-head"><h1>${esc(title)}</h1><button class="dots-btn" data-action="open-menu" aria-label="Opções do aplicativo">⋮</button></div>`;
+const HEAD_ICONS={"Receitas":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\"><path d=\"M12 6c-2-1.6-4.5-2-8-2v14c3.5 0 6 .4 8 2 2-1.6 4.5-2 8-2V4c-3.5 0-6 .4-8 2z\"/><path d=\"M12 6v14\"/></svg>","Menus":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\"><path d=\"M7 3v7M4.5 3v4a2.5 2.5 0 0 0 5 0V3M7 10v11\"/><path d=\"M17 3c-1.8 1.5-2.5 4-2.5 6.5 0 2 .8 3 2.5 3V21M17 3v18\"/></svg>","Técnicas":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linejoin=\"round\"><path d=\"m12 4 9 4.5-9 4.5-9-4.5z\"/><path d=\"m3.5 12.5 8.5 4.2 8.5-4.2\"/><path d=\"m3.5 16.5 8.5 4.2 8.5-4.2\"/></svg>","Lista":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\"><path d=\"M5 10h14l-1.4 9a2 2 0 0 1-2 1.7H8.4a2 2 0 0 1-2-1.7z\"/><path d=\"M8.5 10 12 4l3.5 6\"/><path d=\"M9.5 14v3M14.5 14v3\"/></svg>","Favoritos":"<svg viewBox=\"0 0 24 24\" fill=\"#c62828\" stroke=\"#c62828\" stroke-width=\"1.6\" stroke-linejoin=\"round\"><path d=\"M12 20.5S4 15.5 4 9.8A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 8 2.8c0 5.7-8 10.7-8 10.7z\"/></svg>"};
+function pageHead(title,sub){
+ return `<div class="page-head"><span class="head-ic">${HEAD_ICONS[title]||""}</span><div class="head-txt"><h1>${esc(title)}</h1>${sub?`<p class="head-sub">${sub}</p>`:""}</div></div>`;
 }
 /* ---------- receita do dia ---------- */
 function ensureDaily(){
@@ -452,24 +453,23 @@ function dailyCardHTML(r,opts={}){
    <span class="cat-tag">${esc(r.cat||"Receita")}</span>
    <h3>${esc(r.name)}</h3>
    ${r.pt&&norm(r.pt)!==norm(r.name)?`<div class="muted"><i>Em português: ${esc(r.pt)}</i></div>`:""}
-   <div class="meta-line"><span>⏱️ Preparo: ${esc(r.time||"—")}</span><span>🍳 ${esc(r.cook||"")}</span><span>👥 ${esc(r.servings||"")}</span>${r.origin?`<span>🌍 ${esc(r.origin)}</span>`:""}</div>
+   <div class="meta-line"><span>◷ Preparo ${esc(String(r.time||"—").replace(/\s*de preparo$/i,""))}</span>${r.cook?`<span>◷ ${esc(r.cook)}</span>`:""}<span>👥 ${esc(r.servings||"")}</span></div>
    <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
     <button type="button" class="btn ${react.loved?"":"soft"} small" data-action="daily-love" data-id="${esc(r.id)}">${react.loved?"❤️ Amei":"🤍 Amei"}</button>
     ${starsHTML(react.stars,"daily-star",r.id)}
    </div>
-   <details style="margin-top:12px"><summary style="font-weight:800;cursor:pointer">📖 História e origem</summary><div class="history-box">${esc(r.history||"")}</div></details>
-   <details style="margin-top:10px"><summary style="font-weight:800;cursor:pointer">🧾 Ingredientes e preparo</summary>
-    <h4>Ingredientes</h4><ul>${(r.ingredients||[]).map(i=>`<li>${glossaryHTML(i)}</li>`).join("")}</ul>
-    <h4>Modo de preparo</h4><ol>${(r.steps||[]).map(s=>`<li>${esc(s)}</li>`).join("")}</ol>
-   </details>
-   <div class="btn-row">
-    <button type="button" class="btn small" data-action="daily-save" data-id="${esc(r.id)}">${saved?"✓ No seu caderno":"Salvar no caderno"}</button>
-    <button type="button" class="btn soft small" data-action="daily-share" data-id="${esc(r.id)}">Enviar no WhatsApp</button>
-    <button type="button" class="btn soft small" data-action="daily-print" data-id="${esc(r.id)}">🖨️ Imprimir</button>
-    <button type="button" class="icon-circle" data-action="daily-basket" data-id="${esc(r.id)}" aria-label="Criar lista de compras">🧺</button>
-    <button type="button" class="btn soft small" data-action="memory-keep" data-kind="daily" data-id="${esc(r.id)}">Guardar em Memória</button>
-    ${opts.dismiss?`<button type="button" class="btn soft small" data-action="daily-dismiss" data-id="${esc(r.id)}">Não salvar</button>`:""}
+   <details class="history-details"><summary>▤ História e origem <span class="hist-arrow">›</span></summary><div class="history-box">${esc(r.history||"")}</div></details>
+   <div class="daily-actions">
+    <button type="button" class="btn soft" data-action="daily-view" data-id="${esc(r.id)}">▤ Ver receita</button>
+    <button type="button" class="btn" data-action="daily-save" data-id="${esc(r.id)}">🔖 ${saved?"No seu caderno":"Salvar no caderno"}</button>
    </div>
+   <button type="button" class="btn whatsapp-btn" data-action="daily-share" data-id="${esc(r.id)}">✆ Enviar no WhatsApp</button>
+   <div class="daily-actions">
+    <button type="button" class="btn soft" data-action="daily-basket" data-id="${esc(r.id)}">🧺 Lista</button>
+    <button type="button" class="btn soft" data-action="daily-print" data-id="${esc(r.id)}">🖨️ Imprimir receita</button>
+   </div>
+   <button type="button" class="btn soft memory-btn" data-action="memory-keep" data-kind="daily" data-id="${esc(r.id)}">▣ Guardar em Memória</button>
+   ${opts.dismiss?`<button type="button" class="btn soft memory-btn" data-action="daily-dismiss" data-id="${esc(r.id)}">Não salvar</button>`:""}
   </div>
   ${opts.outra?`<button type="button" class="outra-btn" data-action="daily-outra">Outra</button>`:""}
  </article>`;
@@ -505,12 +505,12 @@ function homeHTML(){
   <button type="button" class="liked-btn" data-action="open-liked" aria-label="Receitas curtidas"><span class="liked-heart">❤️</span><span class="count">${lovedCount}</span></button>
  </div>
  ${dailyCardHTML(daily,{outra:true,dismiss:true})}
- ${celeb&&celebList.length?`<h2 class="section-title">${celeb.emoji||"🎉"} Receitas de ${esc(celeb.name)}</h2>
- <p class="section-sub">${celeb.days===0?"É hoje!":celeb.days===1?"Falta 1 dia":"Faltam "+celeb.days+" dias"} · deslize ou use as setas</p>
+ ${celeb&&celebList.length?`<h2 class="section-title">🎄 Receitas de ${esc(celeb.name)}</h2>
+ <p class="section-sub">Deslize o card para ver outra receita da data.</p>
  <div id="celeb-swipe">${dailyCardHTML(celebList[ci])}</div>
- <div class="swipe-row"><button type="button" class="icon-circle" data-action="celeb-prev" aria-label="Anterior">‹</button><span class="muted small">${ci+1} de ${celebList.length}</span><button type="button" class="icon-circle" data-action="celeb-next" aria-label="Próxima">›</button></div>
- <div class="dots-ind">${celebList.map((_,i)=>`<span class="${i===ci?"on":""}"></span>`).join("")}</div>`:""}
- <h2 class="section-title">❤️ Minha favorita</h2>
+ <div class="swipe-row"><button type="button" class="swipe-arrow" data-action="celeb-prev" aria-label="Anterior">‹</button><span class="swipe-pos">${ci+1} de ${celebList.length} · ${esc(celebList[ci].name)}</span><button type="button" class="swipe-arrow" data-action="celeb-next" aria-label="Próxima">›</button></div>`:""}
+ <h2 class="section-title"><span class="heart-red">♥</span> Minha favorita</h2>
+ <p class="section-sub">Uma receita marcada com o coração aparece aqui.</p>
  ${fav?`<article class="card" style="padding:0;overflow:hidden">
    ${recipePhoto(fav)?`<img src="${esc(recipePhoto(fav))}" alt="" style="width:100%;height:240px;object-fit:cover;display:block">`:`<div class="daily-emoji-photo">${dishEmoji(fav.name)}</div>`}
    <div style="padding:15px 17px">
@@ -519,8 +519,9 @@ function homeHTML(){
     <div class="btn-row"><button type="button" class="btn small" data-action="open-recipe" data-page="${fav.page}">Abrir receita</button>
     <button type="button" class="btn soft small" data-action="fav-outra">Outra favorita</button></div>
    </div></article>`
- :`<div class="card empty"><span class="big">🤍</span>Marque uma receita com o coraçãozinho e ela aparece aqui, uma de cada vez.</div>`}
- ${tech?`<h2 class="section-title">🃏 Carta de técnica</h2>
+ :`<div class="card empty fav-empty"><span class="big heart-outline">♡</span><b class="empty-title">Nenhuma favorita ainda.</b><p>Toque no coração de uma receita para marcá-la como favorita — uma delas passa a aparecer aqui no Início, sempre à mão.</p><button type="button" class="btn" data-action="tab" data-tab="receitas">Ver minhas receitas</button></div>`}
+ ${tech?`<div class="section-head-row"><h2 class="section-title">≋ Carta de técnica</h2><span class="section-side">${techs.length} cartas no baralho</span></div>
+ <p class="section-sub">Toque para abrir o baralho nela.</p>
  <article class="card" style="padding:0;overflow:hidden">
   ${realPhotoHTML("tech",tech,"tech-photo",tech.emoji||"🔪","height:150px;font-size:4.6rem")}
   <div class="tech-body"><span class="cat-tag">${esc(tech.cat)}</span><h3>${esc(tech.name)}</h3><p>${esc(tech.what)}</p>
@@ -554,16 +555,14 @@ function recipeCardHTML(r){
   <button type="button" class="heart-btn" data-action="toggle-fav" data-page="${r.page}" aria-label="Favoritar">${r.favorite?"❤️":"🤍"}</button>
   <button type="button" data-action="open-recipe" data-page="${r.page}" style="border:0;background:transparent;padding:0;width:100%;text-align:left">
    ${photoHTML(r)}
-   <div class="body"><div class="num">Receita Nº ${String(r.page).padStart(2,"0")} · ${esc(r.category)}</div>
-   <h3>${esc(r.name)}</h3><div class="meta">⏱️ ${esc(r.prepTime||"")} · 👥 ${esc(r.servings||"")}</div></div>
+   <div class="body"><div class="num">Nº ${String(r.page).padStart(2,"0")} · ${esc(r.category).toUpperCase()}</div>
+   <h3>${esc(r.name)}</h3><div class="meta">◷ ${esc(r.prepTime||"")}${r.cookTime?" + "+esc(r.cookTime):""}<br>👥 ${esc(r.servings||"")}</div></div>
   </button>
-  <button type="button" class="basket-btn" data-action="recipe-basket" data-page="${r.page}" aria-label="Lista de compras">🧺</button>
-  <button type="button" class="trash-btn" data-action="delete-recipe" data-page="${r.page}" aria-label="Apagar receita">🗑️</button>
  </article>`;
 }
 function recipesHTML(){
  const builtins=["Todas","Doces","Salgados","Acompanhamentos","Outros"];
- const cats=[...builtins,...S.categories];
+ const cats=["Todas","Doces","Salgados","Acompanhamentos",...S.categories,"Outros"];
  const q=norm(S.recipeSearch);
  let list=[...S.recipes].sort((a,b)=>a.page-b.page);
  if(S.recipeFilter!=="Todas"){
@@ -573,10 +572,10 @@ function recipesHTML(){
  if(q)list=list.filter(r=>norm(r.name+" "+r.category+" "+(r.ingredients||"")).includes(q)||(norm(q)==="pescado"&&categoryMatches("Pescado",r))||(norm(q)==="peixe"&&categoryMatches("Peixe",r)));
  const counts={};
  cats.forEach(c=>{counts[c]=c==="Todas"?S.recipes.length:builtins.includes(c)?S.recipes.filter(r=>r.category===c).length:S.recipes.filter(r=>categoryMatches(c,r)).length});
- return `${pageHead("Minhas receitas")}
- <div class="searchbar"><span>🔍</span><input id="recipe-search" type="search" placeholder="Buscar nas suas receitas…" value="${esc(S.recipeSearch)}"></div>
- <div class="chips">${cats.map(c=>`<button type="button" class="chip ${S.recipeFilter===c?"active":""}" data-action="recipe-filter" data-cat="${esc(c)}">${esc(c)} · ${counts[c]}</button>`).join("")}
- <button type="button" class="chip" data-action="new-category">＋ Nova categoria</button></div>
+ return `${pageHead("Receitas",`Índice do caderno · ${S.recipes.length} de 200 páginas`)}
+ <div class="searchbar"><span>🔍</span><input id="recipe-search" type="search" placeholder="Buscar por nome ou ingrediente..." value="${esc(S.recipeSearch)}"></div>
+ <div class="chips wrap">${cats.map(c=>`<button type="button" class="chip ${S.recipeFilter===c?"active":""}" data-action="recipe-filter" data-cat="${esc(c)}">${esc(c)} <span class="chip-count">${counts[c]}</span></button>`).join("")}
+ <button type="button" class="chip ghost" data-action="new-category">＋ Nova categoria</button></div>
  ${!builtins.includes(S.recipeFilter)?`<div class="btn-row" style="margin:0 0 12px"><button type="button" class="btn soft small" data-action="rename-category">✏️ Renomear “${esc(S.recipeFilter)}”</button><button type="button" class="btn soft small" data-action="delete-category">🗑️ Apagar categoria</button></div>`:""}
  ${list.length?`<div class="grid">${list.map(recipeCardHTML).join("")}</div>`:`<div class="card empty"><span class="big">📖</span>Nenhuma receita sua aqui ainda.</div>`}
  <button type="button" class="cover-link" data-action="open-cover">Ver a capa do caderno</button>`;
@@ -626,17 +625,34 @@ function menuPaperHTML(m){
   ${m.closing?`<div class="closing">${esc(m.closing)}</div>`:""}
  </article>`;
 }
+function menuCardHTML(m){
+ const theme=MENU_THEMES.find(t=>t[0]===m.bg)||MENU_THEMES[0];
+ const darkBg=["#232323","#0f3d2e","#4a1220","#16294d","#2d3748"].includes(theme[2]);
+ const letter=m.letterColor||(darkBg?"#f7ecd2":"#33402c");
+ const dishes=(m.sections||[]).reduce((n,sec)=>n+lines(sec.items).length,0);
+ const bgImg=m.bgImg?`background-image:linear-gradient(rgba(255,253,244,${1-(m.visibility??100)/160}),rgba(255,253,244,${1-(m.visibility??100)/160})),url('${m.bgImg}');background-size:cover;background-position:center;`:"";
+ return `<button type="button" class="menu-mini" data-action="open-menu-view" data-id="${m.id}" style="background-color:${theme[2]};${bgImg}color:${letter};font-family:${fontFamily(m.font||"classica")}">
+  <span class="leaf" style="top:6px;right:8px">🌿</span><span class="leaf" style="bottom:6px;left:8px;transform:rotate(160deg)">🌿</span>
+  <span class="menu-mini-title">${esc(m.title||"Menu")}</span>
+  ${(m.sections||[]).map(sec=>`<span class="menu-mini-sec">${esc(String(sec.title||"").toUpperCase())}</span>`).join("")}
+  <span class="menu-mini-count">${dishes} pratos</span>
+ </button>`;
+}
+function openMenuView(id){
+ const m=S.menus.find(x=>String(x.id)===String(id));if(!m)return;
+ openModal(`<div class="modal-head"><h2>${esc(m.title||"Menu")}</h2><button class="close-x" data-close aria-label="Fechar">✕</button></div>
+ ${menuPaperHTML(m)}
+ <div class="btn-row" style="justify-content:center">
+  <button type="button" class="btn small" data-action="share-menu" data-id="${m.id}">Enviar no WhatsApp</button>
+  <button type="button" class="btn soft small" data-action="print-menu" data-id="${m.id}">🖨️ Imprimir</button>
+  <button type="button" class="btn soft small" data-action="edit-menu" data-id="${m.id}">✏️ Editar</button>
+  <button type="button" class="btn soft small" data-action="delete-menu" data-id="${m.id}">🗑️ Apagar</button>
+ </div>`);
+}
 function menusHTML(){
- return `${pageHead("Menus dos eventos")}
- <p class="section-sub">Crie o menu do seu evento e compartilhe a imagem do papel.</p>
- <div class="btn-row" style="margin:0 0 16px"><button type="button" class="btn" data-action="new-menu">＋ Novo menu</button></div>
- ${S.menus.length?S.menus.map(m=>`<div style="margin-bottom:22px">${menuPaperHTML(m)}
-  <div class="btn-row" style="justify-content:center">
-   <button type="button" class="btn small" data-action="share-menu" data-id="${m.id}">Enviar no WhatsApp</button>
-   <button type="button" class="btn soft small" data-action="print-menu" data-id="${m.id}">🖨️ Imprimir</button>
-   <button type="button" class="btn soft small" data-action="edit-menu" data-id="${m.id}">✏️ Editar</button>
-   <button type="button" class="btn soft small" data-action="delete-menu" data-id="${m.id}">🗑️ Apagar</button>
-  </div></div>`).join(""):`<div class="card empty"><span class="big">🍽️</span>Nenhum menu ainda. Crie o primeiro para o seu evento.</div>`}`;
+ return `<div class="menus-head"><div>${pageHead("Menus","Menus dos seus eventos, prontos para enviar no WhatsApp")}</div>
+ <button type="button" class="btn" data-action="new-menu">＋ Novo menu</button></div>
+ ${S.menus.length?`<div class="grid menus-grid">${S.menus.map(menuCardHTML).join("")}</div>`:`<div class="card empty"><span class="big">🍽️</span>Nenhum menu ainda. Crie o primeiro para o seu evento.</div>`}`;
 }
 /* ---------- técnicas ---------- */
 function techOrder(){
@@ -654,27 +670,27 @@ function techniquesHTML(){
  const style=S.technique.style||{};
  const bg=TECH_BGS.find(b=>b[0]===style.background)||TECH_BGS[0];
  const border=(TECH_BORDERS.find(b=>b[0]===style.border)||TECH_BORDERS[0])[2];
+ const rated=Object.values(S.technique.ratings||{}).filter(v=>v>0).length;
  const card=t=>t?`<article class="card tech-card ${t===front?"front":"behind"}" ${t===front?'id="tech-front"':""} style="background:${style.bgImg?`url('${style.bgImg}') center/cover`:bg[2]};border:3px solid ${border};font-family:${fontFamily(style.font||"classica")}">
-   ${realPhotoHTML("tech",t,"tech-photo",t.emoji||"🔪")}
-   <div class="tech-body"><span class="cat-tag">${esc(t.cat)}</span><h3>${esc(t.name)}</h3>
-   <p style="line-height:1.6">${esc(t.what)}</p>
-   <h4>Como fazer</h4><ol style="line-height:1.65">${(t.steps||[]).map(s=>`<li>${esc(s)}</li>`).join("")}</ol>
-   <div class="history-box">👨‍🍳 <b>Dica do chef:</b> ${esc(t.tip||"")}</div>
-   <div style="margin-top:12px">${starsHTML(S.technique.ratings[t.id]||0,"tech-star")}</div>
+   <div class="tech-photo-wrap">${realPhotoHTML("tech",t,"tech-photo",t.emoji||"🔪")}<span class="cat-tag tech-cat">${esc(t.cat).toUpperCase()}</span></div>
+   <div class="tech-body"><h3>${esc(t.name)}</h3>
+   <p class="tech-what">${esc(t.what)}</p>
+   <h4 class="tech-h">COMO FAZER</h4><ol class="tech-steps">${(t.steps||[]).map(s=>`<li>${esc(s)}</li>`).join("")}</ol>
+   <div class="tech-tip"><b>♨ DICA DE CHEF</b><p>${esc(t.tip||"")}</p></div>
+   <h4 class="tech-h">SUA AVALIAÇÃO</h4>
+   <div class="tech-rate">${starsHTML(S.technique.ratings[t.id]||0,"tech-star")}<span class="tech-rate-label">${S.technique.ratings[t.id]?S.technique.ratings[t.id]+" de 5 estrelas":"Ainda sem avaliação"}</span></div>
    </div></article>`:"";
- return `${pageHead("Técnicas")}
- <div class="chips">${cats.map(c=>`<button type="button" class="chip ${S.technique.filter===c?"active":""}" data-action="tech-filter" data-cat="${c}">${c} · ${c==="Todas"?all.length:all.filter(t=>t.cat===c).length}</button>`).join("")}</div>
- ${front?`<p class="muted" style="text-align:center;margin:2px 0 8px">Carta ${idx+1} de ${deck.length} · arraste a carta para o lado</p>
+ return `<div class="menus-head"><div>${pageHead("Técnicas",`${all.length} cartas de cortes, confeitaria, cozinheiro, chef, japonesa e francesa — jogue a carta para o lado e ela vai para o fundo do baralho`)}</div>
+ <button type="button" class="btn soft visual-btn" data-action="tech-style">◉ Visual</button></div>
+ <div class="chips wrap">${cats.map(c=>`<button type="button" class="chip ${S.technique.filter===c?"active":""}" data-action="tech-filter" data-cat="${c}">${c} <span class="chip-count">${c==="Todas"?all.length:all.filter(t=>t.cat===c).length}</span></button>`).join("")}</div>
+ ${front?`<div class="tech-pos"><b>Carta ${idx+1} de ${deck.length}</b><span>${esc(front.cat)}</span><span class="tech-pos-right">Você avaliou ${rated} de ${all.length}</span></div>
  <div class="deck">${card(behind)}${card(front)}</div>
+ <button type="button" class="btn whatsapp-btn" data-action="share-tech" data-id="${esc(front.id)}">✆ Enviar carta no WhatsApp</button>
  <div class="btn-row" style="justify-content:center">
   <button type="button" class="btn soft small" data-action="tech-prev">‹ Anterior</button>
   <button type="button" class="btn soft small" data-action="tech-back">↩ Voltar carta</button>
   <button type="button" class="btn soft small" data-action="tech-shuffle">🔀 Embaralhar</button>
   <button type="button" class="btn small" data-action="tech-next">Próxima ›</button>
- </div>
- <div class="btn-row" style="justify-content:center">
-  <button type="button" class="btn soft small" data-action="tech-style">🎨 Fundo, borda e fonte</button>
-  <button type="button" class="btn small" data-action="share-tech" data-id="${esc(front.id)}">Enviar carta no WhatsApp</button>
   <button type="button" class="btn soft small" data-action="print-tech" data-id="${esc(front.id)}">🖨️ Imprimir</button>
  </div>`:`<div class="card empty"><span class="big">🃏</span>Nenhuma carta nesta categoria.</div>`}`;
 }
@@ -718,15 +734,14 @@ function createListFrom(name,ingredients,photo,emoji){
  return list;
 }
 function listsHTML(){
- return `${pageHead("Lista de compras")}
- <p class="section-sub">Uma lista para cada receita. Toque na cestinha 🧺 de uma receita para criar a lista dela.</p>
+ return `${pageHead("Lista","Suas listas de compras, separadas por receita")}
  ${S.shoppingLists.length?`<div class="grid">${S.shoppingLists.map(l=>`<article class="card recipe-card">
    <button type="button" data-action="open-list" data-id="${l.id}" style="border:0;background:transparent;padding:0;width:100%;text-align:left">
     ${l.photo?`<img class="ph" src="${esc(l.photo)}" alt="">`:`<div class="emoji-ph">${l.emoji||"🧺"}</div>`}
     <div class="body"><h3>${esc(l.name)}</h3><div class="meta">${l.items.length} itens · ${l.items.filter(i=>i.mark==="bought").length} comprados${l.total?` · Total: R$ ${esc(l.total)}`:""}</div></div>
    </button>
    <button type="button" class="trash-btn" data-action="delete-list" data-id="${l.id}" aria-label="Apagar lista">🗑️</button>
-  </article>`).join("")}</div>`:`<div class="card empty"><span class="big">🧺</span>Nenhuma lista ainda. Abra uma receita e toque na cestinha.</div>`}`;
+  </article>`).join("")}</div>`:`<div class="card empty fav-empty"><span class="big basket-big">🧺</span><b class="empty-title">Nenhuma lista ainda.</b><p>Abra uma das suas receitas e toque na cestinha redonda, ao lado da lixeira: ela cria a lista daquela receita aqui, separada das outras.</p><button type="button" class="btn" data-action="tab" data-tab="receitas">Ver minhas receitas</button></div>`}`;
 }
 function openList(id){
  const l=S.shoppingLists.find(x=>x.id===id);if(!l)return;
@@ -784,13 +799,13 @@ function favoritesHTML(){
  if(achFilter!=="todas")ach=ach.filter(a=>a.status===achFilter);
  if(achSearch)ach=ach.filter(a=>norm(a.name+" "+(a.story||"")).includes(norm(achSearch)));
  ach.sort((x,y)=>achSort==="nota"?achievementScore(y)-achievementScore(x):String(y.date||"").localeCompare(String(x.date||"")));
- return `${pageHead("Favoritos")}
+ return `${pageHead("Favoritos","As receitas que você marcou com o coração")}
  <div class="tabs">
-  <button type="button" class="${favTab==="favoritos"?"active":""}" data-action="fav-tab" data-tab="favoritos">❤️ Favoritos · ${favs.length}</button>
-  <button type="button" class="${favTab==="conquistas"?"active":""}" data-action="fav-tab" data-tab="conquistas">🏆 Conquistas · ${S.achievements.length}</button>
-  <button type="button" class="${favTab==="memorias"?"active":""}" data-action="fav-tab" data-tab="memorias">🎄 Memórias · ${S.memoryFolders.length}</button>
+  <button type="button" class="${favTab==="favoritos"?"active":""}" data-action="fav-tab" data-tab="favoritos">♥ Favoritos <span class="chip-count">${favs.length}</span></button>
+  <button type="button" class="${favTab==="conquistas"?"active":""}" data-action="fav-tab" data-tab="conquistas">🏆 Conquistas <span class="chip-count">${S.achievements.length}</span></button>
+  <button type="button" class="${favTab==="memorias"?"active":""}" data-action="fav-tab" data-tab="memorias">▣ Memórias <span class="chip-count">${S.memoryFolders.length}</span></button>
  </div>
- ${favTab==="favoritos"?(favs.length?`<div class="grid">${favs.map(recipeCardHTML).join("")}</div>`:`<div class="card empty"><span class="big">🤍</span>Toque no coraçãozinho de uma receita para ela morar aqui.</div>`):""}
+ ${favTab==="favoritos"?(favs.length?`<div class="grid">${favs.map(recipeCardHTML).join("")}</div>`:`<div class="card empty fav-empty"><span class="big heart-outline">♡</span><b class="empty-title">Nenhum favorito ainda.</b><p>Toque no coração de uma receita para ela aparecer aqui, sempre à mão.</p><button type="button" class="btn" data-action="tab" data-tab="receitas">Ver minhas receitas</button></div>`):""}
  ${favTab==="conquistas"?`
   <div class="searchbar"><span>🔍</span><input id="ach-search" type="search" placeholder="Buscar conquista…" value="${esc(achSearch)}"></div>
   <div class="chips">
@@ -896,7 +911,7 @@ function readPhoto(file,max=900){
  });
 }
 function fontOptions(selected){
- return `<div class="opt-grid">${FONTS.map(([id,name,fam])=>`<button type="button" class="opt-card ${selected===id?"selected":""}" data-font-pick="${id}" style="font-family:${fam};font-size:1.05rem">Aa<br><span style="font-size:.8rem">${name}</span></button>`).join("")}</div>`;
+ return `<div class="opt-grid font-grid">${FONTS.map(([id,name,fam])=>`<button type="button" class="opt-card font-card ${selected===id?"selected":""}" data-font-pick="${id}" style="font-family:${fam}"><b>${name}</b><i>Victor</i><span>${id==="classica"?"A serifada elegante de sempre":id==="moderna"?"Letra de aplicativo, fácil de ler":"Estilo de letra do seu caderno"}</span></button>`).join("")}</div>`;
 }
 function recipeForm(r){
  const isNew=!r;
@@ -1020,35 +1035,45 @@ function openProfileEditor(tab="foto"){
  const tabs=[["foto","📷","Foto e nome"],["borda","🖼️","Borda"],["placa","🏷️","Placa do nome"],["topo","🏡","Desenho do topo"],["degrade","🌅","Degradê"],["fonte","T","Fonte"]];
  let body="";
  if(profileTab==="foto"){
-  body=`<label>Sua foto</label>
-  <input id="p-photo" type="file" accept="image/*">
-  <div class="btn-row" style="margin:0 0 14px"><button type="button" class="btn soft small" id="p-photo-remove">Remover foto</button></div>
-  <label>Seu nome</label><input id="p-name" value="${esc(p.name)}">
-  <label>Cargo</label>
-  <div class="chips" style="flex-wrap:wrap;overflow:visible">
-   <button type="button" class="chip ${!p.role?"active":""}" data-role="">Sem cargo</button>
-   ${ROLES.map(r=>`<button type="button" class="chip ${p.role===r?"active":""}" data-role="${esc(r)}">${esc(r)}</button>`).join("")}
+  const pframe=(A.borders||[]).find(x=>x.id===p.frame);
+  body=`<h3 class="editor-h">Foto e nome</h3>
+  <p class="editor-desc">Sua foto redonda, seu nome, seu cargo e a frase embaixo dele. Guarde no botão Salvar perfil.</p>
+  <div class="editor-photo">
+   <span class="profile-photo-wrap editor-photo-wrap">
+    ${(p.photo||A.profilePhoto)?`<img class="profile-photo" src="${esc(p.photo||A.profilePhoto)}" alt="">`:`<span class="profile-photo" style="display:grid;place-items:center;font-size:2.6rem;background:#fff8ea">👨‍🍳</span>`}
+    ${pframe?`<img class="profile-frame" src="${esc(pframe.src)}" alt="">`:""}
+    <span class="profile-camera" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="#fff" stroke-width="2"><path d="M4 8h3l2-2h6l2 2h3v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg></span><span class="profile-stars">★<span class="mid">★</span>★</span>
+   </span>
   </div>
-  <label>Ou escreva o seu cargo</label><input id="p-role-custom" value="${ROLES.includes(p.role)?"":esc(p.role||"")}" placeholder="Ex.: Mestre das massas">
-  <label>Sua frase</label><input id="p-subtitle" value="${esc(p.subtitle||"")}">`;
+  <label class="btn soft editor-photo-btn">📷 Trocar foto do celular<input id="p-photo" type="file" accept="image/*" hidden></label>
+  <div class="btn-row" style="justify-content:center;margin:0 0 8px"><button type="button" class="btn soft small" id="p-photo-remove">Remover foto</button></div>
+  <label>Seu nome</label><input id="p-name" value="${esc(p.name)}">
+  <label>Cargo embaixo do nome</label>
+  <div class="chips wrap role-chips">
+   ${ROLES.map(r=>`<button type="button" class="chip ${p.role===r?"active":""}" data-role="${esc(r)}">${esc(r)}</button>`).join("")}
+   <button type="button" class="chip ${!p.role?"active":""}" data-role="">Sem cargo</button>
+  </div>
+  <label>Outro cargo...</label><input id="p-role-custom" value="${ROLES.includes(p.role)?"":esc(p.role||"")}" placeholder="Outro cargo...">
+  <label>Frase embaixo do nome</label><input id="p-subtitle" value="${esc(p.subtitle||"")}">`;
  }else if(profileTab==="borda"){
   const groups=[...new Set((A.borders||[]).map(b=>b.group))];
-  body=groups.map(g=>`<h3>${esc(g)}</h3><div class="opt-grid">${(A.borders||[]).filter(b=>b.group===g).map(b=>`<button type="button" class="opt-card ${p.frame===b.id?"selected":""}" data-frame="${esc(b.id)}"><img class="ring-img" src="${esc(b.src)}" alt="">${esc(b.name)}${g==="Bordas dos cargos"&&norm(b.name)===norm(p.role)?`<div style="color:#b98a2e;font-weight:900">Do seu cargo</div>`:""}</button>`).join("")}</div>`).join("");
+  body=`<h3 class="editor-h">Borda do perfil</h3><p class="editor-desc">Toque numa borda: entra na hora e fica salva.</p>`+groups.map(g=>`<h4 class="editor-group">${esc(g).toUpperCase()}</h4><div class="opt-grid">${(A.borders||[]).filter(b=>b.group===g).map(b=>`<button type="button" class="opt-card ${p.frame===b.id?"selected":""}" data-frame="${esc(b.id)}"><img class="ring-img" src="${esc(b.src)}" alt="">${esc(b.name)}${g==="Bordas dos cargos"&&norm(b.name)===norm(p.role)?`<div style="color:#b98a2e;font-weight:900">Do seu cargo</div>`:""}</button>`).join("")}</div>`).join("");
  }else if(profileTab==="placa"){
   const groups=[...new Set((A.plates||[]).map(x=>x.group))];
-  body=groups.map(g=>`<h3>${esc(g)}</h3><div class="opt-grid" style="grid-template-columns:1fr 1fr">${(A.plates||[]).filter(x=>x.group===g).map(x=>`<button type="button" class="opt-card ${p.namePlate===x.id?"selected":""}" data-plate="${esc(x.id)}"><img class="plate-img" src="${esc(x.src)}" alt="">${esc(x.name)}</button>`).join("")}</div>`).join("");
+  body=`<h3 class="editor-h">Placa do nome</h3><p class="editor-desc">Seu nome escrito na placa, do lado da foto. Toque numa: entra na hora e fica salva.</p>`+groups.map(g=>`<h4 class="editor-group">${esc(g).toUpperCase()}</h4><div class="opt-grid" style="grid-template-columns:1fr 1fr">${(A.plates||[]).filter(x=>x.group===g).map(x=>`<button type="button" class="opt-card plate-card ${p.namePlate===x.id?"selected":""}" data-plate="${esc(x.id)}"><span class="plate-preview"><img class="plate-img" src="${esc(x.src)}" alt=""><b>${esc(p.name||"Victor")}</b></span>${esc(x.name)}</button>`).join("")}</div>`).join("");
  }else if(profileTab==="topo"){
-  body=`<div class="opt-grid" style="grid-template-columns:1fr 1fr">
-   ${(A.tops||[]).map(t=>`<button type="button" class="opt-card ${p.banner===t.id?"selected":""}" data-top="${esc(t.id)}"><img src="${esc(t.src)}" alt="">${esc(t.name)}</button>`).join("")}
+  body=`<h3 class="editor-h">Desenho do topo</h3><p class="editor-desc">Uma cozinha ilustrada ou uma foto sua atrás do perfil, sem bordas. Toque numa opção: entra na hora e fica salva.</p>
+  <div class="opt-grid" style="grid-template-columns:1fr 1fr">
+   ${(A.tops||[]).map(t=>`<button type="button" class="opt-card top-card ${p.banner===t.id?"selected":""}" data-top="${esc(t.id)}"><img src="${esc(t.src)}" alt=""><span class="top-card-name">${esc(t.name)}</span></button>`).join("")}
    <button type="button" class="opt-card ${p.banner==="sem-desenho"?"selected":""}" data-top="sem-desenho"><span class="swatch" style="display:grid;place-items:center;background:var(--card)">🚫</span>Sem desenho</button>
   </div>
   <label style="display:block;margin-top:14px">Minha foto no topo</label><input id="p-banner-photo" type="file" accept="image/*">`;
  }else if(profileTab==="degrade"){
-  body=`<p class="muted">Você mesmo aumenta ou diminui o degradê do desenho do topo, até ele sumir no fundo do seu jeito.</p>
+  body=`<h3 class="editor-h">Degradê do topo</h3><p class="editor-desc">Você mesmo aumenta ou diminui o degradê do desenho do topo, até ele sumir no fundo do seu jeito.</p>
   <div class="range-row"><span>Suave</span><input type="range" id="p-fade" min="0" max="100" value="${p.bannerFade||0}"><b id="p-fade-v">${p.bannerFade||0}%</b><span>Forte</span></div>
   <button type="button" class="btn soft small" id="p-fade-reset">Voltar ao padrão</button>`;
  }else{
-  body=`<p class="muted">Fonte das letras do seu perfil.</p><div id="p-font">${fontOptions(p.font)}</div>`;
+  body=`<h3 class="editor-h">Fonte das letras do perfil</h3><p class="editor-desc">O estilo das letras do seu nome e da frase. Toque num estilo e guarde no botão Salvar perfil.</p><div id="p-font">${fontOptions(p.font)}</div>`;
  }
  openModal(`
  <div class="modal-head"><h2>Meu perfil</h2><button class="close-x" data-close aria-label="Fechar">✕</button></div>
@@ -1434,11 +1459,11 @@ function render(){
  applySettings();
  const app=$("#app");
  if(S.tab==="inicio")app.innerHTML=homeHTML();
- else if(S.tab==="receitas")app.innerHTML=recipesHTML();
- else if(S.tab==="menus")app.innerHTML=menusHTML();
- else if(S.tab==="tecnicas")app.innerHTML=techniquesHTML();
- else if(S.tab==="lista")app.innerHTML=listsHTML();
- else app.innerHTML=favoritesHTML();
+ else if(S.tab==="receitas")app.innerHTML=profileHTML()+recipesHTML();
+ else if(S.tab==="menus")app.innerHTML=profileHTML()+menusHTML();
+ else if(S.tab==="tecnicas")app.innerHTML=profileHTML()+techniquesHTML();
+ else if(S.tab==="lista")app.innerHTML=profileHTML()+listsHTML();
+ else app.innerHTML=profileHTML()+favoritesHTML();
  renderNav();renderLetter();applyCelebrationFx();
  app.dataset.tab=S.tab;
  app.classList.remove("screen-enter");void app.offsetWidth;app.classList.add("screen-enter");
@@ -1518,6 +1543,12 @@ document.addEventListener("click",async e=>{
  if(action==="tab"){S.tab=el.dataset.tab;save();render();scrollTo({top:0})}
  else if(action==="open-menu")openAppMenu();
  else if(action==="edit-profile"){profileDraft=null;openProfileEditor("foto")}
+ else if(action==="open-menu-view")openMenuView(el.dataset.id);
+ else if(action==="daily-view"){const r=poolById(el.dataset.id);if(r)openModal(`<div class="modal-head"><h2>${esc(r.name)}</h2><button class="close-x" data-close aria-label="Fechar">✕</button></div>
+  ${r.pt&&norm(r.pt)!==norm(r.name)?`<p class="muted"><i>Em português: ${esc(r.pt)}</i></p>`:""}
+  <h3>Ingredientes</h3><ul style="line-height:1.7">${(r.ingredients||[]).map(i=>`<li>${glossaryHTML(i)}</li>`).join("")}</ul>
+  <h3>Modo de preparo</h3><ol style="line-height:1.7">${(r.steps||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ol>
+  ${r.history?`<h3>História e origem</h3><div class="history-box">${esc(r.history)}</div>`:""}`)}
  else if(action==="menu-font")openFontMenu();
  else if(action==="menu-color")openColorMenu();
  else if(action==="menu-wallpaper")openWallpaperMenu();
