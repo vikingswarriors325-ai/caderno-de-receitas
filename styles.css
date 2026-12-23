@@ -643,3 +643,63 @@ body.dark .menus-head .visual-btn{background:rgba(44,35,24,.6);color:rgba(232,22
 
 #confirm-root .modal-back{z-index:80}
 .tech-card.behind{pointer-events:none}
+
+/* ===== página da receita igual ao card impresso: só o papel ===== */
+.modal-sheet.recipe-sheet{background:#f8f4ec;padding:0 0 calc(16px + env(safe-area-inset-bottom));overflow-x:hidden}
+body.dark .modal-sheet.recipe-sheet{background:#f8f4ec;color:#141210}
+.rp-topbar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;padding:10px 12px 0;margin-bottom:-52px;pointer-events:none}
+.rp-round{pointer-events:auto;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,253,247,.88);box-shadow:0 2px 10px rgba(60,45,20,.22);font-size:1rem;display:grid;place-items:center;color:#141210}
+.rp-round:active{transform:scale(.94)}
+.recipe-page{background:radial-gradient(120% 90% at 50% 0%,#fbf8f1,#f6f1e6 70%,#f2ecdf);color:#141210;padding:34px 30px 40px}
+.rp-num{text-align:center;font-size:.92rem;letter-spacing:.14em;margin-bottom:10px}
+.rp-title{text-align:center;margin:0;font-weight:500;font-size:clamp(1.45rem,6.2vw,2.5rem);letter-spacing:.13em;text-transform:uppercase;line-height:1.25}
+.rp-rule{border-top:2px solid #141210;margin:20px 0 0}
+.rp-meta{display:grid;grid-template-columns:1fr 1fr 1fr;margin-top:18px}
+.rp-meta-cell{display:flex;align-items:center;gap:12px;padding:2px 14px;min-width:0}
+.rp-meta-cell:first-child{padding-left:4px}
+.rp-meta-cell+.rp-meta-cell{border-left:3px dotted rgba(20,18,16,.75)}
+.rp-icon{flex:none;width:44px;color:#141210;display:grid;place-items:center}
+.rp-icon svg{width:44px;height:auto;display:block}
+.rp-icon-bowl{width:56px}.rp-icon-bowl svg{width:56px}
+.rp-meta-txt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.rp-meta-txt b{font-size:1.02rem;line-height:1.3}
+.rp-meta-txt span{font-size:1rem;line-height:1.35;overflow-wrap:break-word}
+.rp-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:34px;margin-top:30px;align-items:start}
+.rp-h{margin:0 0 16px;font-weight:500;font-size:1.55rem;line-height:1.2}
+.rp-h-ing{position:relative;display:inline-block;padding-bottom:10px}
+.rp-h-ing:after{content:"";position:absolute;left:0;bottom:0;width:88%;height:8px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 10' preserveAspectRatio='none'%3E%3Cpath d='M2 7 C 60 1, 140 1, 198 6' fill='none' stroke='%23141210' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat left bottom/100% 100%}
+.rp-ings{list-style:none;margin:4px 0 0;padding:0}
+.rp-ings li{position:relative;padding-left:18px;margin-bottom:11px;font-size:1.04rem;line-height:1.45;overflow-wrap:break-word}
+.rp-ings li:before{content:"•";position:absolute;left:2px;top:0}
+.rp-dots{border-top:3px dotted rgba(20,18,16,.7);margin:26px 0 22px}
+.rp-notes{margin:0;font-size:1.02rem;line-height:1.55;overflow-wrap:break-word}
+.rp-photo{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.rp-emoji{display:grid;place-items:center;font-size:6rem;background:linear-gradient(145deg,#f7e8c9,#ecd9ae)}
+.rp-right .rp-h{margin-top:26px}
+.rp-prep{margin:0;font-size:1.05rem;line-height:1.62;white-space:pre-wrap;overflow-wrap:break-word}
+.rp-actions{padding:14px 16px 2px;margin-top:0;justify-content:center}
+@media(max-width:560px){
+ .recipe-page{padding:30px 18px 34px}
+ .rp-meta-cell{gap:7px;padding:2px 8px}
+ .rp-meta-cell:first-child{padding-left:0}
+ .rp-icon{width:30px}.rp-icon svg{width:30px}
+ .rp-icon-bowl{width:38px}.rp-icon-bowl svg{width:38px}
+ .rp-meta-txt b{font-size:.84rem}
+ .rp-meta-txt span{font-size:.84rem}
+ .rp-cols{gap:18px;margin-top:24px}
+ .rp-h{font-size:1.18rem;margin-bottom:12px}
+ .rp-ings li{font-size:.88rem;padding-left:14px;margin-bottom:9px;line-height:1.42}
+ .rp-notes{font-size:.88rem}
+ .rp-prep{font-size:.92rem;line-height:1.55}
+ .rp-right .rp-h{margin-top:18px}
+}
+@media(max-width:360px){
+ .rp-cols{grid-template-columns:1fr}
+ .rp-right{order:-1}
+ .rp-ings li,.rp-notes,.rp-prep{font-size:.98rem}
+}
+@media print{
+ #print-area .recipe-page{padding:6mm 4mm;background:#fff}
+ #print-area .rp-photo{aspect-ratio:auto;max-height:82mm}
+ #print-area .rp-cols{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}
+}
