@@ -9,6 +9,29 @@ const $ = (s,el=document)=>el.querySelector(s);
 const $$ = (s,el=document)=>[...el.querySelectorAll(s)];
 const esc = s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const norm = s=>String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+/* Busca tolerante: "brigadeiro" acha "Brigadeirão", plural/singular e errinho de digitação */
+function searchMatch(text,query){
+ const q=norm(query).trim();if(!q)return true;
+ const hay=norm(text);
+ if(hay.includes(q))return true;
+ const words=hay.split(/[^a-z0-9]+/).filter(Boolean);
+ return q.split(/\s+/).every(term=>{
+  if(hay.includes(term))return true;
+  const stem=term.replace(/(oes|aes|os|as|es|s)$/,"");
+  return words.some(w=>{
+   const ws=w.replace(/(oes|aes|os|as|es|s)$/,"");
+   if(stem.length>=4&&ws.length>=4&&(ws.startsWith(stem)||stem.startsWith(ws)))return true;
+   // prefixo comum longo (brigadeiro/brigadeirao) ou distância de edição pequena
+   let i=0;while(i<Math.min(w.length,term.length)&&w[i]===term[i])i++;
+   if(i>=Math.min(w.length,term.length)-2&&i>=5)return true;
+   if(term.length>=5&&Math.abs(w.length-term.length)<=2){
+    let d=0;for(let j=0;j<Math.max(w.length,term.length);j++)if(w[j]!==term[j])d++;
+    if(d<=2)return true;
+   }
+   return false;
+  });
+ });
+}
 const todayKey = ()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
 const uid = ()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),2600)}
@@ -372,7 +395,7 @@ function applyCelebrationFx(){
  const confettiThemes=["carnaval","reveillon","criancas"];
  const riseThemes=["namorados","maes"];
  const g=glyphs[theme]||["✨",c.emoji||"🎉"];
- const n=theme==="natal"?26:18;
+ const n=theme==="natal"?18:14;
  for(let i=0;i<n;i++){
   const s=document.createElement("span");
   const isConfetti=confettiThemes.includes(theme)&&i%2===0;
@@ -380,7 +403,7 @@ function applyCelebrationFx(){
   if(isConfetti)s.style.background=confetti[i%confetti.length];
   else s.textContent=g[i%g.length];
   s.style.left=((i*37)%100)+"vw";
-  s.style.fontSize=(12+(i%5)*4)+"px";
+  s.style.fontSize=(11+(i%5)*3)+"px";
   s.style.setProperty("--sway",((i%3)-1)*26+"px");
   s.style.animationDuration=(8+(i%6)*2.2)+"s";
   s.style.animationDelay=(-i*1.35)+"s";
@@ -636,7 +659,7 @@ function recipesHTML(){
   if(builtins.includes(S.recipeFilter))list=list.filter(r=>r.category===S.recipeFilter);
   else list=list.filter(r=>categoryMatches(S.recipeFilter,r));
  }
- if(q)list=list.filter(r=>norm(r.name+" "+r.category+" "+(r.ingredients||"")).includes(q)||(norm(q)==="pescado"&&categoryMatches("Pescado",r))||(norm(q)==="peixe"&&categoryMatches("Peixe",r)));
+ if(q)list=list.filter(r=>searchMatch(r.name+" "+r.category+" "+(r.ingredients||""),q)||(q==="pescado"&&categoryMatches("Pescado",r))||(q==="peixe"&&categoryMatches("Peixe",r)));
  const counts={};
  cats.forEach(c=>{counts[c]=c==="Todas"?S.recipes.length:builtins.includes(c)?S.recipes.filter(r=>r.category===c).length:S.recipes.filter(r=>categoryMatches(c,r)).length});
  return `${pageHead("Receitas",`Índice do caderno · ${S.recipes.length} de 200 páginas`)}
@@ -892,7 +915,7 @@ function favoritesHTML(){
  const favs=S.recipes.filter(r=>r.favorite);
  let ach=[...S.achievements];
  if(achFilter!=="todas")ach=ach.filter(a=>a.status===achFilter);
- if(achSearch)ach=ach.filter(a=>norm(a.name+" "+(a.story||"")).includes(norm(achSearch)));
+ if(achSearch)ach=ach.filter(a=>searchMatch(a.name+" "+(a.story||""),achSearch));
  ach.sort((x,y)=>achSort==="nota"?achievementScore(y)-achievementScore(x):String(y.date||"").localeCompare(String(x.date||"")));
  return `${pageHead("Favoritos","")}
  <div class="tabs">
@@ -1273,7 +1296,9 @@ function openDocument(){
   const f=e.target.files[0];if(!f)return;
   try{
    const data=JSON.parse(await f.text());
-   confirmBox("Restaurar cópia?","Isso troca os dados atuais do aplicativo pelos da cópia escolhida.","Restaurar",()=>{
+   const valid=data&&typeof data==="object"&&Array.isArray(data.recipes)&&data.recipes.length>0&&data.profile&&typeof data.profile==="object";
+   if(!valid){toast("Esse arquivo não é uma cópia válida do Caderno");return}
+   confirmBox("Restaurar cópia?","Isso troca os dados atuais do aplicativo pelos da cópia escolhida ("+data.recipes.length+" receitas).","Restaurar",()=>{
     S=Object.assign(defaultState(),data);save();applySettings();render();toast("Cópia restaurada 📖");
    });
   }catch(err){toast("Esse arquivo não é uma cópia válida")}
@@ -1610,17 +1635,23 @@ function techDeck(){
  if(S.technique.filter!=="Todas")deck=deck.filter(t=>t.cat===S.technique.filter);
  return deck;
 }
+let lastPointerScrollY=null,lastPointerAt=0;
+document.addEventListener("pointerdown",e=>{lastPointerScrollY=window.scrollY;lastPointerAt=Date.now();if(e.target.closest&&e.target.closest("#tech-area button"))e.preventDefault()});
 function updateTechArea(){
  const area=$("#tech-area");
  if(!area){render();return}
- const y=window.scrollY;
+ const y=(typeof lastPointerScrollY==="number"&&lastPointerScrollY>0&&Date.now()-lastPointerAt<3000)?lastPointerScrollY:window.scrollY;
+ if(document.activeElement&&area.contains(document.activeElement))document.activeElement.blur();
  area.innerHTML=techAreaHTML();
  $$("[data-action=tech-filter]").forEach(b=>b.classList.toggle("active",b.dataset.cat===S.technique.filter));
  bindTechDrag();hydratePhotos(area);
- if(window.scrollY!==y)window.scrollTo(0,y);
+ // mantém a rolagem onde estava (o botão focado some na troca e o navegador voltaria ao topo)
+ const restore=()=>{if(Math.abs(window.scrollY-y)>2)window.scrollTo({top:y,behavior:"instant"})};
+ restore();requestAnimationFrame(restore);setTimeout(restore,60);setTimeout(restore,320);setTimeout(restore,700);
 }
 function techNext(){
  const deck=techDeck();if(!deck.length)return;
+ if(Date.now()-lastPointerAt>=3000){lastPointerScrollY=window.scrollY;lastPointerAt=Date.now()}
  const advance=()=>{techHistory.push(S.technique.index);S.technique.index=(S.technique.index+1)%deck.length;save();updateTechArea()};
  const card=$("#tech-front");
  if(card&&!matchMedia("(prefers-reduced-motion: reduce)").matches){card.classList.add(card.dataset.throwDir==="left"?"tech-throw-left":"tech-throw");setTimeout(advance,230)}

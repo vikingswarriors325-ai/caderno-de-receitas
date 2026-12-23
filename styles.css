@@ -683,3 +683,32 @@ main{padding:0 14px 110px}
 .daily-tools{justify-content:flex-end;gap:10px}
 .back-recipe-btn{flex:none;width:50px;height:50px;border-radius:50%;border:1.5px solid rgba(120,95,60,.45);background:transparent;color:#5a4630;display:flex;align-items:center;justify-content:center;padding:0}
 .back-recipe-btn:disabled{opacity:.45}
+
+/* QA Play Store: tema escuro legível + neve mais leve sobre o texto */
+.fx-piece{opacity:.5}
+body.dark .chip{background:#2c2318;color:var(--ink);border-color:rgba(200,162,74,.4)}
+body.dark .chip.active{background:linear-gradient(160deg,#1d7a43,#14532d);color:#fff}
+body.dark .chip.ghost{background:transparent;color:#b8a78d}
+body.dark .tabs{background:rgba(36,29,23,.9);border-color:rgba(200,162,74,.35)}
+body.dark .tabs button{color:var(--ink)}
+body.dark .tabs button.active{color:#fff}
+body.dark .searchbar input{background:#2c2318;color:var(--ink);border-color:rgba(200,162,74,.4)}
+body.dark .modal-sheet{background:#241d17;color:var(--ink)}
+body.dark .modal-sheet.celeb-sheet{background:transparent}
+body.dark .modal-head h2{color:var(--ink)}
+body.dark .close-x{background:#2c2318;color:var(--ink)}
+
+body.dark label{color:#cbba97}
+
+body.dark input,body.dark textarea,body.dark select{background:#1d1712;color:var(--ink);border-color:rgba(200,162,74,.4)}
+body.dark .opt-card{background:#2c2318;color:var(--ink);border-color:rgba(200,162,74,.35)}
+body.dark .opt-card.selected{background:#1e3524;border-color:#2e9e57}
+body.dark .menu-list button{background:#2c2318;color:var(--ink);border-color:rgba(200,162,74,.35)}
+body.dark .profile-tabs button{background:#2c2318;color:var(--ink);border-color:rgba(200,162,74,.35)}
+body.dark .profile-tabs button.active{background:linear-gradient(160deg,#1d7a43,#14532d);color:#fff}
+body.dark .role-chips .chip{background:#2c2318}
+body.dark .sticky-save{background:linear-gradient(transparent,#241d17 32%)}
+body.dark .font-card span{color:#b8a78d}
+body.dark .muted{color:#b8a78d}
+body.dark .back-recipe-btn{color:#e8dcc4;border-color:rgba(200,162,74,.5)}
+body.dark .menus-head .visual-btn{background:rgba(44,35,24,.6);color:rgba(232,220,196,.75);border-color:rgba(200,162,74,.3)}
