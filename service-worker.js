@@ -1,4 +1,4 @@
-const CACHE = "caderno-v11-fotos-e-ajustes";
+const CACHE = "caderno-v12-fotos-conferidas";
 const PHOTO_CACHE = "caderno-fotos-v1";
 const FILES = ["./index.html", "./styles.css", "./app.js", "./assets.js", "./data-user.js", "./data-content.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./README.md"];
 self.addEventListener("install", event => {
