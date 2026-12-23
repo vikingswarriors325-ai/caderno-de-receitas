@@ -301,7 +301,18 @@ function lines(txt){return String(txt||"").split("\n").map(x=>x.trim()).filter(B
 function seededIndex(seed,len){let h=2166136261;for(const ch of seed){h^=ch.codePointAt(0);h=Math.imul(h,16777619)}return Math.abs(h)%Math.max(1,len)}
 
 /* ---------- comemorações ---------- */
-function celebDate(c,year){return new Date(year,(c.month||1)-1,c.day||1)}
+function easterSunday(year){const a=year%19,b=Math.floor(year/100),cc=year%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(cc/4),k=cc%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),month=Math.floor((h+l-7*m+114)/31),day=((h+l-7*m+114)%31)+1;return new Date(year,month-1,day)}
+function nthSunday(year,month,n){const d=new Date(year,month-1,1);d.setDate(1+((7-d.getDay())%7)+(n-1)*7);return d}
+function celebDate(c,year){
+ const easter=easterSunday(year),add=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+ if(c.id==="carnaval")return add(easter,-47);
+ if(c.id==="quarta-de-cinzas-e-quaresma")return add(easter,-46);
+ if(c.id==="semana-santa")return add(easter,-2);
+ if(c.id==="pascoa")return easter;
+ if(c.id==="dia-das-maes")return nthSunday(year,5,2);
+ if(c.id==="dia-dos-pais")return nthSunday(year,8,2);
+ return new Date(year,(c.month||1)-1,c.day||1);
+}
 function activeCelebration(){
  const list=C.celebrations||[]; if(!list.length)return null;
  if(S.home.previewCeleb){const p=list.find(c=>c.id===S.home.previewCeleb);if(p)return{...p,days:daysUntil(p),preview:true}}
