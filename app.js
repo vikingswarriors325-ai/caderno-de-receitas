@@ -69,7 +69,7 @@ function defaultState(){
   achievements:JSON.parse(JSON.stringify(U.achievements||[])),
   memoryFolders:JSON.parse(JSON.stringify(U.memoryFolders||[])),
   shoppingLists:JSON.parse(JSON.stringify(U.shoppingLists||[])),
-  settings:{theme:"claro",color:"#146c38",font:"classica",wallpaper:"padrao",wallpaperImg:"",wallBrightness:100,wallVisibility:100,celebrationsOn:true,christmasModel:0,letterPos:null},
+  settings:{theme:"claro",color:"#146c38",font:"moderna",artV9:true,wallpaper:"padrao",wallpaperImg:"",wallBrightness:100,wallVisibility:100,celebrationsOn:true,christmasModel:0,letterPos:null},
   daily:{date:"",id:"",history:[],dismissed:[],reactions:{}},
   technique:{order:[],index:0,filter:"Todas",ratings:Object.assign({},U.techniqueRatings||{}),style:Object.assign({background:"padrao",border:"dourada-real",font:"classica"},U.techniqueStyle||{}),bgImg:""},
   home:{favPage:null,techId:"",tipIndex:0,celebIndex:0,previewCeleb:""},
@@ -79,7 +79,7 @@ function defaultState(){
 let S=defaultState();
 try{
  const raw=localStorage.getItem(KEY);
- if(raw){const saved=JSON.parse(raw);S=Object.assign(defaultState(),saved);S.settings=Object.assign(defaultState().settings,saved.settings||{});S.profile=Object.assign(defaultState().profile,saved.profile||{})}
+ if(raw){const saved=JSON.parse(raw);S=Object.assign(defaultState(),saved);S.settings=Object.assign(defaultState().settings,saved.settings||{});if(!S.settings.artV9){if(S.settings.font==="classica")S.settings.font="moderna";S.settings.artV9=true}S.profile=Object.assign(defaultState().profile,saved.profile||{})}
  else{
   const old=localStorage.getItem(OLD_KEY);
   if(old){const o=JSON.parse(old);

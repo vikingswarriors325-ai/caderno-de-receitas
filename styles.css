@@ -425,3 +425,81 @@ body.dark #bottom-nav button.active .ic{background:#1d8a4a;color:#fff}
  .daily-sub{font-size:.9rem}
  .daily-photo,.daily-emoji-photo{height:290px}
 }
+
+/* ===== DIREÇÃO DE ARTE v9: rico e com vida, igual ao Caderno original ===== */
+/* tipografia: interface forte e moderna; serifada só no papel/menu */
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif}
+.page-head h1,.section-title,.recipe-card h3,.folder-card h3,.ach-card h3,.tech-body h3,.daily-body h3,.tabs button,.chip,.btn,.back-recipe-btn,#bottom-nav button,.opt-card,.menu-list button,.profile-tabs button{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.page-head h1{font-size:2rem;font-weight:850;letter-spacing:-.02em;color:#14532d;text-shadow:0 1px 0 rgba(255,253,247,.8)}
+body.dark .page-head h1{color:#8fd0a5;text-shadow:none}
+.section-title{font-size:1.65rem;font-weight:850;color:#14532d}
+.section-sub{font-size:1rem;color:#6d5c43}
+.chip{font-weight:800;padding:10px 18px;background:rgba(255,253,247,.85);border-color:rgba(160,135,95,.45);box-shadow:0 3px 10px rgba(74,52,20,.12)}
+.chip.active{background:linear-gradient(160deg,#1d7a43,#14532d);box-shadow:0 6px 16px rgba(20,83,45,.35)}
+.searchbar input{background:rgba(255,253,247,.92);border-color:rgba(160,135,95,.4);box-shadow:inset 0 2px 6px rgba(74,52,20,.08),0 4px 14px rgba(74,52,20,.1);padding-top:14px;padding-bottom:14px;font-size:1.02rem}
+/* cards ricos: papel quente, borda dourada fina, sombra quente */
+.card{background:linear-gradient(165deg,#fffef9,#fff8ea);border:1px solid rgba(200,162,74,.45);box-shadow:0 10px 26px rgba(74,52,20,.16),inset 0 1px 0 #fff}
+body.dark .card{background:linear-gradient(165deg,#2b2118,#211912);border-color:rgba(200,162,74,.35)}
+.recipe-card{border-radius:22px}
+.recipe-card .ph,.recipe-card .emoji-ph{height:150px}
+.recipe-card .body{padding:12px 14px 16px;background:linear-gradient(180deg,#fffef9,#fdf3dc)}
+body.dark .recipe-card .body{background:linear-gradient(180deg,#2b2118,#241b12)}
+.recipe-card .num{color:#8a6c3c;letter-spacing:.04em;text-transform:uppercase;font-size:.72rem}
+.recipe-card h3{font-size:1.16rem;font-weight:850;letter-spacing:-.01em}
+.recipe-card .meta{padding-right:74px;font-weight:600;color:#6d5c43}
+.heart-btn{width:42px;height:42px;font-size:1.15rem;border:1px solid rgba(200,162,74,.4)}
+.basket-btn,.trash-btn{width:36px;height:36px;bottom:10px}
+.basket-btn{right:52px;background:linear-gradient(160deg,#1d7a43,#14532d)}
+/* foto de reserva rica (quando a foto real ainda não chegou): prato ilustrado, nunca bege liso */
+.daily-emoji-photo,.recipe-card .emoji-ph,.tech-photo,.paper-emoji,.ach-emoji,.sheet .recipe-circle-emoji{background:
+ radial-gradient(circle at 50% 46%,rgba(255,253,247,.95) 0 26%,rgba(243,229,200,.9) 27% 34%,transparent 35%),
+ radial-gradient(circle at 18% 22%,rgba(255,255,255,.55),transparent 42%),
+ radial-gradient(circle at 84% 80%,rgba(200,162,74,.35),transparent 46%),
+ linear-gradient(150deg,#f8ead0,#ecd3a0 55%,#dfc084)}
+.daily-emoji-photo{font-size:8.5rem;text-shadow:0 14px 28px rgba(74,52,20,.35)}
+.daily-card{border:1px solid rgba(200,162,74,.5)}
+.daily-body{background:linear-gradient(180deg,#fffef9,#fdf3dc)}
+/* menus: papel de evento com moldura dourada e folhas */
+.menu-paper{border:1px solid rgba(200,162,74,.55);box-shadow:0 16px 38px rgba(74,52,20,.28);border-radius:10px}
+.menu-paper:before{content:"";position:absolute;inset:12px;border:1.5px solid rgba(200,162,74,.75);border-radius:6px;pointer-events:none}
+.menu-paper:after{content:"";position:absolute;inset:17px;border:1px solid rgba(200,162,74,.4);border-radius:4px;pointer-events:none}
+.menu-paper h2{font-size:2.6rem;color:#2f4426}
+.menu-paper h4{color:#8a6c3c}
+/* técnicas: carta colecionável com brilho */
+.tech-card{border-radius:24px;border:2px solid rgba(200,162,74,.65)!important;box-shadow:0 18px 40px rgba(74,52,20,.3)}
+.tech-card.front:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 32%,rgba(255,255,255,.34) 46%,transparent 60%);background-size:260% 100%;animation:cardShine 4.5s ease-in-out infinite;pointer-events:none}
+@keyframes cardShine{0%,55%{background-position:130% 0}90%,100%{background-position:-60% 0}}
+.tech-photo{height:215px;font-size:7rem}
+.tech-body{background:linear-gradient(180deg,#fffef9,#fdf3dc)}
+body.dark .tech-body{background:linear-gradient(180deg,#2b2118,#241b12)}
+.tech-body h3{font-weight:850;font-size:1.65rem}
+/* lista: folha de caderno de verdade */
+.sheet{border:1px solid rgba(200,162,74,.55);box-shadow:0 16px 38px rgba(74,52,20,.28);background:
+ linear-gradient(90deg,transparent 44px,rgba(198,90,90,.4) 44px,rgba(198,90,90,.4) 46px,transparent 46px),
+ repeating-linear-gradient(180deg,#fffdf4 0 31px,rgba(120,160,200,.35) 31px 32px)}
+.sheet .recipe-circle{border:4px solid #fff;outline:2px solid rgba(200,162,74,.7)}
+/* conquistas/memórias */
+.ach-card{border-radius:22px;padding:14px}
+.ach-photo,.ach-emoji{border:3px solid #fff;outline:2px solid rgba(200,162,74,.75);box-shadow:0 8px 20px rgba(74,52,20,.25)}
+.folder-card{border-radius:22px}
+.folder-cover{height:132px}
+.tabs button{padding:13px 4px;font-size:.94rem;background:rgba(255,253,247,.85);border-color:rgba(160,135,95,.45);box-shadow:0 3px 10px rgba(74,52,20,.12);white-space:nowrap}
+.tabs button.active{background:linear-gradient(160deg,#1d7a43,#14532d);box-shadow:0 6px 16px rgba(20,83,45,.35)}
+/* estados vazios com vida, nunca caixa branca lisa */
+.empty{background:linear-gradient(165deg,#fffef9,#fdf3dc);border:2px dashed rgba(200,162,74,.65);border-radius:24px;box-shadow:0 10px 26px rgba(74,52,20,.14);padding:40px 24px;font-size:1.05rem;color:#6d5c43}
+body.dark .empty{background:linear-gradient(165deg,#2b2118,#241b12)}
+.empty .big{font-size:4.2rem;filter:drop-shadow(0 10px 18px rgba(74,52,20,.3));animation:emptyFloat 3.4s ease-in-out infinite}
+@keyframes emptyFloat{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-9px) rotate(3deg)}}
+/* papel da receita mais rico */
+.paper-card{background:linear-gradient(165deg,#fffef9,#fff6e0);box-shadow:0 16px 38px rgba(74,52,20,.26)}
+.paper-card:before{border-color:rgba(200,162,74,.8)}
+.paper-photo{border:1px solid rgba(200,162,74,.5);box-shadow:0 8px 22px rgba(74,52,20,.2)}
+/* botões com presença */
+.btn{background:linear-gradient(160deg,#1d7a43,#14532d);box-shadow:0 7px 18px rgba(20,83,45,.35);padding:13px 22px}
+.btn.soft{background:rgba(255,253,247,.9);border-color:rgba(160,135,95,.5);color:#43301a}
+body.dark .btn.soft{background:var(--card);color:var(--ink)}
+/* topo ainda mais imersivo */
+.profile-top{min-height:318px;padding-top:40px}
+.profile-photo-wrap{width:122px;height:122px}
+@media(max-width:420px){.profile-photo-wrap{width:108px;height:108px}.page-head h1{font-size:1.75rem}.tabs button{font-size:.86rem}}
+@media (prefers-reduced-motion:reduce){.tech-card.front:after,.empty .big{animation:none}}
