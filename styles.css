@@ -220,3 +220,18 @@ body.dark .cover-link{color:#8fd0a5}
 .toggle{width:56px;height:32px;border-radius:999px;border:0;background:#cbbfa5;position:relative;flex:none;transition:background .25s}
 .toggle:after{content:"";position:absolute;top:4px;left:4px;width:24px;height:24px;border-radius:50%;background:#fff;transition:left .25s;box-shadow:0 2px 6px rgba(0,0,0,.3)}
 .toggle.on{background:var(--accent)} .toggle.on:after{left:28px}
+
+/* impressão: só o card/papel do item, sem o app */
+#print-area{display:none}
+@media print{
+ @page{margin:12mm}
+ body{background:#fff!important}
+ body>*:not(#print-area){display:none!important}
+ #print-area{display:block!important;--paper:#fffaf0;--card:#fffdf7;--ink:#2b2118;--muted:#7a6a58;--line:#e7dcc8;--shadow:none;color:#2b2118}
+ #print-area *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ #print-area .paper-card,#print-area .menu-paper,#print-area .sheet,#print-area .tech-card{box-shadow:none;max-width:100%;margin:0 auto;position:static;transform:none;opacity:1;break-inside:avoid}
+ #print-area .tech-card{border-radius:8px}
+ #print-area .paper-photo{height:auto;max-height:320px}
+ #print-area button{display:none!important}
+ #print-area .print-footer{text-align:center;margin-top:18px;font-style:italic;color:#7a6a58;font-size:.85rem}
+}

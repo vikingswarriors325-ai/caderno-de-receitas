@@ -292,6 +292,7 @@ function dailyCardHTML(r,opts={}){
    <div class="btn-row">
     <button type="button" class="btn small" data-action="daily-save" data-id="${esc(r.id)}">${saved?"✓ No seu caderno":"Salvar no caderno"}</button>
     <button type="button" class="btn soft small" data-action="daily-share" data-id="${esc(r.id)}">Enviar no WhatsApp</button>
+    <button type="button" class="btn soft small" data-action="daily-print" data-id="${esc(r.id)}">🖨️ Imprimir</button>
     <button type="button" class="icon-circle" data-action="daily-basket" data-id="${esc(r.id)}" aria-label="Criar lista de compras">🧺</button>
     <button type="button" class="btn soft small" data-action="memory-keep" data-kind="daily" data-id="${esc(r.id)}">Guardar em Memória</button>
     ${opts.dismiss?`<button type="button" class="btn soft small" data-action="daily-dismiss" data-id="${esc(r.id)}">Não salvar</button>`:""}
@@ -426,6 +427,7 @@ function openRecipe(page){
  </article>
  <div class="btn-row">
   <button type="button" class="btn" data-action="share-recipe" data-page="${r.page}">Enviar no WhatsApp</button>
+  <button type="button" class="btn soft" data-action="print-recipe" data-page="${r.page}">🖨️ Imprimir</button>
   <button type="button" class="btn soft" data-action="edit-recipe" data-page="${r.page}">✏️ Editar</button>
   <button type="button" class="icon-circle" data-action="recipe-basket" data-page="${r.page}" aria-label="Lista de compras">🧺</button>
   <button type="button" class="btn soft" data-action="memory-keep" data-kind="own" data-id="${r.page}">Guardar em Memória</button>
@@ -454,6 +456,7 @@ function menusHTML(){
  ${S.menus.length?S.menus.map(m=>`<div style="margin-bottom:22px">${menuPaperHTML(m)}
   <div class="btn-row" style="justify-content:center">
    <button type="button" class="btn small" data-action="share-menu" data-id="${m.id}">Enviar no WhatsApp</button>
+   <button type="button" class="btn soft small" data-action="print-menu" data-id="${m.id}">🖨️ Imprimir</button>
    <button type="button" class="btn soft small" data-action="edit-menu" data-id="${m.id}">✏️ Editar</button>
    <button type="button" class="btn soft small" data-action="delete-menu" data-id="${m.id}">🗑️ Apagar</button>
   </div></div>`).join(""):`<div class="card empty"><span class="big">🍽️</span>Nenhum menu ainda. Crie o primeiro para o seu evento.</div>`}`;
@@ -495,6 +498,7 @@ function techniquesHTML(){
  <div class="btn-row" style="justify-content:center">
   <button type="button" class="btn soft small" data-action="tech-style">🎨 Fundo, borda e fonte</button>
   <button type="button" class="btn small" data-action="share-tech" data-id="${esc(front.id)}">Enviar carta no WhatsApp</button>
+  <button type="button" class="btn soft small" data-action="print-tech" data-id="${esc(front.id)}">🖨️ Imprimir</button>
  </div>`:`<div class="card empty"><span class="big">🃏</span>Nenhuma carta nesta categoria.</div>`}`;
 }
 /* ---------- lista de compras ---------- */
@@ -571,6 +575,7 @@ function openList(id){
  <div class="opt-grid">${SHEETS.map(s=>`<button type="button" class="opt-card ${l.sheet===s[0]?"selected":""}" data-action="list-sheet" data-list="${l.id}" data-sheet="${s[0]}"><span class="swatch" style="display:block;background:${s[2]}"></span>${s[1]}</button>`).join("")}</div>
  <div class="btn-row">
   <button type="button" class="btn" data-action="share-list" data-id="${l.id}">Enviar lista no WhatsApp</button>
+  <button type="button" class="btn soft" data-action="print-list" data-id="${l.id}">🖨️ Imprimir</button>
   <button type="button" class="btn soft" data-action="clear-bought" data-id="${l.id}">Limpar os já comprados</button>
  </div>`);
  const total=$("#list-total");
@@ -645,6 +650,7 @@ function openAchievement(id){
  </article>
  <div class="btn-row">
   <button type="button" class="btn" data-action="share-achievement" data-id="${a.id}">Enviar no WhatsApp</button>
+  <button type="button" class="btn soft" data-action="print-achievement" data-id="${a.id}">🖨️ Imprimir</button>
   <button type="button" class="btn soft" data-action="edit-achievement" data-id="${a.id}">✏️ Editar</button>
   <button type="button" class="btn soft" data-action="delete-achievement" data-id="${a.id}">🗑️ Apagar</button>
  </div>`);
@@ -1138,6 +1144,94 @@ async function shareCardImage({title,subtitle,photo,emoji,lines:bodyLines,footer
  }
 }
 
+
+/* ---------- imprimir: só o card/papel do item ---------- */
+function printCard(html){
+ const area=$("#print-area");if(!area)return;
+ area.innerHTML=html+`<div class="print-footer">Caderno de Receitas · Luan Victor Silva Lima</div>`;
+ const cleanup=()=>{area.innerHTML="";window.removeEventListener("afterprint",cleanup)};
+ window.addEventListener("afterprint",cleanup);
+ setTimeout(()=>window.print(),80);
+}
+function dailyPrintHTML(r){
+ const react=dailyReaction(r.id);
+ return `<article class="paper-card">
+  <div class="paper-num">${esc(r.cat||"Receita")}${r.origin?" · "+esc(r.origin):""}</div>
+  <h2>${esc(r.name)}</h2>
+  ${r.pt&&norm(r.pt)!==norm(r.name)?`<div style="text-align:center;font-style:italic;color:var(--muted)">Em português: ${esc(r.pt)}</div>`:""}
+  <div class="paper-meta">
+   <div><span>Preparo</span><b>${esc(r.time||"—")}</b></div>
+   <div><span>Cozimento</span><b>${esc(r.cook||"—")}</b></div>
+   <div><span>Rende</span><b>${esc(r.servings||"—")}</b></div>
+  </div>
+  <div class="paper-emoji">${r.emoji||dishEmoji(r.name)}</div>
+  ${react.loved||react.stars?`<div style="text-align:center;margin-bottom:10px">${react.loved?"❤️ Amei":""}${react.stars?" "+"⭐".repeat(react.stars):""}</div>`:""}
+  <div class="paper-cols">
+   <div><h4>Ingredientes</h4><ul>${(r.ingredients||[]).map(i=>`<li>${esc(i)}</li>`).join("")}</ul></div>
+   <div><h4>Modo de preparo</h4><p>${(r.steps||[]).map((s,i)=>(i+1)+". "+esc(s)).join("\n")}</p></div>
+  </div>
+  ${r.history?`<h4 style="letter-spacing:.1em;text-transform:uppercase;font-size:.85rem;color:var(--accent-dark)">História e origem</h4><p style="line-height:1.65">${esc(r.history)}</p>`:""}
+ </article>`;
+}
+function recipePrintHTML(r){
+ return `<article class="paper-card" style="font-family:${fontFamily(r.font||S.settings.font)}">
+  <div class="paper-num">Receita Nº ${String(r.page).padStart(2,"0")} · ${esc(r.category)}</div>
+  <h2>${esc(r.name)}</h2>
+  <div class="paper-meta">
+   <div><span>Preparo</span><b>${esc(r.prepTime||"—")}</b></div>
+   <div><span>${esc(r.cookLabel||"Cozimento")}</span><b>${esc(r.cookTime||"—")}</b></div>
+   <div><span>Rende</span><b>${esc(r.servings||"—")}</b></div>
+  </div>
+  ${recipePhoto(r)?`<img class="paper-photo" src="${esc(recipePhoto(r))}" alt="${esc(r.name)}">`:`<div class="paper-emoji">${dishEmoji(r.name)}</div>`}
+  <div class="paper-cols">
+   <div><h4>Ingredientes</h4><ul>${lines(r.ingredients).map(i=>`<li>${esc(i)}</li>`).join("")}</ul>
+   ${r.notes?`<h4 style="margin-top:16px">Notas</h4><p>${esc(r.notes)}</p>`:""}</div>
+   <div><h4>Modo de preparo</h4><p>${esc(r.preparation||"")}</p></div>
+  </div>
+ </article>`;
+}
+function techPrintHTML(t){
+ const style=S.technique.style||{};
+ const bg=TECH_BGS.find(b=>b[0]===style.background)||TECH_BGS[0];
+ const border=(TECH_BORDERS.find(b=>b[0]===style.border)||TECH_BORDERS[0])[2];
+ const rating=S.technique.ratings[t.id]||0;
+ return `<article class="card tech-card" style="background:${style.bgImg?`url('${style.bgImg}') center/cover`:bg[2]};border:3px solid ${border};font-family:${fontFamily(style.font||"classica")}">
+  <div class="tech-photo">${t.emoji||"🔪"}</div>
+  <div class="tech-body"><span class="cat-tag">${esc(t.cat)}</span><h3>${esc(t.name)}</h3>
+  <p style="line-height:1.6">${esc(t.what)}</p>
+  <h4>Como fazer</h4><ol style="line-height:1.65">${(t.steps||[]).map(s=>`<li>${esc(s)}</li>`).join("")}</ol>
+  <div class="history-box">👨‍🍳 <b>Dica do chef:</b> ${esc(t.tip||"")}</div>
+  ${rating?`<div style="margin-top:12px">${"⭐".repeat(rating)}</div>`:""}
+  </div></article>`;
+}
+function listPrintHTML(l){
+ const sheet=SHEETS.find(s=>s[0]===l.sheet)||SHEETS[0];
+ const dark=l.sheet==="quadro";
+ return `<article class="sheet" style="background:${sheet[2]};${dark?"color:#f3e9d7":""}">
+  ${l.photo?`<img class="recipe-circle" src="${esc(l.photo)}" alt="">`:`<div class="recipe-circle-emoji">${l.emoji||"🧺"}</div>`}
+  <h3 style="text-align:center;margin:4px 0 14px;font-size:1.4rem">Lista de compras — ${esc(l.name)}</h3>
+  ${l.items.map(i=>`<div class="shop-item ${i.mark==="bought"?"done":""}">
+    <span class="prod">${productEmoji(i.buy)}</span>
+    <span class="txt"><b>${esc(i.buy)}</b>${i.recipe&&norm(i.recipe)!==norm(i.buy)?`<small>na receita: ${esc(i.recipe)}</small>`:""}</span>
+    <span style="font-weight:900;font-size:1.05rem">${i.mark==="bought"?"✓":i.mark==="missed"?"✕":"☐"}</span>
+   </div>`).join("")||`<p class="empty">Lista vazia.</p>`}
+  ${l.total?`<div class="total-box"><span>Total gasto: R$ ${esc(l.total)}</span></div>`:""}
+ </article>`;
+}
+function achievementPrintHTML(a){
+ const row=(label,v)=>`<div class="rate-grid"><span>${label}</span><span>${"★".repeat(v||0)}${"☆".repeat(5-(v||0))}</span></div>`;
+ return `<article class="paper-card" style="font-family:${fontFamily(a.font||"classica")};${a.bg?`background:${a.bg}`:""}">
+  <div style="text-align:center">${a.photo?`<img class="ach-photo" style="width:150px;height:150px" src="${esc(a.photo)}" alt="">`:`<span class="ach-emoji" style="width:150px;height:150px;font-size:4.4rem;margin:0 auto">${dishEmoji(a.name)}</span>`}
+  <h2>${esc(a.name)}</h2>
+  <div style="margin-top:6px"><span class="seal ${a.status==="Fiz"?"fiz":"tentei"}">${esc(a.status||"Tentei")}</span></div>
+  <div class="muted small" style="margin-top:6px">${esc(a.date||"")} ${esc(a.time||"")}</div>
+  <h3 style="font-size:1.6rem;margin:8px 0">Nota geral: ${achievementScore(a)?achievementScore(a).toFixed(1):"—"} ⭐</h3></div>
+  ${a.story?`<p style="line-height:1.65">${esc(a.story)}</p>`:""}
+  ${row("Dificuldade (1 fácil · 5 difícil)",a.dificuldade)}${row("Sabor",a.sabor)}${row("Textura",a.textura)}${row("História",a.historia)}${row("Apresentação",a.apresentacao)}
+  ${(a.reactions||[]).length?`<div style="text-align:center;font-size:1.3rem;margin-top:12px">${a.reactions.join(" ")}</div>`:""}
+ </article>`;
+}
+
 /* ---------- render e navegação ---------- */
 const TABS=[["inicio","🏠","Início"],["receitas","📖","Receitas"],["menus","🍽️","Menus"],["tecnicas","🃏","Técnicas"],["lista","🧺","Lista"],["favoritos","❤️","Favoritos"]];
 function applySettings(){
@@ -1309,6 +1403,9 @@ document.addEventListener("click",async e=>{
   await shareCardImage({title:r.name,subtitle:(r.pt&&norm(r.pt)!==norm(r.name)?"Em português: "+r.pt+" · ":"")+(r.origin||""),emoji:r.emoji||dishEmoji(r.name),
    lines:[`⏱️ ${r.time||""} · 👥 ${r.servings||""}`,react.loved?"❤️ Amei":"",react.stars?"⭐".repeat(react.stars):"",r.history||""]});
  }
+ else if(action==="daily-print"){
+  const r=poolById(el.dataset.id);if(r)printCard(dailyPrintHTML(r));
+ }
  else if(action==="celeb-next"){S.home.celebIndex++;save();render()}
  else if(action==="celeb-prev"){S.home.celebIndex--;save();render()}
  else if(action==="fav-outra"){
@@ -1349,6 +1446,9 @@ document.addEventListener("click",async e=>{
   const r=S.recipes.find(x=>x.page===page);if(!r)return;
   await shareCardImage({title:r.name,subtitle:`Receita Nº ${String(r.page).padStart(2,"0")} · ${r.category}`,photo:recipePhoto(r),emoji:dishEmoji(r.name),
    lines:[`⏱️ Preparo: ${r.prepTime||"—"} · 👥 ${r.servings||"—"}`,lines(r.ingredients).slice(0,7).join(" · "),(r.preparation||"").slice(0,220)]});
+ }
+ else if(action==="print-recipe"){
+  const r=S.recipes.find(x=>x.page===page);if(r)printCard(recipePrintHTML(r));
  }
  else if(action==="new-category"){
   openModal(`<div class="modal-head"><h2>Nova categoria</h2><button class="close-x" data-close aria-label="Fechar">✕</button></div>
@@ -1397,6 +1497,9 @@ document.addEventListener("click",async e=>{
   await shareCardImage({title:m.title||"Menu",subtitle:m.subtitle||"",emoji:"🍽️",
    lines:(m.sections||[]).flatMap(s=>[String(s.title||"").toUpperCase(),...lines(s.items)]).concat(m.closing?[m.closing]:[])});
  }
+ else if(action==="print-menu"){
+  const m=S.menus.find(x=>String(x.id)===String(el.dataset.id));if(m)printCard(menuPaperHTML(m));
+ }
  /* técnicas */
  else if(action==="tech-filter"){S.technique.filter=el.dataset.cat;S.technique.index=0;techHistory=[];save();render()}
  else if(action==="tech-next")techNext();
@@ -1420,6 +1523,9 @@ document.addEventListener("click",async e=>{
   const t=(C.techniques||[]).find(x=>x.id===el.dataset.id);if(!t)return;
   await shareCardImage({title:t.name,subtitle:"Técnica · "+t.cat,emoji:t.emoji||"🔪",
    lines:[t.what,...(t.steps||[]).map((s,i)=>(i+1)+". "+s),"👨‍🍳 Dica do chef: "+(t.tip||"")]});
+ }
+ else if(action==="print-tech"){
+  const t=(C.techniques||[]).find(x=>x.id===el.dataset.id);if(t)printCard(techPrintHTML(t));
  }
  /* lista */
  else if(action==="open-list")openList(el.dataset.id);
@@ -1455,6 +1561,9 @@ document.addEventListener("click",async e=>{
   await shareCardImage({title:"Lista de compras",subtitle:l.name,photo:l.photo,emoji:l.emoji||"🧺",
    lines:l.items.map(i=>(i.mark==="bought"?"✓ ":i.mark==="missed"?"✕ ":"• ")+i.buy).concat(l.total?["Total gasto: R$ "+l.total]:[])});
  }
+ else if(action==="print-list"){
+  const l=S.shoppingLists.find(x=>String(x.id)===String(el.dataset.id));if(l)printCard(listPrintHTML(l));
+ }
  /* favoritos / conquistas / memórias */
  else if(action==="fav-tab"){favTab=el.dataset.tab;render()}
  else if(action==="ach-filter"){achFilter=el.dataset.v;render()}
@@ -1479,6 +1588,9 @@ document.addEventListener("click",async e=>{
    lines:[`Nota geral: ${achievementScore(a)?achievementScore(a).toFixed(1):"—"} ⭐`,
     `Sabor ${"★".repeat(a.sabor||0)} · Textura ${"★".repeat(a.textura||0)} · História ${"★".repeat(a.historia||0)} · Apresentação ${"★".repeat(a.apresentacao||0)}`,
     a.story||""]});
+ }
+ else if(action==="print-achievement"){
+  const a=S.achievements.find(x=>String(x.id)===String(el.dataset.id));if(a)printCard(achievementPrintHTML(a));
  }
  else if(action==="new-folder")folderForm(null);
  else if(action==="edit-folder")folderForm(S.memoryFolders.find(f=>String(f.id)===String(el.dataset.id)));

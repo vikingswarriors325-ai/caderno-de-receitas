@@ -1,4 +1,4 @@
-const CACHE = "caderno-v3-99805465c241";
+const CACHE = "caderno-v4-97d06a4d9137";
 const FILES = ["./index.html", "./styles.css", "./app.js", "./assets.js", "./data-user.js", "./data-content.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./README.md"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)).then(() => self.skipWaiting()));
