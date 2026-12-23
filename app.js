@@ -292,14 +292,44 @@ function celebRecipes(c){
 }
 function applyCelebrationFx(){
  const box=$("#celebration-fx");box.innerHTML="";
- if(!S.settings.celebrationsOn||S.tab!=="inicio")return;
+ if(!S.settings.celebrationsOn)return;
  const c=activeCelebration();if(!c)return;
- const glyphs={natal:["❄️","✨"],reveillon:["✨","🎆"],carnaval:["🎉","🎊"],pascoa:["🥚","🌸"],junina:["🎏","🔥"],namorados:["❤️","💕"],halloween:["🎃","🦇"],criancas:["⭐","🎈"],maes:["🌸","💐"],pais:["⭐","👔"]};
- const g=glyphs[c.theme]||["✨",c.emoji||"🎉"];
- for(let i=0;i<16;i++){
-  const s=document.createElement("span");s.className="fx-piece";s.textContent=g[i%g.length];
-  s.style.left=(i*6.3%100)+"vw";s.style.fontSize=(13+(i%4)*5)+"px";
-  s.style.animationDuration=(9+(i%5)*3)+"s";s.style.animationDelay=(-i*1.7)+"s";
+ const theme=c.theme||"";
+ box.dataset.theme=theme;
+ const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ // fio de luzinhas / bandeirinhas no topo
+ const garlandThemes={natal:"lights",reveillon:"lights",junina:"bunting",carnaval:"bunting",criancas:"bunting",pascoa:"bunting"};
+ if(garlandThemes[theme]){
+  const g=document.createElement("div");g.className="fx-garland "+garlandThemes[theme];g.setAttribute("aria-hidden","true");
+  const colors=["#e63946","#f4a261","#ffd60a","#2a9d8f","#4361ee","#ff5d8f"];
+  for(let i=0;i<18;i++){
+   const b=document.createElement("span");
+   b.className=garlandThemes[theme]==="lights"?"fx-bulb":"fx-flag";
+   b.style.setProperty("--c",colors[i%colors.length]);
+   b.style.animationDelay=(i%2?0.55:0)+"s";
+   g.appendChild(b);
+  }
+  box.appendChild(g);
+ }
+ if(reduced)return;
+ // pecinhas caindo/subindo conforme o tema
+ const confetti=["#e63946","#f4a261","#ffd60a","#2a9d8f","#4361ee","#ff5d8f"];
+ const glyphs={natal:["❄️","❄️","✨"],reveillon:["✨","🎆","⭐"],pascoa:["🌸","🥚","🌷"],junina:["🔥","⭐","🎏"],namorados:["❤️","💕","💗"],halloween:["🎃","🦇","🕸️"],maes:["🌸","💐","🌷"],pais:["⭐","✨"],criancas:["⭐","🎈"],carnaval:["🎉","🎊"]};
+ const confettiThemes=["carnaval","reveillon","criancas"];
+ const riseThemes=["namorados","maes"];
+ const g=glyphs[theme]||["✨",c.emoji||"🎉"];
+ const n=theme==="natal"?26:18;
+ for(let i=0;i<n;i++){
+  const s=document.createElement("span");
+  const isConfetti=confettiThemes.includes(theme)&&i%2===0;
+  s.className="fx-piece"+(isConfetti?" fx-confetti":"")+(riseThemes.includes(theme)?" fx-rise":"");
+  if(isConfetti)s.style.background=confetti[i%confetti.length];
+  else s.textContent=g[i%g.length];
+  s.style.left=((i*37)%100)+"vw";
+  s.style.fontSize=(12+(i%5)*4)+"px";
+  s.style.setProperty("--sway",((i%3)-1)*26+"px");
+  s.style.animationDuration=(8+(i%6)*2.2)+"s";
+  s.style.animationDelay=(-i*1.35)+"s";
   box.appendChild(s);
  }
 }
@@ -307,12 +337,12 @@ function renderLetter(){
  const slot=$("#letter-slot");slot.innerHTML="";
  if(S.tab!=="inicio"||!S.settings.celebrationsOn)return;
  const c=activeCelebration();if(!c)return;
- const pos=S.settings.letterPos||{x:12,y:104};
+ const pos=S.settings.letterPos||{x:2,y:Math.round(innerHeight*0.46)};
  const b=document.createElement("button");
  b.className="float-letter";b.type="button";
- b.style.left=Math.min(pos.x,innerWidth-96)+"px";b.style.top=Math.min(pos.y,innerHeight-190)+"px";
+ b.style.left=Math.min(pos.x,innerWidth-160)+"px";b.style.top=Math.min(pos.y,innerHeight-210)+"px";
  b.setAttribute("aria-label","Abrir cartão de "+c.name);
- b.innerHTML=`<span class="env" style="display:block"><span class="em">${c.emoji||"💌"}</span><span class="nm" style="display:block">${esc(c.name)}</span></span><span class="days">${c.days===0?"É hoje!":c.days===1?"Falta 1 dia":"Faltam "+c.days+" dias"}</span>`;
+ b.innerHTML=`<span class="env" style="display:block"><span class="holly" aria-hidden="true">🌿🍒</span><span class="nm" style="display:block">${esc(c.name)}</span><span class="open-hint">✉ Toque para abrir</span></span><span class="days">${c.days===0?"É hoje!":c.days===1?"Falta 1 dia":"Faltam "+c.days+" dias"}</span>`;
  let drag=null;
  b.addEventListener("pointerdown",e=>{drag={x:e.clientX,y:e.clientY,left:b.offsetLeft,top:b.offsetTop,moved:false};b.setPointerCapture(e.pointerId)});
  b.addEventListener("pointermove",e=>{
@@ -320,7 +350,7 @@ function renderLetter(){
   const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
   if(Math.abs(dx)+Math.abs(dy)>8)drag.moved=true;
   if(drag.moved){
-   b.style.left=Math.max(4,Math.min(innerWidth-94,drag.left+dx))+"px";
+   b.style.left=Math.max(2,Math.min(innerWidth-158,drag.left+dx))+"px";
    b.style.top=Math.max(4,Math.min(innerHeight-196,drag.top+dy))+"px";
   }
  });
@@ -338,7 +368,7 @@ function openCelebrationCard(c){
  const model=models[S.settings.christmasModel%Math.max(1,models.length)];
  openModal(`
   <div class="modal-head"><h2>${c.emoji||"💌"} ${esc(c.name)}</h2><button class="close-x" data-close aria-label="Fechar">✕</button></div>
-  <div class="xmas-card" ${isNatal&&model?`style="background-image:url('${esc(model.src)}')"`:`style="background:linear-gradient(160deg,#fdf3d8,#f3e2ba)"`}>
+  <div class="xmas-card letter-open-anim" ${isNatal&&model?`style="background-image:url('${esc(model.src)}')"`:`style="background:linear-gradient(160deg,#fdf3d8,#f3e2ba)"`}>
    <div class="msg">${esc(c.message||"Que esta data traga sabor, carinho e a mesa cheia de quem você ama.")}</div>
   </div>
   <p class="muted" style="text-align:center">${c.days===0?"É hoje! 🎉":c.days===1?"Falta 1 dia":("Faltam "+c.days+" dias")}</p>
@@ -360,14 +390,14 @@ function profileHTML(){
    <button type="button" class="profile-photo-wrap" data-action="edit-profile" style="border:0;background:transparent;padding:0" aria-label="Editar perfil">
     ${profilePhotoSrc()?`<img class="profile-photo" src="${esc(profilePhotoSrc())}" alt="Sua foto">`:`<span class="profile-photo" style="display:grid;place-items:center;font-size:2.6rem;background:#fff8ea">👨‍🍳</span>`}
     ${frameSrc()?`<img class="profile-frame" src="${esc(frameSrc())}" alt="">`:""}
-    <span class="profile-stars">★<span class="mid">★</span>★</span>
+    <span class="profile-camera" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="#fff" stroke-width="2"><path d="M4 8h3l2-2h6l2 2h3v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg></span><span class="profile-stars">★<span class="mid">★</span>★</span>
    </button>
    <div class="profile-main" style="font-family:${fontFamily(S.profile.font)}">
     <button type="button" class="name-plate" data-action="edit-profile" style="border:0;background:transparent;padding:0" aria-label="Editar perfil">
      ${plateSrc()?`<img src="${esc(plateSrc())}" alt="">`:""}
      <span class="pname">${esc(S.profile.name||"Victor")}</span>
     </button>
-    ${S.profile.role?`<div><span class="role-plate">${esc(S.profile.role)}</span></div>`:""}
+    ${S.profile.role?`<div><span class="role-plate">${plateSrc()?`<img src="${esc(plateSrc())}" alt="">`:""}<b>${esc(S.profile.role)}</b></span></div>`:""}
     ${S.profile.subtitle?`<p class="profile-phrase">${esc(S.profile.subtitle)}</p>`:""}
    </div>
   </div>
@@ -454,12 +484,16 @@ function homeHTML(){
  if(!tech&&techs.length){tech=techs[seededIndex("tech-"+todayKey(),techs.length)];S.home.techId=tech.id}
  const tips=C.tips||[];
  const tip=tips.length?tips[((S.home.tipIndex%tips.length)+tips.length)%tips.length]:"";
+ const weekday=new Date().toLocaleDateString("pt-BR",{weekday:"long"});
  return `${profileHTML()}
- <h2 class="section-title">🍽️ Receita do dia</h2>
+ <div class="daily-head">
+  <h2 class="section-title daily-title"><svg class="cal-ic" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M7 14h3M7 17h3M14 14h3"/></svg>Receita do dia</h2>
+  <span class="weekday">${esc(weekday.charAt(0).toUpperCase()+weekday.slice(1))}</span>
+ </div>
  <div class="daily-tools">
-  <button type="button" class="liked-btn" data-action="open-liked" aria-label="Receitas curtidas">❤️<span class="count">${lovedCount}</span></button>
-  <button type="button" class="btn soft small" data-action="daily-back" ${S.daily.history.length?"":"disabled style='opacity:.45'"}>↩ Voltar receita</button>
-  <span class="muted small">${pool().length} receitas para descobrir</span>
+  <p class="daily-sub">Sorteada de ${pool().length} receitas do mundo todo para o dia</p>
+  <button type="button" class="back-recipe-btn" data-action="daily-back" ${S.daily.history.length?"":"disabled style='opacity:.45'"}><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 14 4 9l5-5"/><path d="M4 9h9a7 7 0 0 1 0 14h-3"/></svg>Voltar receita</button>
+  <button type="button" class="liked-btn" data-action="open-liked" aria-label="Receitas curtidas"><span class="liked-heart">❤️</span><span class="count">${lovedCount}</span></button>
  </div>
  ${dailyCardHTML(daily,{outra:true,dismiss:true})}
  ${celeb&&celebList.length?`<h2 class="section-title">${celeb.emoji||"🎉"} Receitas de ${esc(celeb.name)}</h2>
@@ -1367,7 +1401,8 @@ function achievementPrintHTML(a){
 }
 
 /* ---------- render e navegação ---------- */
-const TABS=[["inicio","🏠","Início"],["receitas","📖","Receitas"],["menus","🍽️","Menus"],["tecnicas","🃏","Técnicas"],["lista","🧺","Lista"],["favoritos","❤️","Favoritos"]];
+const NAV_ICONS={"inicio": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 11 12 4l8 7\"/><path d=\"M6 9.5V20h12V9.5\"/><path d=\"M10 20v-5h4v5\"/></svg>", "receitas": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 6c-2-1.6-4.5-2-8-2v14c3.5 0 6 .4 8 2 2-1.6 4.5-2 8-2V4c-3.5 0-6 .4-8 2z\"/><path d=\"M12 6v14\"/></svg>", "menus": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\"><path d=\"M7 3v7M4.5 3v4a2.5 2.5 0 0 0 5 0V3M7 10v11\"/><path d=\"M17 3c-1.8 1.5-2.5 4-2.5 6.5 0 2 .8 3 2.5 3V21M17 3v18\"/></svg>", "tecnicas": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linejoin=\"round\"><path d=\"m12 4 9 4.5-9 4.5-9-4.5z\"/><path d=\"m3.5 12.5 8.5 4.2 8.5-4.2\"/><path d=\"m3.5 16.5 8.5 4.2 8.5-4.2\"/></svg>", "lista": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 10h14l-1.4 9a2 2 0 0 1-2 1.7H8.4a2 2 0 0 1-2-1.7z\"/><path d=\"M8.5 10 12 4l3.5 6\"/><path d=\"M9.5 14v3M14.5 14v3\"/></svg>", "favoritos": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linejoin=\"round\"><path d=\"M12 20.5S4 15.5 4 9.8A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 8 2.8c0 5.7-8 10.7-8 10.7z\"/></svg>"};
+const TABS=[["inicio","","Início"],["receitas","","Receitas"],["menus","","Menus"],["tecnicas","","Técnicas"],["lista","","Lista"],["favoritos","","Favoritos"]];
 function applySettings(){
  document.body.classList.toggle("dark",S.settings.theme==="escuro");
  document.documentElement.style.setProperty("--accent",S.settings.color||"#146c38");
@@ -1383,7 +1418,7 @@ function applySettings(){
  wp.style.filter=`brightness(${S.settings.wallBrightness||100}%)`;
 }
 function renderNav(){
- $("#bottom-nav").innerHTML=TABS.map(([id,ic,label])=>`<button type="button" class="${S.tab===id?"active":""}" data-action="tab" data-tab="${id}"><span class="ic">${ic}</span>${label}${id==="lista"&&S.shoppingLists.length?`<span class="badge">${S.shoppingLists.length}</span>`:""}</button>`).join("");
+ $("#bottom-nav").innerHTML=TABS.map(([id,ic,label])=>`<button type="button" class="${S.tab===id?"active":""}" data-action="tab" data-tab="${id}"><span class="ic">${NAV_ICONS[id]||ic}</span>${label}${id==="lista"&&S.shoppingLists.length?`<span class="badge">${S.shoppingLists.length}</span>`:""}</button>`).join("");
  $("#nova-btn").style.display="flex";
 }
 function render(){
@@ -1396,6 +1431,9 @@ function render(){
  else if(S.tab==="lista")app.innerHTML=listsHTML();
  else app.innerHTML=favoritesHTML();
  renderNav();renderLetter();applyCelebrationFx();
+ app.dataset.tab=S.tab;
+ app.classList.remove("screen-enter");void app.offsetWidth;app.classList.add("screen-enter");
+ [...app.children].forEach((el,i)=>{el.style.setProperty("--rise-delay",Math.min(i,14)*55+"ms");el.classList.add("rise-in")});
  const search=$("#recipe-search");
  if(search)search.addEventListener("input",e=>{
   S.recipeSearch=e.target.value;
@@ -1422,7 +1460,7 @@ function bindTechDrag(){
   if(!start)return;
   const dx=e.clientX-start.x;start=null;
   card.style.transform="";
-  if(Math.abs(dx)>80)techNext();
+  if(Math.abs(dx)>80){card.dataset.throwDir=dx<0?"left":"right";techNext()}
  });
  card.addEventListener("pointercancel",()=>{start=null;card.style.transform=""});
 }
@@ -1445,9 +1483,10 @@ function techDeck(){
 }
 function techNext(){
  const deck=techDeck();if(!deck.length)return;
- techHistory.push(S.technique.index);
- S.technique.index=(S.technique.index+1)%deck.length;
- save();render();
+ const advance=()=>{techHistory.push(S.technique.index);S.technique.index=(S.technique.index+1)%deck.length;save();render()};
+ const card=$("#tech-front");
+ if(card&&!card.style.transform&&!matchMedia("(prefers-reduced-motion: reduce)").matches){card.classList.add(card.dataset.throwDir==="left"?"tech-throw-left":"tech-throw");setTimeout(advance,230)}
+ else advance();
 }
 function openTechStyle(){
   const st=S.technique.style;
@@ -1499,7 +1538,12 @@ document.addEventListener("click",async e=>{
  else if(action==="daily-outra"){
   const cur=ensureDaily();
   const avail=pool().filter(r=>r.id!==cur.id&&!S.daily.dismissed.includes(r.id));
-  if(avail.length){S.daily.history.push(cur.id);S.daily.id=avail[Math.floor(Math.random()*avail.length)].id;save();render()}
+  if(avail.length){
+   const swap=()=>{S.daily.history.push(cur.id);S.daily.id=avail[Math.floor(Math.random()*avail.length)].id;save();render()};
+   const card=el.closest(".daily-card");
+   if(card&&!matchMedia("(prefers-reduced-motion: reduce)").matches){card.classList.add("card-flip-out");setTimeout(swap,190)}
+   else swap();
+  }
  }
  else if(action==="daily-back"){
   const prev=S.daily.history.pop();
