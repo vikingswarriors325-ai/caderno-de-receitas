@@ -1,4 +1,4 @@
-const CACHE = "caderno-v16-analise-completa";
+const CACHE = "caderno-v17-sem-receita-do-dia";
 const PHOTO_CACHE = "caderno-fotos-v1";
 const PHOTO_LIMIT = 400;
 const FILES = ["./index.html", "./styles.css", "./app.js", "./assets.js", "./data-user.js", "./data-content.js", "./manifest.json", "./icon-192.png", "./icon-512.png"];

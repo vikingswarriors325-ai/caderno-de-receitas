@@ -1,6 +1,6 @@
 # Caderno de Receitas — aplicativo instalável
 
-Aplicativo do **Caderno de Receitas**, de **Luan Victor Silva Lima**, igual ao Caderno criado no Muse: perfil com bordas, placas e desenhos do topo, Receita do dia, receitas, menus, técnicas, lista de compras, favoritos, conquistas, memórias e comemorações do calendário.
+Aplicativo do **Caderno de Receitas**, de **Luan Victor Silva Lima**, igual ao Caderno criado no Muse: perfil com bordas, placas e desenhos do topo, receitas, menus, técnicas, lista de compras, favoritos, conquistas, memórias e comemorações do calendário.
 
 ## Como atualizar no GitHub
 

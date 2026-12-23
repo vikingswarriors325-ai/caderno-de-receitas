@@ -58,22 +58,10 @@ h1,h2,h3{font-family:"Playfair Display",Georgia,serif}
 .page-head{display:flex;align-items:center;gap:10px;margin:6px 0 8px}
 .page-head h1{margin:0;font-size:1.7rem;flex:1}
 .page-head .dots-btn{position:static}
-/* receita do dia / cards grandes */
-.daily-card{position:relative;padding:0;overflow:visible;margin-bottom:34px}
-.daily-photo{width:100%;height:270px;object-fit:cover;border-radius:20px 20px 0 0;display:block}
-.daily-emoji-photo{height:270px;border-radius:20px 20px 0 0;display:grid;place-items:center;font-size:7rem;background:linear-gradient(145deg,#f7e8c9,#e9d3a3)}
-body.dark .daily-emoji-photo{background:linear-gradient(145deg,#3a2d1c,#241a10)}
-.daily-body{padding:16px 18px 30px}
-.daily-body h3{margin:2px 0 4px;font-size:1.55rem}
+/* cards grandes */
+.fav-emoji-photo{height:270px;border-radius:20px 20px 0 0;display:grid;place-items:center;font-size:7rem;background:linear-gradient(145deg,#f7e8c9,#e9d3a3)}
+body.dark .fav-emoji-photo{background:linear-gradient(145deg,#3a2d1c,#241a10)}
 .meta-line{color:var(--muted);font-size:.92rem;display:flex;gap:14px;flex-wrap:wrap;margin:6px 0}
-.outra-btn{position:absolute;left:50%;transform:translate(-50%,50%);bottom:0;width:76px;height:76px;border-radius:50%;border:4px solid var(--bg);background:var(--accent);color:#fff;font-weight:900;box-shadow:var(--shadow);z-index:3}
-.outra-btn:active{transform:translate(-50%,50%) scale(.95)}
-.daily-tools{display:flex;align-items:center;gap:10px;margin:2px 0 10px}
-.liked-btn{width:46px;height:46px;border-radius:50%;background:transparent;border:1.5px solid var(--muted);position:relative;font-size:1.15rem}
-.liked-btn .count{position:absolute;top:-6px;right:-6px;background:#c62828;color:#fff;border-radius:999px;font-size:.72rem;font-weight:900;padding:1px 7px}
-.history-box{background:var(--paper);border:1px dashed var(--gold);border-radius:14px;padding:12px 14px;margin-top:10px;line-height:1.55}
-.gloss-term{background:none;border:0;border-bottom:2px dotted var(--gold);padding:0;font-weight:700;color:inherit}
-.swipe-row{display:flex;align-items:center;justify-content:space-between;margin-top:8px}
 .dots-ind{display:flex;gap:6px;justify-content:center;margin-top:10px}
 .dots-ind span{width:8px;height:8px;border-radius:50%;background:var(--line)}
 .dots-ind span.on{background:var(--accent)}
@@ -255,12 +243,9 @@ main .rise-in{animation:riseIn .55s cubic-bezier(.22,.9,.32,1) both;animation-de
 .recipe-card:active,.folder-card:active,.ach-card:active{transform:scale(.975)}
 .recipe-card .ph,.recipe-card .emoji-ph{transition:transform .45s ease}
 @media(hover:hover){.recipe-card:hover .ph,.recipe-card:hover .emoji-ph{transform:scale(1.06)}}
-.daily-card{transition:transform .25s ease,box-shadow .25s ease}
-.daily-photo,.daily-emoji-photo{transition:transform .6s ease}
-@keyframes cardFlipOut{to{transform:perspective(900px) rotateY(88deg) scale(.96);opacity:.25}}
-.daily-card.card-flip-out{animation:cardFlipOut .2s ease-in both;transform-origin:center}
+.fav-emoji-photo{transition:transform .6s ease}
 @keyframes heartPop{0%{transform:scale(1)}40%{transform:scale(1.45) rotate(-8deg)}70%{transform:scale(.9)}100%{transform:scale(1)}}
-.heart-btn:active,.liked-btn:active{animation:heartPop .45s ease}
+.heart-btn:active{animation:heartPop .45s ease}
 .stars button{transition:transform .18s ease,color .18s ease}
 .stars button:active{transform:scale(1.5) rotate(-10deg)}
 .stars button.on{animation:starGlow 1.8s ease-in-out infinite}
@@ -281,8 +266,6 @@ main .rise-in{animation:riseIn .55s cubic-bezier(.22,.9,.32,1) both;animation-de
 #nova-btn{animation:novaPulse 2.6s ease-in-out infinite}
 @keyframes novaPulse{0%,100%{transform:scale(1);box-shadow:0 10px 24px rgba(0,0,0,.32),0 0 0 0 color-mix(in srgb,var(--accent) 45%,transparent)}50%{transform:scale(1.05);box-shadow:0 12px 28px rgba(0,0,0,.34),0 0 0 13px transparent}}
 #nova-btn:active{animation:none;transform:scale(.92)}
-.outra-btn{transition:transform .2s cubic-bezier(.34,1.56,.64,1)}
-.outra-btn:active{transform:translate(-50%,50%) scale(.9) rotate(-6deg)}
 /* perfil: borda com brilho, estrelas brilhando, topo respirando */
 .profile-photo-wrap{animation:profileFloat 5s ease-in-out infinite}
 @keyframes profileFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
@@ -370,30 +353,11 @@ main{padding-top:0}
 .profile-phrase{margin:8px 0 0;font-size:.86rem;font-style:normal;font-weight:500;color:#fffdf4;text-shadow:0 1px 6px rgba(40,25,5,.75),0 0 3px rgba(40,25,5,.6);white-space:nowrap}
 .dots-btn{background:rgba(90,75,55,.45);color:#fff;backdrop-filter:blur(3px);width:52px;height:52px;font-size:1.45rem;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 .page-head .dots-btn{background:rgba(90,75,55,.35)}
-/* Receita do dia igual ao print */
+/* Início */
 .section-title{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#14532d;font-weight:800;letter-spacing:-.01em}
 body.dark .section-title{color:#8fd0a5}
-.daily-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-top:6px}
-.daily-title{margin:0;font-size:1.85rem;display:flex;align-items:center;gap:10px;color:#14532d}
-.daily-title .cal-ic{flex:none}
-.daily-title{flex:1;min-width:0}.weekday{display:block;flex:none;margin-left:auto;color:#6d5c43;font-size:.95rem;padding-bottom:5px;white-space:nowrap;text-align:right}
-.daily-tools{display:flex;align-items:center;gap:12px;margin:8px 0 14px}
-.daily-sub{flex:1;margin:0;color:#6d5c43;font-style:italic;line-height:1.45;font-size:.98rem}
-.back-recipe-btn{flex:none;display:flex;align-items:center;gap:8px;border:1.5px solid rgba(120,95,60,.4);background:rgba(255,253,247,.45);color:#5a4630;border-radius:999px;padding:13px 20px;font-weight:700;font-size:.98rem}
-.liked-btn{flex:none;width:58px;height:58px;border-radius:50%;border:1.5px solid rgba(120,95,60,.4);background:rgba(255,253,247,.45);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;line-height:1.05}
-.liked-btn .liked-heart{font-size:1.25rem}
-.liked-btn .count{position:static;background:none;color:#5a4630;font-size:.8rem;font-weight:800;padding:0}
 /* card da receita */
-.daily-card{border-radius:26px;box-shadow:0 12px 32px rgba(74,52,20,.22);overflow:visible}
-.daily-photo,.daily-emoji-photo{height:330px;border-radius:26px 26px 0 0}
-.daily-card .cat-tag{position:absolute;top:16px;left:16px;z-index:3;background:rgba(20,16,10,.82);color:#fff;padding:8px 18px;font-size:.8rem;letter-spacing:.14em}
-.daily-body{background:#fffdf8;border-radius:0 0 26px 26px;padding:18px 20px 34px}
-body.dark .daily-body{background:var(--card)}
-.daily-body h3{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:850;font-size:1.9rem;letter-spacing:-.015em;margin:0 0 8px}
-.daily-body .meta-line{font-size:.98rem;color:#5f5040;gap:18px}
-.daily-body .stars button{font-size:2rem;padding:2px 3px}
-.daily-body .btn.small[data-action="daily-love"]{border:1.5px solid rgba(120,95,60,.45);background:#fffdf8;color:#2b2118;border-radius:999px;padding:12px 26px;font-size:1.05rem;box-shadow:none}
-body.dark .daily-body .btn.small[data-action="daily-love"]{background:var(--card);color:var(--ink)}
+.fav-emoji-photo{height:330px;border-radius:26px 26px 0 0}
 /* cartinha vintage do Natal */
 .float-letter{width:132px}
 .float-letter .env{position:relative;background:linear-gradient(155deg,#f7ecd4,#e9d9b8 60%,#dfc99e);border:1px solid #c9ae7c;border-radius:9px;padding:9px 10px 8px 29px;text-align:left;color:#6b4e24;box-shadow:0 10px 22px rgba(74,52,20,.35)}
@@ -420,16 +384,13 @@ body.dark #bottom-nav button.active .ic{background:#1d8a4a;color:#fff}
 @media(max-width:420px){
  .profile-photo-wrap{width:100px;height:100px}
  .profile-phrase{font-size:.8rem}
- .daily-title{font-size:1.6rem}
- .back-recipe-btn{padding:11px 14px;font-size:.9rem}
- .daily-sub{font-size:.9rem}
- .daily-photo,.daily-emoji-photo{height:290px}
+.fav-emoji-photo{height:290px}
 }
 
 /* ===== DIREÇÃO DE ARTE v9: rico e com vida, igual ao Caderno original ===== */
 /* tipografia: interface forte e moderna; serifada só no papel/menu */
 body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif}
-.page-head h1,.section-title,.recipe-card h3,.folder-card h3,.ach-card h3,.tech-body h3,.daily-body h3,.tabs button,.chip,.btn,.back-recipe-btn,#bottom-nav button,.opt-card,.menu-list button,.profile-tabs button{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.page-head h1,.section-title,.recipe-card h3,.folder-card h3,.ach-card h3,.tech-body h3,.tabs button,.chip,.btn,#bottom-nav button,.opt-card,.menu-list button,.profile-tabs button{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .page-head h1{font-size:2rem;font-weight:850;letter-spacing:-.02em;color:#14532d;text-shadow:0 1px 0 rgba(255,253,247,.8)}
 body.dark .page-head h1{color:#8fd0a5;text-shadow:none}
 .section-title{font-size:1.65rem;font-weight:850;color:#14532d}
@@ -451,14 +412,12 @@ body.dark .recipe-card .body{background:linear-gradient(180deg,#2b2118,#241b12)}
 .basket-btn,.trash-btn{width:36px;height:36px;bottom:10px}
 .basket-btn{right:52px;background:linear-gradient(160deg,#1d7a43,#14532d)}
 /* foto de reserva rica (quando a foto real ainda não chegou): prato ilustrado, nunca bege liso */
-.daily-emoji-photo,.recipe-card .emoji-ph,.tech-photo,.paper-emoji,.ach-emoji,.sheet .recipe-circle-emoji{background:
+.fav-emoji-photo,.recipe-card .emoji-ph,.tech-photo,.paper-emoji,.ach-emoji,.sheet .recipe-circle-emoji{background:
  radial-gradient(circle at 50% 46%,rgba(255,253,247,.95) 0 26%,rgba(243,229,200,.9) 27% 34%,transparent 35%),
  radial-gradient(circle at 18% 22%,rgba(255,255,255,.55),transparent 42%),
  radial-gradient(circle at 84% 80%,rgba(200,162,74,.35),transparent 46%),
  linear-gradient(150deg,#f8ead0,#ecd3a0 55%,#dfc084)}
-.daily-emoji-photo{font-size:8.5rem;text-shadow:0 14px 28px rgba(74,52,20,.35)}
-.daily-card{border:1px solid rgba(200,162,74,.5)}
-.daily-body{background:linear-gradient(180deg,#fffef9,#fdf3dc)}
+.fav-emoji-photo{font-size:8.5rem;text-shadow:0 14px 28px rgba(74,52,20,.35)}
 /* menus: papel de evento com moldura dourada e folhas */
 .menu-paper{border:1px solid rgba(200,162,74,.55);box-shadow:0 16px 38px rgba(74,52,20,.28);border-radius:10px}
 .menu-paper:before{content:"";position:absolute;inset:12px;border:1.5px solid rgba(200,162,74,.75);border-radius:6px;pointer-events:none}
@@ -527,36 +486,10 @@ main{padding:0 14px 110px}
 .section-head-row{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
 .section-side{color:#6d5c43;font-size:.8rem;white-space:nowrap}
 .heart-red{color:#c62828}
-.daily-head{margin-top:8px}
-.daily-title{font-size:1.42rem;gap:8px}
-.daily-title .cal-ic{width:24px;height:24px}
-.weekday{font-size:.84rem}
-.daily-tools{gap:9px;margin:6px 0 12px}
-.daily-sub{font-size:.88rem}
-.back-recipe-btn{padding:10px 15px;font-size:.88rem;background:rgba(255,253,247,.55)}
-.liked-btn{width:50px;height:50px;background:transparent;border-color:rgba(120,95,60,.45)}
-.liked-btn .liked-heart{font-size:1.05rem}
-.liked-btn .count{font-size:.74rem}
-.daily-card{border-radius:20px;margin-bottom:40px}
-.daily-photo,.daily-emoji-photo{height:238px;border-radius:20px 20px 0 0}
-.daily-emoji-photo{font-size:6rem}
-.daily-card .cat-tag{top:12px;left:12px;padding:6px 14px;font-size:.72rem}
-.daily-body{padding:14px 16px 30px;border-radius:0 0 20px 20px}
-.daily-body h3{font-size:1.42rem}
-.daily-body .meta-line{font-size:.86rem;gap:13px}
-.daily-body .stars button{font-size:1.55rem}
-.daily-body .btn.small[data-action="daily-love"]{padding:9px 20px;font-size:.95rem}
-.history-details{margin-top:12px}
-.history-details summary{list-style:none;cursor:pointer;border:1.5px solid rgba(160,135,95,.45);background:rgba(255,253,247,.7);border-radius:999px;padding:12px 18px;font-weight:700;font-size:.95rem;display:flex;justify-content:space-between;align-items:center}
-.history-details summary::-webkit-details-marker{display:none}
-.daily-actions{display:grid;grid-template-columns:1fr 1.25fr;gap:10px;margin-top:10px}
-.daily-actions .btn{padding:13px 10px;font-size:.95rem;border-radius:999px}
+.fav-emoji-photo{height:238px;border-radius:20px 20px 0 0}
+.fav-emoji-photo{font-size:6rem}
 .whatsapp-btn{width:100%;margin-top:10px;padding:15px;font-size:1.02rem;border-radius:999px;background:linear-gradient(160deg,#25c05a,#17a34a);box-shadow:0 7px 18px rgba(23,163,74,.35)}
 .memory-btn{width:100%;margin-top:10px;padding:13px;border-radius:999px}
-.outra-btn{width:64px;height:64px;font-size:.92rem}
-.swipe-row{align-items:center;margin:-22px 0 4px}
-.swipe-arrow{width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,253,247,.92);box-shadow:0 4px 14px rgba(74,52,20,.22);font-size:1.35rem;color:#5a4630}
-.swipe-pos{color:#6d5c43;font-size:.82rem}
 .empty.fav-empty{background:#fffdf8;border:1px solid rgba(200,162,74,.35);border-radius:20px;padding:30px 22px;color:#5f5040}
 .empty.fav-empty .big{font-size:2.6rem;animation:none;filter:none;color:#a08b6d}
 .empty-title{display:block;font-size:1.02rem;color:#2b2118;margin:4px 0 6px}
@@ -651,7 +584,7 @@ main{padding:0 14px 110px}
 .font-card span{font-size:.8rem;color:#6d5c43;line-height:1.4;display:block}
 .sticky-save{background:linear-gradient(transparent,#fffdf8 32%)}
 .sticky-save .btn{padding:15px;border-radius:999px}
-@media(max-width:420px){.profile-photo-wrap{width:86px;height:86px}.daily-photo,.daily-emoji-photo{height:218px}.deck{min-height:540px}}
+@media(max-width:420px){.profile-photo-wrap{width:86px;height:86px}.deck{min-height:540px}}
 
 /* correções Vitor: cor das letras do menu + Visual discreto */
 .menu-paper h2,.menu-paper h4,.menu-paper .sub,.menu-paper .items,.menu-paper .closing{color:inherit}
@@ -679,10 +612,6 @@ main{padding:0 14px 110px}
 .modal-sheet.celeb-sheet .modal-head h2{color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.6)}
 .xmas-models .opt-card{background:rgba(255,253,248,.92)}
 
-/* Voltar receita: círculo transparente igual ao das curtidas */
-.daily-tools{justify-content:flex-end;gap:10px}
-.back-recipe-btn{flex:none;width:50px;height:50px;border-radius:50%;border:1.5px solid rgba(120,95,60,.45);background:transparent;color:#5a4630;display:flex;align-items:center;justify-content:center;padding:0}
-.back-recipe-btn:disabled{opacity:.45}
 
 /* QA Play Store: tema escuro legível + neve mais leve sobre o texto */
 .fx-piece{opacity:.5}
@@ -710,7 +639,6 @@ body.dark .role-chips .chip{background:#2c2318}
 body.dark .sticky-save{background:linear-gradient(transparent,#241d17 32%)}
 body.dark .font-card span{color:#b8a78d}
 body.dark .muted{color:#b8a78d}
-body.dark .back-recipe-btn{color:#e8dcc4;border-color:rgba(200,162,74,.5)}
 body.dark .menus-head .visual-btn{background:rgba(44,35,24,.6);color:rgba(232,220,196,.75);border-color:rgba(200,162,74,.3)}
 
 #confirm-root .modal-back{z-index:80}
