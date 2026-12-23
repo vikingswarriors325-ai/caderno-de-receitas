@@ -337,10 +337,19 @@ function renderLetter(){
  const slot=$("#letter-slot");slot.innerHTML="";
  if(S.tab!=="inicio"||!S.settings.celebrationsOn)return;
  const c=activeCelebration();if(!c)return;
- const pos=S.settings.letterPos||{x:2,y:Math.round(innerHeight*0.46)};
  const b=document.createElement("button");
  b.className="float-letter";b.type="button";
- b.style.left=Math.min(pos.x,innerWidth-160)+"px";b.style.top=Math.min(pos.y,innerHeight-210)+"px";
+ // Posição padrão igual ao Caderno original: cartinha pequena à esquerda,
+ // sobre o subtítulo/borda superior do card da Receita do dia, sem cobrir
+ // foto, placas nem frase do perfil. Posição salva antiga sobre o perfil é ignorada.
+ const profileEl=document.querySelector(".profile-top");
+ const cardEl=document.querySelector(".daily-card");
+ const profileBottom=profileEl?profileEl.getBoundingClientRect().bottom:0;
+ const defaultY=cardEl?Math.round(cardEl.getBoundingClientRect().top-52):Math.round(innerHeight*0.46);
+ let pos=S.settings.letterPos;
+ if(!pos||typeof pos.x!=="number"||typeof pos.y!=="number"||pos.y<profileBottom-8)pos={x:4,y:defaultY};
+ b.style.left=Math.max(2,Math.min(pos.x,innerWidth-136))+"px";
+ b.style.top=Math.max(profileBottom-8,Math.min(pos.y,innerHeight-150))+"px";
  b.setAttribute("aria-label","Abrir cartão de "+c.name);
  b.innerHTML=`<span class="env" style="display:block"><span class="holly" aria-hidden="true">🌿🍒</span><span class="nm" style="display:block">${esc(c.name)}</span><span class="open-hint">✉ Toque para abrir</span></span><span class="days">${c.days===0?"É hoje!":c.days===1?"Falta 1 dia":"Faltam "+c.days+" dias"}</span>`;
  let drag=null;
@@ -350,8 +359,8 @@ function renderLetter(){
   const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
   if(Math.abs(dx)+Math.abs(dy)>8)drag.moved=true;
   if(drag.moved){
-   b.style.left=Math.max(2,Math.min(innerWidth-158,drag.left+dx))+"px";
-   b.style.top=Math.max(4,Math.min(innerHeight-196,drag.top+dy))+"px";
+   b.style.left=Math.max(2,Math.min(innerWidth-136,drag.left+dx))+"px";
+   b.style.top=Math.max(4,Math.min(innerHeight-150,drag.top+dy))+"px";
   }
  });
  b.addEventListener("pointerup",()=>{
@@ -999,7 +1008,7 @@ function profilePreviewHTML(p){
    </div>
    <div class="profile-main" style="font-family:${fontFamily(p.font)}">
     <span class="name-plate">${plate?`<img src="${esc(plate.src)}" alt="">`:""}<span class="pname">${esc(p.name||"Victor")}</span></span>
-    ${p.role?`<div><span class="role-plate">${esc(p.role)}</span></div>`:""}
+    ${p.role?`<div><span class="role-plate">${plate?`<img src="${esc(plate.src)}" alt="">`:""}<b>${esc(p.role)}</b></span></div>`:""}
     ${p.subtitle?`<p class="profile-phrase">${esc(p.subtitle)}</p>`:""}
    </div>
   </div></section>`;

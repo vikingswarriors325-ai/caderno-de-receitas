@@ -363,7 +363,7 @@ main{padding-top:0}
 .profile-main{padding-top:0}
 .name-plate{width:min(100%,360px)}
 .name-plate .pname{color:#ecc97e;font-size:clamp(1.35rem,6.4vw,1.95rem);text-shadow:0 2px 5px rgba(0,0,0,.85),0 0 14px rgba(232,201,126,.35);letter-spacing:.02em}
-.role-plate{position:relative;display:block;width:min(72%,250px);aspect-ratio:4.6/1;margin:2px auto 0;background:none;border:0;padding:0;box-shadow:none;animation:none}
+.role-plate{position:relative;display:block;width:min(72%,250px);aspect-ratio:4.6/1;margin:2px auto 0;background:linear-gradient(180deg,#1a1409,#050505 55%,#171106);border:1.5px solid #c8a24a;border-radius:999px;padding:0;box-shadow:inset 0 0 0 2px rgba(236,201,126,.35),0 3px 10px rgba(0,0,0,.45);animation:none}
 .role-plate:before,.role-plate:after{content:none}
 .role-plate img{position:absolute;inset:0;width:100%;height:100%;object-fit:fill}
 .role-plate b{position:absolute;inset:0;display:grid;place-items:center;color:#ecc97e;font-size:1.02rem;letter-spacing:.03em;text-shadow:0 2px 5px rgba(0,0,0,.85)}
@@ -376,7 +376,7 @@ body.dark .section-title{color:#8fd0a5}
 .daily-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-top:6px}
 .daily-title{margin:0;font-size:1.85rem;display:flex;align-items:center;gap:10px;color:#14532d}
 .daily-title .cal-ic{flex:none}
-.weekday{color:#6d5c43;font-size:.95rem;padding-bottom:5px;white-space:nowrap}
+.daily-title{flex:1;min-width:0}.weekday{display:block;flex:none;margin-left:auto;color:#6d5c43;font-size:.95rem;padding-bottom:5px;white-space:nowrap;text-align:right}
 .daily-tools{display:flex;align-items:center;gap:12px;margin:8px 0 14px}
 .daily-sub{flex:1;margin:0;color:#6d5c43;font-style:italic;line-height:1.45;font-size:.98rem}
 .back-recipe-btn{flex:none;display:flex;align-items:center;gap:8px;border:1.5px solid rgba(120,95,60,.4);background:rgba(255,253,247,.45);color:#5a4630;border-radius:999px;padding:13px 20px;font-weight:700;font-size:.98rem}
@@ -395,12 +395,12 @@ body.dark .daily-body{background:var(--card)}
 .daily-body .btn.small[data-action="daily-love"]{border:1.5px solid rgba(120,95,60,.45);background:#fffdf8;color:#2b2118;border-radius:999px;padding:12px 26px;font-size:1.05rem;box-shadow:none}
 body.dark .daily-body .btn.small[data-action="daily-love"]{background:var(--card);color:var(--ink)}
 /* cartinha vintage do Natal */
-.float-letter{width:158px}
-.float-letter .env{position:relative;background:linear-gradient(155deg,#f7ecd4,#e9d9b8 60%,#dfc99e);border:1px solid #c9ae7c;border-radius:9px;padding:12px 12px 10px 34px;text-align:left;color:#6b4e24;box-shadow:0 10px 22px rgba(74,52,20,.35)}
+.float-letter{width:132px}
+.float-letter .env{position:relative;background:linear-gradient(155deg,#f7ecd4,#e9d9b8 60%,#dfc99e);border:1px solid #c9ae7c;border-radius:9px;padding:9px 10px 8px 29px;text-align:left;color:#6b4e24;box-shadow:0 10px 22px rgba(74,52,20,.35)}
 .float-letter .holly{position:absolute;left:5px;top:6px;font-size:1.05rem;letter-spacing:-7px}
-.float-letter .env .nm{font-family:"Dancing Script","Great Vibes",cursive;font-size:1.75rem;font-weight:700;line-height:1;color:#7a5a28;text-shadow:0 1px 0 rgba(255,255,255,.6)}
-.float-letter .open-hint{display:block;margin-top:5px;font-size:.72rem;font-weight:700;color:#8a6c3c;white-space:nowrap}
-.float-letter .days{top:-12px;right:-8px;background:#146c38;color:#fff;border:2px solid #fffdf4;font-size:.74rem;padding:4px 12px;box-shadow:0 4px 10px rgba(0,0,0,.3)}
+.float-letter .env .nm{font-family:"Dancing Script","Great Vibes",cursive;font-size:1.45rem;font-weight:700;line-height:1;color:#7a5a28;text-shadow:0 1px 0 rgba(255,255,255,.6)}
+.float-letter .open-hint{display:block;margin-top:4px;font-size:.66rem;font-weight:700;color:#8a6c3c;white-space:nowrap}
+.float-letter .days{top:-11px;right:-6px;background:#146c38;color:#fff;border:2px solid #fffdf4;font-size:.68rem;padding:3px 10px;box-shadow:0 4px 10px rgba(0,0,0,.3)}
 /* Nova grande com anel creme */
 #nova-btn{width:94px;height:94px;right:14px;bottom:calc(112px + env(safe-area-inset-bottom));background:#14532d;border:5px solid #f3ead6;font-size:.95rem}
 #nova-btn .nova-plus{font-size:2rem;line-height:1}
