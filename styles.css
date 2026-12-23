@@ -703,3 +703,23 @@ body.dark .modal-sheet.recipe-sheet{background:#f8f4ec;color:#141210}
  #print-area .rp-photo{aspect-ratio:auto;max-height:82mm}
  #print-area .rp-cols{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}
 }
+
+/* Folha da lista discreta: botãozinho no canto, opções só ao tocar */
+.folha-btn{position:absolute;top:10px;right:10px;z-index:2;background:rgba(255,253,247,.45);color:rgba(67,48,26,.62);border:1px solid rgba(160,135,95,.28);box-shadow:none;font-size:.72rem;font-weight:600;padding:5px 11px;border-radius:999px;opacity:.8}
+.folha-btn:active{opacity:1;transform:scale(.94)}
+.folha-picker{position:relative;margin-top:10px;background:rgba(255,253,248,.92);border:1px solid rgba(160,135,95,.35);border-radius:16px;padding:10px 34px 10px 10px;box-shadow:0 6px 18px rgba(74,52,20,.14);animation:up .22s ease}
+.folha-picker[hidden]{display:none}
+.folha-strip{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+.folha-strip::-webkit-scrollbar{display:none}
+.folha-opt{flex:0 0 62px;border:2px solid rgba(160,135,95,.35);background:#fffdf8;border-radius:12px;padding:5px 4px 6px;text-align:center;position:relative;color:#43301a}
+.folha-opt.selected{border-color:#14532d;background:#eef5e4}
+.folha-opt.selected:after{content:"✓";position:absolute;top:3px;right:3px;width:17px;height:17px;border-radius:50%;background:#146c38;color:#fff;display:grid;place-items:center;font-size:.62rem;font-weight:900}
+.folha-opt:active{transform:scale(.94)}
+.folha-swatch{display:block;height:34px;border-radius:8px;border:1px solid rgba(160,135,95,.35);margin-bottom:4px}
+.folha-name{display:block;font-size:.62rem;font-weight:700;line-height:1.15}
+.folha-close{position:absolute;top:6px;right:6px;width:24px;height:24px;border-radius:50%;border:0;background:transparent;color:rgba(67,48,26,.55);font-size:.75rem;display:grid;place-items:center}
+body.dark .folha-picker{background:rgba(44,35,24,.95);border-color:rgba(200,162,74,.35)}
+body.dark .folha-opt{background:#2c2318;color:var(--ink);border-color:rgba(200,162,74,.35)}
+body.dark .folha-opt.selected{background:#1e3524;border-color:#2e9e57}
+body.dark .folha-close{color:rgba(232,220,196,.7)}
+@media print{.folha-btn,.folha-picker{display:none!important}}

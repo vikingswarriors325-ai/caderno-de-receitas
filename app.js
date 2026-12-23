@@ -878,16 +878,19 @@ function openList(id){
  openModal(`
  <div class="modal-head"><h2>🧺 Lista</h2><button class="close-x" data-close aria-label="Fechar">✕</button></div>
  <article class="sheet" data-shop-sheet style="background:${sheet[2]};${dark?"color:#f3e9d7":""}">
+  <button type="button" class="folha-btn" data-action="list-sheet-toggle" aria-expanded="false" aria-label="Folha da lista">Folha</button>
   ${l.photo?`<img class="recipe-circle" src="${esc(l.photo)}" alt="">`:`<div class="recipe-circle-emoji">${l.emoji||"🧺"}</div>`}
   <h3 style="text-align:center;margin:4px 0 2px;font-size:1.4rem">${esc(l.name)}</h3>
   <div data-list-count style="text-align:center;margin:0 0 12px;opacity:.75;font-size:.9rem">${listCountText(l)}</div>
   <div data-shop-items>${l.items.map(i=>shopItemHTML(l,i)).join("")||`<p class="empty shop-empty">Lista vazia.</p>`}</div>
   <div class="total-box"><span>Total gasto: R$</span><input id="list-total" inputmode="decimal" placeholder="0,00" value="${esc(l.total||"")}"></div>
  </article>
+ <div class="folha-picker" data-folha-picker hidden>
+  <div class="folha-strip">${SHEETS.map(s=>`<button type="button" class="folha-opt ${l.sheet===s[0]?"selected":""}" data-action="list-sheet" data-list="${l.id}" data-sheet="${s[0]}" aria-label="Folha ${s[1]}"><span class="folha-swatch" style="background:${s[2]}"></span><span class="folha-name">${s[1]}</span></button>`).join("")}</div>
+  <button type="button" class="folha-close" data-action="list-sheet-toggle" aria-label="Fechar folhas">✕</button>
+ </div>
  <label style="display:block;margin-top:16px">Adicionar item</label>
  <div style="display:flex;gap:9px"><input id="new-item" placeholder="Ex.: 1 pacote de café" style="margin:0"><button type="button" class="btn" data-action="add-item" data-list="${l.id}">Adicionar</button></div>
- <h3>Folha</h3>
- <div class="opt-grid">${SHEETS.map(s=>`<button type="button" class="opt-card ${l.sheet===s[0]?"selected":""}" data-action="list-sheet" data-list="${l.id}" data-sheet="${s[0]}"><span class="swatch" style="display:block;background:${s[2]}"></span>${s[1]}</button>`).join("")}</div>
  <div class="btn-row">
   <button type="button" class="btn" data-action="share-list" data-id="${l.id}">Enviar lista no WhatsApp</button>
   <button type="button" class="btn soft" data-action="print-list" data-id="${l.id}">🖨️ Imprimir</button>
@@ -2008,6 +2011,11 @@ document.addEventListener("click",async e=>{
   const l=S.shoppingLists.find(x=>String(x.id)===String(el.dataset.id));
   if(l){l.items=l.items.filter(i=>i.mark!=="bought");save();
    $$("#modal-root .shop-item.done").forEach(row=>row.remove());syncListUI(l);toast("Comprados limpos ✓")}
+ }
+ else if(action==="list-sheet-toggle"){
+  const picker=$("#modal-root [data-folha-picker]");
+  if(picker){picker.hidden=!picker.hidden;
+   $$("#modal-root [data-action='list-sheet-toggle']").forEach(b=>b.setAttribute("aria-expanded",!picker.hidden));}
  }
  else if(action==="list-sheet"){
   const l=S.shoppingLists.find(x=>String(x.id)===String(el.dataset.list));
