@@ -1001,9 +1001,11 @@ function openFolder(id){
  const f=S.memoryFolders.find(x=>String(x.id)===String(id));if(!f)return;
  openModal(`
  <div class="modal-head"><h2>${esc(f.emoji||"🎄")} ${esc(f.name)}</h2><button class="close-x" data-close aria-label="Fechar">✕</button></div>
+ ${f.cover?`<div class="folder-cover" style="border-radius:18px;margin-bottom:12px;background-image:url('${esc(f.cover)}')"></div>`:""}
  ${f.description?`<p class="muted">${esc(f.description)}</p>`:""}
  ${(f.items||[]).length?`<div class="grid">${f.items.map(i=>memoryItemHTML(i,f.id)).join("")}</div>`:`<div class="card empty"><span class="big">🎄</span>Nenhuma memória guardada aqui ainda. Use “Guardar em Memória” numa receita.</div>`}
  <div class="btn-row">
+  <button type="button" class="btn soft" data-action="edit-folder" data-id="${f.id}">📷 ${f.cover?"Trocar foto da capa":"Adicionar foto"}</button>
   <button type="button" class="btn soft" data-action="edit-folder" data-id="${f.id}">✏️ Editar pasta</button>
   <button type="button" class="btn soft" data-action="clear-folder" data-id="${f.id}">Apagar todas as memórias desta pasta</button>
   <button type="button" class="btn soft" data-action="delete-folder" data-id="${f.id}">🗑️ Apagar pasta</button>
@@ -1413,13 +1415,33 @@ function folderForm(f,keepItem){
  <label>Cor da pasta</label><div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px">${APP_COLORS.map(([hex])=>`<button type="button" data-fo-color="${hex}" style="width:42px;height:42px;border-radius:50%;background:${hex};border:3px solid ${f.color===hex?"var(--gold)":"var(--line)"}" aria-label="Cor"></button>`).join("")}</div>
  <label>Data</label><input id="fo-date" type="date" value="${esc(f.date||"")}">
  <label>Descrição</label><textarea id="fo-desc">${esc(f.description||"")}</textarea>
- <label>Foto de capa</label><input id="fo-cover" type="file" accept="image/*">
+ <label>Foto de capa da pasta</label>
+ <div class="folder-photo-pick" id="fo-cover-preview"></div>
+ <label class="btn soft editor-photo-btn" id="fo-cover-btn">📷 <span id="fo-cover-btn-txt">Adicionar foto da galeria</span><input id="fo-cover" type="file" accept="image/*" hidden></label>
+ <div style="text-align:center;margin-top:8px"><button type="button" class="btn soft small" id="fo-cover-remove" style="display:none">Remover foto</button></div>
  <label>Ou capa de uma receita sua</label><select id="fo-cover-recipe"><option value="">Sem capa de receita</option>${S.recipes.map(r=>`<option value="${r.page}">Nº ${String(r.page).padStart(2,"0")} · ${esc(r.name)}</option>`).join("")}</select>
  <div class="sticky-save"><button type="button" class="btn" id="fo-save">Salvar pasta</button></div>`);
  let emoji=f.emoji,color=f.color,cover=f.cover||"";
  $$("[data-fo-emoji]").forEach(b=>b.addEventListener("click",()=>{emoji=b.dataset.foEmoji;$$("[data-fo-emoji]").forEach(x=>x.style.borderColor=x===b?"var(--accent)":"var(--line)")}));
  $$("[data-fo-color]").forEach(b=>b.addEventListener("click",()=>{color=b.dataset.foColor;$$("[data-fo-color]").forEach(x=>x.style.borderColor=x===b?"var(--gold)":"var(--line)")}));
- $("#fo-cover").addEventListener("change",async e=>{if(e.target.files[0])cover=await readPhoto(e.target.files[0],900)});
+ const showCover=()=>{
+  $("#fo-cover-preview").innerHTML=cover?`<img src="${esc(cover)}" alt="Foto de capa da pasta">`:`<span class="folder-photo-empty">📷<small>Sem foto ainda</small></span>`;
+  $("#fo-cover-btn-txt").textContent=cover?"Trocar foto da galeria":"Adicionar foto da galeria";
+  $("#fo-cover-remove").style.display=cover?"":"none";
+ };
+ showCover();
+ $("#fo-cover-preview").addEventListener("click",()=>$("#fo-cover").click());
+ $("#fo-cover").addEventListener("change",async e=>{
+  const file=e.target.files[0];e.target.value="";
+  if(!file)return;
+  try{cover=await readPhoto(file,900);$("#fo-cover-recipe").value="";showCover();toast("Foto adicionada 📷")}
+  catch(_){toast("Não consegui abrir essa foto")}
+ });
+ $("#fo-cover-remove").addEventListener("click",()=>{cover="";$("#fo-cover-recipe").value="";showCover();toast("Foto removida")});
+ $("#fo-cover-recipe").addEventListener("change",e=>{
+  const r=S.recipes.find(x=>x.page===+e.target.value);
+  if(r&&recipePhoto(r)){cover=recipePhoto(r);showCover();toast("Capa da receita escolhida 📷")}
+ });
  $("#fo-save").addEventListener("click",()=>{
   const name=$("#fo-name").value.trim();
   if(!name){toast("Dê um nome à pasta");return}
