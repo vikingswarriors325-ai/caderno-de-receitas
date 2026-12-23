@@ -115,6 +115,140 @@ function photoHTML(r,cls="ph"){
  if(src)return `<img class="${cls}" src="${esc(src)}" alt="${esc(name)}" loading="lazy">`;
  return `<div class="${cls==="ph"?"emoji-ph":cls}" aria-hidden="true">${dishEmoji(name)}</div>`;
 }
+
+/* ---------- fotos reais (Wikimedia Commons/Wikipedia, livres) ----------
+   Receita do dia/comemoração/curtidas e cartas de técnica tentam carregar
+   uma foto real do prato/técnica; o emoji/desenho fica como reserva
+   elegante enquanto carrega, se não houver foto ou se estiver offline.
+   URLs encontradas ficam salvas no aparelho e as imagens entram no cache
+   do service worker, então depois de vistas funcionam offline. */
+const PHOTO_SEED={"daily:pave-de-chocolate":"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Pav%C3%AA_de_doce_de_leite.jpg/960px-Pav%C3%AA_de_doce_de_leite.jpg","daily:bacalhau-a-gomes-de-sa":"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Bacalhau_%C3%A0_Gomes_de_S%C3%A1.jpg/960px-Bacalhau_%C3%A0_Gomes_de_S%C3%A1.jpg","daily:feijoada-completa":"https://upload.wikimedia.org/wikipedia/commons/8/84/Feijoada_01.jpg","daily:acaraje":"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Bahia_acaraje.jpg/960px-Bahia_acaraje.jpg","daily:bacalhau-com-natas":"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Bacalhau_com_natas.jpg/960px-Bacalhau_com_natas.jpg","daily:bacalhau-a-bras":"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Bacalhau_a_Bras.jpg/960px-Bacalhau_a_Bras.jpg","daily:fondue-de-queijo":"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Cheese_fondue-01-a.jpg/960px-Cheese_fondue-01-a.jpg","daily:petit-gateau":"https://upload.wikimedia.org/wikipedia/commons/9/93/Gastro_petit-gateau-delicia.jpeg","daily:tiramisu":"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Home-made_tiramisu%2C_november_2008.jpg/960px-Home-made_tiramisu%2C_november_2008.jpg","daily:colcannon":"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Colcannon.JPG/960px-Colcannon.JPG","daily:eisbein":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Eisbein-1.jpg/960px-Eisbein-1.jpg","daily:pao-de-queijo":"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Pao_de_queijo_brasil.jpg/960px-Pao_de_queijo_brasil.jpg","daily:canja-de-galinha":"https://upload.wikimedia.org/wikipedia/commons/0/0d/Canja_de_galinha.jpg","daily:pizza-margherita":"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Neapolitan_pizza_at_Trappica_%2848701940197%29.jpg/960px-Neapolitan_pizza_at_Trappica_%2848701940197%29.jpg","daily:brigadeiro-tradicional":"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Brigadeiro.jpg/960px-Brigadeiro.jpg","daily:pao-frances-caseiro":"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Pao_frances.jpg/960px-Pao_frances.jpg","daily:canjica":"https://upload.wikimedia.org/wikipedia/commons/0/02/Dry_canjica_kernels.jpg","daily:pamonha":"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Pamonha_1.jpg/960px-Pamonha_1.jpg","daily:pe-de-moleque":"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Pe_de_moleque.jpg/960px-Pe_de_moleque.jpg","daily:pacoca":"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Pa%C3%A7oca_salgada.JPG/960px-Pa%C3%A7oca_salgada.JPG","daily:caldo-verde":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Caldo_verde_-_Jul_2008.jpg/960px-Caldo_verde_-_Jul_2008.jpg","daily:arroz-doce":"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Arroz_doce_-_Jul_2008.jpg/960px-Arroz_doce_-_Jul_2008.jpg","daily:queijadinha":"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Queijadinha_SV300005.jpg/960px-Queijadinha_SV300005.jpg","daily:baiao-de-dois":"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bai%C3%A3o_de_dois.jpg/960px-Bai%C3%A3o_de_dois.jpg","daily:polvo-a-lagareiro":"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Polvo_%C3%A0_Lagareiro.jpg/960px-Polvo_%C3%A0_Lagareiro.jpg","daily:frango-piri-piri":"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/2018-02-03_Chicken_Piri-Piri%2C_Albufeira_%281%29.JPG/960px-2018-02-03_Chicken_Piri-Piri%2C_Albufeira_%281%29.JPG","daily:lomo-saltado":"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Lomo_Saltado_-_Lima%2C_Peru_Miraflores_%28Tiendecita_Blanca%29.jpg/960px-Lomo_Saltado_-_Lima%2C_Peru_Miraflores_%28Tiendecita_Blanca%29.jpg","daily:bolo-de-cenoura":"https://upload.wikimedia.org/wikipedia/commons/c/ca/Peda%C3%A7o_de_Bolo_de_Cenoura%2C_08-12-2020.jpg","daily:mousse-de-maracuja":"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Mousse_de_maracuj%C3%A1.jpg/960px-Mousse_de_maracuj%C3%A1.jpg","daily:quiche-lorraine":"https://upload.wikimedia.org/wikipedia/commons/7/7e/Quiche_Lorraine.jpg","daily:galette-complete-jambon-uf-fromage":"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Galette_des_Rois.png/960px-Galette_des_Rois.png","daily:tarte-aux-pommes":"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Tarte_aux_pommes_002.JPG/960px-Tarte_aux_pommes_002.JPG","daily:tarte-au-citron-meringuee":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Tarte_au_citron.JPG/960px-Tarte_au_citron.JPG","daily:tarte-aux-oignons":"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Tarte_c%C3%A9venole_%C3%A0_l%27oignon_doux.jpg/960px-Tarte_c%C3%A9venole_%C3%A0_l%27oignon_doux.jpg","daily:gratin-dauphinois":"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Gratin_dauphinois.jpg/960px-Gratin_dauphinois.jpg","daily:salade-lyonnaise":"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Salade_lyonnaise.JPG/960px-Salade_lyonnaise.JPG","daily:salade-de-chevre-chaud":"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Salade_de_ch%C3%A8vre_chaud_002.jpg/960px-Salade_de_ch%C3%A8vre_chaud_002.jpg","daily:salade-de-carottes-rapees":"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Carottes_r%C3%A2p%C3%A9es.JPG/960px-Carottes_r%C3%A2p%C3%A9es.JPG","daily:salade-de-pommes-de-terre":"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Salade_de_pommes_de_terre.jpg/960px-Salade_de_pommes_de_terre.jpg","daily:coq-au-vin":"https://upload.wikimedia.org/wikipedia/commons/5/5d/Coq_au_vin%2C_termin%C3%A9_2005-11-20.JPG","daily:boeuf-bourguignon":"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Beef_bourguignon_NYT.jpg/960px-Beef_bourguignon_NYT.jpg","daily:blanquette-de-veau":"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Blanquette_de_Veau_%281%29.JPG/960px-Blanquette_de_Veau_%281%29.JPG","daily:canard-a-l-orange":"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Canard_%C3%A0_l%27orange_01.jpg/960px-Canard_%C3%A0_l%27orange_01.jpg","daily:lapin-a-la-moutarde":"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Lapin_aux_deux_moutardes.jpg/960px-Lapin_aux_deux_moutardes.jpg","daily:sole-meuniere":"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Sole_meuniere_%284689490702%29.jpg/960px-Sole_meuniere_%284689490702%29.jpg","daily:poulet-basquaise":"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Poulet_basquaise_01.jpg/960px-Poulet_basquaise_01.jpg","daily:fondue-savoyarde":"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Fondue_p1150668.jpg/960px-Fondue_p1150668.jpg","daily:quenelles-de-brochet":"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Quenelle_de_brochet_sauce_Nantua.jpg/960px-Quenelle_de_brochet_sauce_Nantua.jpg","daily:tacaca":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/MarciaDoCarmo_Gastronomia_Tacaca_Macapa_AP_%2840929001712%29.jpg/960px-MarciaDoCarmo_Gastronomia_Tacaca_Macapa_AP_%2840929001712%29.jpg","daily:manicoba":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Manicoba.jpg/960px-Manicoba.jpg","daily:cuscuz-de-tapioca-paraense":"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Pudim_de_tapioca.jpg/960px-Pudim_de_tapioca.jpg","daily:arroz-de-marisco-maranhense":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Arroz_de_marisco_-_Tavira_2.jpg/960px-Arroz_de_marisco_-_Tavira_2.jpg","daily:moqueca-maranhense-de-peixe":"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Moqueca_de_peixe.jpg/960px-Moqueca_de_peixe.jpg","daily:capote-maranhense":"https://upload.wikimedia.org/wikipedia/pt/1/18/Capote_poster.jpg","daily:sarrabulho-maranhense":"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Papas_de_sarrabulho_no_Porto.jpg/960px-Papas_de_sarrabulho_no_Porto.jpg","daily:buchada-maranhense":"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Buchada_de_bode_com_Gr%C3%A3o_de_bico.jpg/960px-Buchada_de_bode_com_Gr%C3%A3o_de_bico.jpg","daily:mocoto-maranhense":"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Mocot%C3%B3_ga%C3%BAcho.jpg/960px-Mocot%C3%B3_ga%C3%BAcho.jpg","daily:baiao-de-dois-maranhense":"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bai%C3%A3o_de_dois.jpg/960px-Bai%C3%A3o_de_dois.jpg","daily:doce-de-buriti":"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Caixa_contendo_doce_de_buriti.jpg/960px-Caixa_contendo_doce_de_buriti.jpg","tech:brunoise":"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Karotten_brunoise.jpg/960px-Karotten_brunoise.jpg","tech:julienne":"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Celery_julienne.JPG/960px-Celery_julienne.JPG","tech:mirepoix":"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Mirepoix_on_cutting_board.jpg/960px-Mirepoix_on_cutting_board.jpg","tech:jardiniere":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Holdcroft_majolica_fish_and_lilies_jardiniere%2C_naturalistic_style_%28cropped%29.jpg/960px-Holdcroft_majolica_fish_and_lilies_jardiniere%2C_naturalistic_style_%28cropped%29.jpg","tech:diagonale-biais":"https://upload.wikimedia.org/wikipedia/commons/c/c3/Diagonale_Festival_of_Austrian_Film_Logo_.jpg","tech:ganache":"https://upload.wikimedia.org/wikipedia/commons/c/cf/Chocolate_ganache_layer_of_samoa_cupcake.jpg","tech:pate-a-choux":"https://upload.wikimedia.org/wikipedia/commons/c/cf/Choux_pastry_swans.jpg","tech:tonkatsu":"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Tonkatsu_of_Kimukatsu.jpg/960px-Tonkatsu_of_Kimukatsu.jpg","tech:gyoza":"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Gyoza_japonais.jpg/960px-Gyoza_japonais.jpg","tech:okonomiyaki":"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Okonomiyaki_001.jpg/960px-Okonomiyaki_001.jpg","tech:takoyaki":"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Takoyaki.jpg/960px-Takoyaki.jpg","tech:teriyaki":"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Chicken_teriyaki.jpg/960px-Chicken_teriyaki.jpg","tech:sukiyaki":"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Sukiyaki_01.jpg/960px-Sukiyaki_01.jpg","tech:shabu-shabu":"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Shabu_Shabu_photo_Don_Ramey_Logan.jpg/960px-Shabu_Shabu_photo_Don_Ramey_Logan.jpg","tech:veloute":"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Velout%C3%A9_de_mousseron.jpg/960px-Velout%C3%A9_de_mousseron.jpg","tech:sauce-tomate-molho-mae":"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Fresh_Tomato_Sauce_%28Unsplash%29.jpg/960px-Fresh_Tomato_Sauce_%28Unsplash%29.jpg","tech:hollandaise":"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Hollandaise_sauce.jpg/960px-Hollandaise_sauce.jpg","tech:consomme":"https://upload.wikimedia.org/wikipedia/commons/4/43/Consomme_de_volaille.jpg","tech:sous-vide":"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Sous_Vide_Cooking.jpg/960px-Sous_Vide_Cooking.jpg","tech:quenelle":"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Quenelle_de_brochet_sauce_Nantua.jpg/960px-Quenelle_de_brochet_sauce_Nantua.jpg","tech:souffle":"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Bacon_and_Cheddar_Cheese_Souffl%C3%A9.jpg/960px-Bacon_and_Cheddar_Cheese_Souffl%C3%A9.jpg","tech:croissant-laminacao":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Ham_and_cheese_croissant_1119159785.jpg/960px-Ham_and_cheese_croissant_1119159785.jpg","tech:creme-brulee":"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2014_0531_Cr%C3%A8me_br%C3%BBl%C3%A9e_Doi_Mae_Salong_%28cropped%29.jpg/960px-2014_0531_Cr%C3%A8me_br%C3%BBl%C3%A9e_Doi_Mae_Salong_%28cropped%29.jpg","tech:ratatouille":"https://upload.wikimedia.org/wikipedia/commons/3/37/Ratatouille_home_cooked.jpg","tech:coq-au-vin":"https://upload.wikimedia.org/wikipedia/commons/5/5d/Coq_au_vin%2C_termin%C3%A9_2005-11-20.JPG","tech:boeuf-bourguignon":"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Beef_bourguignon_NYT.jpg/960px-Beef_bourguignon_NYT.jpg","tech:cassoulet":"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Bowl_of_cassoulet.JPG/960px-Bowl_of_cassoulet.JPG","tech:gratin-dauphinois":"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Gratin_dauphinois.jpg/960px-Gratin_dauphinois.jpg","tech:quiche-lorraine":"https://upload.wikimedia.org/wikipedia/commons/7/7e/Quiche_Lorraine.jpg","tech:tarte-tatin":"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Tarte_tatin.jpg/960px-Tarte_tatin.jpg","tech:brioche":"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Brioche_Nanterre.jpg/960px-Brioche_Nanterre.jpg"};
+PHOTO_SEED["daily:peru-assado"]="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Roast_Turkey_with_vegetables.jpg/960px-Roast_Turkey_with_vegetables.jpg";
+const PHOTO_CACHE_KEY="caderno-photo-urls-v1";
+let photoUrlCache=null;
+function loadPhotoUrlCache(){
+ if(photoUrlCache)return photoUrlCache;
+ try{photoUrlCache=JSON.parse(localStorage.getItem(PHOTO_CACHE_KEY)||"{}")}catch(e){photoUrlCache={}}
+ return photoUrlCache;
+}
+function savePhotoUrlCache(){try{localStorage.setItem(PHOTO_CACHE_KEY,JSON.stringify(loadPhotoUrlCache()))}catch(e){}}
+function knownPhoto(kind,id){
+ const key=kind+":"+id;
+ if(PHOTO_SEED[key])return PHOTO_SEED[key];
+ const c=loadPhotoUrlCache()[key];
+ return c&&c.url?c.url:"";
+}
+const PHOTO_STOP=new Set(["de","do","da","dos","das","com","e","em","no","na","ao","a","o","the","of","au","aux","et","la","le","les","paraense","maranhense","caseiro","caseira","tradicional","festa","feira","classico","classica"]);
+function photoTokens(s){return norm(String(s||"").replace(/\(.*?\)/g," ")).split(/[^a-z0-9]+/).filter(t=>t.length>2&&!PHOTO_STOP.has(t))}
+const PHOTO_SYNONYMS={"peru-assado":"roast turkey","tender-assado-com-abacaxi":"glazed ham","pernil-assado":"roast pork","chester-assado-com-ervas":"roast chicken","lombo-assado-com-frutas":"roast pork loin","salpicao-de-frango":"chicken salad","rabanada":"french toast","panetone":"panettone","chocotone":"panettone","colomba-pascal":"colomba pasquale","bolo-de-reis":"king cake","leitao-assado":"roast suckling pig","farofa-natalina":"farofa","arroz-natalino":"rice pilaf","salada-de-maionese":"potato salad","manjar-de-coco-com-ameixa":"coconut pudding","lentilha-da-sorte":"lentil soup","arroz-com-lentilha":"lentils and rice"};
+function photoQueries(item){
+ const seen=new Set(),qs=[];
+ const add=q=>{q=q.trim();if(q&&!seen.has(q)){seen.add(q);qs.push(q)}};
+ if(PHOTO_SYNONYMS[item.id])add("intitle:"+PHOTO_SYNONYMS[item.id]);
+ for(const raw of [item.name,item.pt]){
+  const t=photoTokens(raw);
+  if(!t.length)continue;
+  const phrase=String(raw).replace(/\(.*?\)/g," ").trim().split(/\s+/).slice(0,3).join(" ");
+  if(phrase.split(/\s+/).length>1)add('intitle:"'+phrase+'"');
+  add("intitle:"+t.slice(0,3).join(" ")+' deepcategory:"Food"');
+  add("intitle:"+t.slice(0,3).join(" "));
+  if(t.length>2)add("intitle:"+t.slice(0,2).join(" "));
+  if(t.length===1)add("intitle:"+t[0]);
+  else if(t[0].length>=6&&!PHOTO_GENERIC.has(t[0]))add("intitle:"+t[0]+' deepcategory:"Food"');
+ }
+ return qs.slice(0,8);
+}
+const PHOTO_REJECT=/(map|logo|diagram|illustration|drawing|icon|flag|coat of arms|menu board|restaurant interior|chef portrait|maison|statue|portrait|castle|chateau|château|church|museum|magazine|painting|festival|book cover|house in|street|chien|for dog|dog chew|pet food)/i;
+const PHOTO_GENERIC=new Set(["arroz","bolo","sopa","salada","suco","sorvete","farofa","mousse","torta","frango","peixe","carne","molho","creme","doce","pao","massa","caldo","ensopado","gratin","tarte","quiche","galette","soupe","salade"]);
+const PHOTO_FOOD_CAT=/(food|cuisine|dish|dessert|cake|soup|salad|cooking|culinary|meal|drink|beverage|bread|pastry|sushi|pasta|pizza|cheese|fruit|vegetable|meat|seafood|breakfast|snack|confection|ice cream|chocolate|recipe|kitchen|broth|sauce|cream|whipped|grill|roast|fried|baked)/i;
+const PHOTO_BAD_CAT=/(painting|portrait|building|castle|church|coat of arms|statue|sculpture|landscape|museum|town|village|festival|people|person|architecture|exterior|interior of|featured pictures of|maps|flags|pet food|dog food|cat food|for dogs|for cats)/i;
+async function commonsPhoto(item){
+ const tokens=[...new Set(photoTokens(PHOTO_SYNONYMS[item.id]||"").concat(photoTokens(item.name)).concat(photoTokens(item.pt)))];
+ for(const q of photoQueries(item)){
+  const params=new URLSearchParams({action:"query",format:"json",origin:"*",generator:"search",gsrsearch:q,gsrnamespace:"6",gsrlimit:"8",prop:"imageinfo",iiprop:"url|size|mime|extmetadata",iiurlwidth:"800"});
+  let data;
+  try{
+   const res=await fetch("https://commons.wikimedia.org/w/api.php?"+params.toString().replace(/\+/g,"%20"));
+   if(!res.ok)continue;
+   data=await res.json();
+  }catch(e){
+   try{
+    const res2=await fetch("https://commons.wikimedia.org/w/api.php?"+params.toString().replace(/\+/g,"%20"));
+    if(!res2.ok)return null;
+    data=await res2.json();
+   }catch(e2){return null}
+  }
+  if(data.error)return null; // busca ocupada/limite: tenta de novo depois, sem guardar negativo
+  const pages=Object.values((data.query&&data.query.pages)||{}).sort((a,b)=>(a.index||99)-(b.index||99));
+  for(const p of pages){
+   const ii=(p.imageinfo||[])[0];
+   if(!ii||!["image/jpeg","image/png","image/webp"].includes(ii.mime))continue;
+   if((ii.width||0)<400)continue;
+   const file=String(p.title||"").replace(/^File:/,"");
+   if(PHOTO_REJECT.test(file))continue;
+   const cats=String(((ii.extmetadata||{}).Categories||{}).value||"");
+   const isFood=PHOTO_FOOD_CAT.test(cats);
+   if(PHOTO_BAD_CAT.test(cats)&&!isFood)continue;
+   const ft=new Set(photoTokens(file.replace(/[_-]/g," ")));
+   const head=tokens.slice(0,3);
+   const overlap=head.filter(t=>ft.has(t)||[...ft].some(f=>f.length>3&&(f.includes(t)||t.includes(f))));
+   if(overlap.length>=2||(overlap.length===1&&isFood&&overlap[0]===head[0]&&!PHOTO_GENERIC.has(head[0]))){
+    return (ii.thumburl||ii.url||"").split("?")[0];
+   }
+  }
+ }
+ return "";
+}
+const photoInFlight={};
+async function resolvePhoto(kind,item){
+ const key=kind+":"+item.id;
+ const known=knownPhoto(kind,item.id);
+ if(known)return known;
+ const cache=loadPhotoUrlCache();
+ const neg=cache[key];
+ if(neg&&!neg.url&&Date.now()-(neg.at||0)<7*86400000)return "";
+ if(photoInFlight[key])return photoInFlight[key];
+ photoInFlight[key]=(async()=>{
+  const url=await commonsPhoto(item);
+  if(url===null)return ""; // erro de rede: não guarda resultado negativo
+  cache[key]={url:url||"",at:Date.now()};
+  savePhotoUrlCache();
+  return url||"";
+ })();
+ try{return await photoInFlight[key]}finally{delete photoInFlight[key]}
+}
+async function ensurePhoto(kind,item,timeoutMs=4500){
+ try{
+  return await Promise.race([resolvePhoto(kind,item),new Promise(r=>setTimeout(()=>r(knownPhoto(kind,item.id)),timeoutMs))]);
+ }catch(e){return knownPhoto(kind,item.id)}
+}
+function realPhotoHTML(kind,item,cls,emoji,style){
+ const known=knownPhoto(kind,item.id);
+ return `<div class="${cls} has-real-photo" ${style?`style="${style}"`:""} aria-hidden="true"><span class="photo-fallback">${emoji}</span><img class="real-photo${known?" show":""}" ${known?`src="${esc(known)}"`:""} alt="${esc(item.name||"")}" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-photo-kind="${kind}" data-photo-id="${esc(item.id)}"></div>`;
+}
+let photoObserver=null;
+function hydratePhotos(root=document){
+ const imgs=$$("img.real-photo[data-photo-kind]",root).filter(img=>!img.dataset.photoBound);
+ if(!imgs.length)return;
+ const load=async img=>{
+  if(img.dataset.photoBound)return;img.dataset.photoBound="1";
+  const kind=img.dataset.photoKind,id=img.dataset.photoId;
+  const item=kind==="tech"?(C.techniques||[]).find(t=>t.id===id):poolById(id);
+  if(!item)return;
+  img.addEventListener("load",()=>img.classList.add("show"),{once:true});
+  img.addEventListener("error",()=>{img.classList.remove("show");img.removeAttribute("src")},{once:true});
+  const url=img.getAttribute("src")||await resolvePhoto(kind,item);
+  if(url&&img.isConnected&&img.getAttribute("src")!==url)img.src=url;
+  else if(url&&img.complete&&img.naturalWidth)img.classList.add("show");
+ };
+ if("IntersectionObserver" in window){
+  if(!photoObserver)photoObserver=new IntersectionObserver(entries=>{
+   for(const e of entries)if(e.isIntersecting){photoObserver.unobserve(e.target);load(e.target)}
+  },{rootMargin:"320px"});
+  imgs.forEach(img=>photoObserver.observe(img));
+ }else imgs.forEach(load);
+}
+
 function starsHTML(value,action,id){
  let h=`<span class="stars" role="radiogroup" aria-label="Estrelas">`;
  for(let i=1;i<=5;i++)h+=`<button type="button" class="${i<=value?"on":""}" data-action="${action}" data-value="${i}" ${id?`data-id="${esc(id)}"`:""} aria-label="${i} estrelas">${i<=value?"★":"☆"}</button>`;
@@ -274,7 +408,7 @@ function dailyCardHTML(r,opts={}){
  const react=dailyReaction(r.id);
  const saved=S.recipes.some(x=>norm(x.name)===norm(r.name));
  return `<article class="card daily-card">
-  <div class="daily-emoji-photo" aria-hidden="true">${r.emoji||dishEmoji(r.name)}</div>
+  ${realPhotoHTML("daily",r,"daily-emoji-photo",r.emoji||dishEmoji(r.name))}
   <div class="daily-body">
    <span class="cat-tag">${esc(r.cat||"Receita")}</span>
    <h3>${esc(r.name)}</h3>
@@ -345,7 +479,7 @@ function homeHTML(){
  :`<div class="card empty"><span class="big">🤍</span>Marque uma receita com o coraçãozinho e ela aparece aqui, uma de cada vez.</div>`}
  ${tech?`<h2 class="section-title">🃏 Carta de técnica</h2>
  <article class="card" style="padding:0;overflow:hidden">
-  <div class="tech-photo" style="height:150px;font-size:4.6rem">${tech.emoji||"🔪"}</div>
+  ${realPhotoHTML("tech",tech,"tech-photo",tech.emoji||"🔪","height:150px;font-size:4.6rem")}
   <div class="tech-body"><span class="cat-tag">${esc(tech.cat)}</span><h3>${esc(tech.name)}</h3><p>${esc(tech.what)}</p>
   <div class="btn-row"><button type="button" class="btn small" data-action="goto-tech" data-id="${esc(tech.id)}">Ver no baralho</button>
   <button type="button" class="btn soft small" data-action="tech-outra">Outra carta</button></div></div>
@@ -478,7 +612,7 @@ function techniquesHTML(){
  const bg=TECH_BGS.find(b=>b[0]===style.background)||TECH_BGS[0];
  const border=(TECH_BORDERS.find(b=>b[0]===style.border)||TECH_BORDERS[0])[2];
  const card=t=>t?`<article class="card tech-card ${t===front?"front":"behind"}" ${t===front?'id="tech-front"':""} style="background:${style.bgImg?`url('${style.bgImg}') center/cover`:bg[2]};border:3px solid ${border};font-family:${fontFamily(style.font||"classica")}">
-   <div class="tech-photo">${t.emoji||"🔪"}</div>
+   ${realPhotoHTML("tech",t,"tech-photo",t.emoji||"🔪")}
    <div class="tech-body"><span class="cat-tag">${esc(t.cat)}</span><h3>${esc(t.name)}</h3>
    <p style="line-height:1.6">${esc(t.what)}</p>
    <h4>Como fazer</h4><ol style="line-height:1.65">${(t.steps||[]).map(s=>`<li>${esc(s)}</li>`).join("")}</ol>
@@ -669,7 +803,7 @@ function memoryItemHTML(item,folderId){
  const r=poolById(item.id);
  if(!r)return"";
  return `<article class="card recipe-card">
-  <div class="emoji-ph">${r.emoji||dishEmoji(r.name)}</div>
+  ${realPhotoHTML("daily",r,"emoji-ph",r.emoji||dishEmoji(r.name))}
   <div class="body"><div class="num">${esc(r.cat||"Receita")}</div><h3>${esc(r.name)}</h3>
   <div class="meta">⏱️ ${esc(r.time||"")} · 👥 ${esc(r.servings||"")}</div></div>
   <button type="button" class="trash-btn" data-action="remove-memory" data-folder="${folderId}" data-key="daily-${esc(r.id)}" aria-label="Apagar memória">🗑️</button>
@@ -694,7 +828,7 @@ function openModal(html){
  $("#modal-root").innerHTML=`<div class="modal-back" data-back><div class="modal-sheet" role="dialog" aria-modal="true">${html}</div></div>`;
  const back=$("[data-back]");
  back.addEventListener("click",e=>{if(e.target===back)closeModal()});
- $$("[data-close]",back).forEach(b=>b.addEventListener("click",closeModal));
+ $$("[data-close]",back).forEach(b=>b.addEventListener("click",closeModal));hydratePhotos(back);
 }
 function closeModal(){$("#modal-root").innerHTML=""}
 function confirmBox(title,text,actionLabel,onYes){
@@ -1118,7 +1252,7 @@ async function shareCardImage({title,subtitle,photo,emoji,lines:bodyLines,footer
  y+=18;
  if(photo){
   try{
-   const img=await new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=photo});
+   const img=await new Promise((res,rej)=>{const i=new Image();i.crossOrigin="anonymous";i.onload=()=>res(i);i.onerror=rej;i.src=photo});
    const h=430;ctx.save();
    ctx.beginPath();ctx.roundRect(90,y,W-180,h,24);ctx.clip();
    const scale=Math.max((W-180)/img.width,h/img.height);
@@ -1164,7 +1298,7 @@ function dailyPrintHTML(r){
    <div><span>Cozimento</span><b>${esc(r.cook||"—")}</b></div>
    <div><span>Rende</span><b>${esc(r.servings||"—")}</b></div>
   </div>
-  <div class="paper-emoji">${r.emoji||dishEmoji(r.name)}</div>
+  ${knownPhoto("daily",r.id)?`<img class="paper-photo" src="${esc(knownPhoto("daily",r.id))}" alt="${esc(r.name)}">`:`<div class="paper-emoji">${r.emoji||dishEmoji(r.name)}</div>`}
   ${react.loved||react.stars?`<div style="text-align:center;margin-bottom:10px">${react.loved?"❤️ Amei":""}${react.stars?" "+"⭐".repeat(react.stars):""}</div>`:""}
   <div class="paper-cols">
    <div><h4>Ingredientes</h4><ul>${(r.ingredients||[]).map(i=>`<li>${esc(i)}</li>`).join("")}</ul></div>
@@ -1196,7 +1330,7 @@ function techPrintHTML(t){
  const border=(TECH_BORDERS.find(b=>b[0]===style.border)||TECH_BORDERS[0])[2];
  const rating=S.technique.ratings[t.id]||0;
  return `<article class="card tech-card" style="background:${style.bgImg?`url('${style.bgImg}') center/cover`:bg[2]};border:3px solid ${border};font-family:${fontFamily(style.font||"classica")}">
-  <div class="tech-photo">${t.emoji||"🔪"}</div>
+  ${knownPhoto("tech",t.id)?`<div class="tech-photo has-real-photo"><img class="real-photo show" src="${esc(knownPhoto("tech",t.id))}" alt="${esc(t.name)}"></div>`:`<div class="tech-photo">${t.emoji||"🔪"}</div>`}
   <div class="tech-body"><span class="cat-tag">${esc(t.cat)}</span><h3>${esc(t.name)}</h3>
   <p style="line-height:1.6">${esc(t.what)}</p>
   <h4>Como fazer</h4><ol style="line-height:1.65">${(t.steps||[]).map(s=>`<li>${esc(s)}</li>`).join("")}</ol>
@@ -1273,7 +1407,7 @@ function render(){
   achSearch=e.target.value;const pos=e.target.selectionStart;render();
   const again=$("#ach-search");again.focus();again.setSelectionRange(pos,pos);
  });
- bindTechDrag();bindCelebSwipe();
+ bindTechDrag();bindCelebSwipe();hydratePhotos(app);
 }
 function bindTechDrag(){
  const card=$("#tech-front");if(!card)return;
@@ -1400,11 +1534,11 @@ document.addEventListener("click",async e=>{
  else if(action==="daily-share"){
   const r=poolById(el.dataset.id);if(!r)return;
   const react=dailyReaction(r.id);
-  await shareCardImage({title:r.name,subtitle:(r.pt&&norm(r.pt)!==norm(r.name)?"Em português: "+r.pt+" · ":"")+(r.origin||""),emoji:r.emoji||dishEmoji(r.name),
+  await shareCardImage({title:r.name,subtitle:(r.pt&&norm(r.pt)!==norm(r.name)?"Em português: "+r.pt+" · ":"")+(r.origin||""),photo:await ensurePhoto("daily",r),emoji:r.emoji||dishEmoji(r.name),
    lines:[`⏱️ ${r.time||""} · 👥 ${r.servings||""}`,react.loved?"❤️ Amei":"",react.stars?"⭐".repeat(react.stars):"",r.history||""]});
  }
  else if(action==="daily-print"){
-  const r=poolById(el.dataset.id);if(r)printCard(dailyPrintHTML(r));
+  const r=poolById(el.dataset.id);if(r){await ensurePhoto("daily",r);printCard(dailyPrintHTML(r))}
  }
  else if(action==="celeb-next"){S.home.celebIndex++;save();render()}
  else if(action==="celeb-prev"){S.home.celebIndex--;save();render()}
@@ -1521,11 +1655,11 @@ document.addEventListener("click",async e=>{
  }
  else if(action==="tech-style"){openTechStyle()} else if(action==="share-tech"){
   const t=(C.techniques||[]).find(x=>x.id===el.dataset.id);if(!t)return;
-  await shareCardImage({title:t.name,subtitle:"Técnica · "+t.cat,emoji:t.emoji||"🔪",
+  await shareCardImage({title:t.name,subtitle:"Técnica · "+t.cat,photo:await ensurePhoto("tech",t),emoji:t.emoji||"🔪",
    lines:[t.what,...(t.steps||[]).map((s,i)=>(i+1)+". "+s),"👨‍🍳 Dica do chef: "+(t.tip||"")]});
  }
  else if(action==="print-tech"){
-  const t=(C.techniques||[]).find(x=>x.id===el.dataset.id);if(t)printCard(techPrintHTML(t));
+  const t=(C.techniques||[]).find(x=>x.id===el.dataset.id);if(t){await ensurePhoto("tech",t);printCard(techPrintHTML(t))}
  }
  /* lista */
  else if(action==="open-list")openList(el.dataset.id);
