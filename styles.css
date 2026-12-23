@@ -379,7 +379,7 @@ body.dark #bottom-nav{background:rgba(30,24,18,.96)}
 body.dark #bottom-nav button .ic{background:#2c2318;color:#b8a78d}
 body.dark #bottom-nav button.active .ic{background:#1d8a4a;color:#fff}
 @keyframes navPop{0%{transform:translateY(2px) scale(.72)}60%{transform:translateY(-13px) scale(1.14)}100%{transform:translateY(-8px) scale(1.05)}}
-/* luzinhas mais discretas, como no print (neve é a estrela) */
+/* luzinhas mais discretas, como no print */
 .fx-bulb{width:8px;height:8px;margin-top:10px}
 @media(max-width:420px){
  .profile-photo-wrap{width:100px;height:100px}
@@ -613,7 +613,7 @@ main{padding:0 14px 110px}
 .xmas-models .opt-card{background:rgba(255,253,248,.92)}
 
 
-/* QA Play Store: tema escuro legível + neve mais leve sobre o texto */
+/* QA Play Store: tema escuro legível + pecinhas dos outros temas mais leves sobre o texto */
 .fx-piece{opacity:.5}
 body.dark .chip{background:#2c2318;color:var(--ink);border-color:rgba(200,162,74,.4)}
 body.dark .chip.active{background:linear-gradient(160deg,#1d7a43,#14532d);color:#fff}

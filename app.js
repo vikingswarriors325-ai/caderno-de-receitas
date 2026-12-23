@@ -407,7 +407,7 @@ function applyCelebrationFx(){
  if(!S.settings.celebrationsOn){box.innerHTML="";box.dataset.theme="";return}
  const c=activeCelebration();if(!c){box.innerHTML="";box.dataset.theme="";return}
  const theme=c.theme||"";
- /* Não recria neve/luzinhas a cada render: só quando o tema muda. */
+ /* Não recria as luzinhas a cada render: só quando o tema muda. */
  if(box.dataset.theme===theme&&box.children.length)return;
  box.innerHTML="";
  box.dataset.theme=theme;
@@ -427,13 +427,15 @@ function applyCelebrationFx(){
   box.appendChild(g);
  }
  if(reduced)return;
+ // Natal sem neve caindo (pedido do Vitor): ficam só as luzinhas no topo.
+ if(theme==="natal")return;
  // pecinhas caindo/subindo conforme o tema
  const confetti=["#e63946","#f4a261","#ffd60a","#2a9d8f","#4361ee","#ff5d8f"];
- const glyphs={natal:["❄️","❄️","✨"],reveillon:["✨","🎆","⭐"],pascoa:["🌸","🥚","🌷"],junina:["🔥","⭐","🎏"],namorados:["❤️","💕","💗"],halloween:["🎃","🦇","🕸️"],maes:["🌸","💐","🌷"],pais:["⭐","✨"],criancas:["⭐","🎈"],carnaval:["🎉","🎊"]};
+ const glyphs={reveillon:["✨","🎆","⭐"],pascoa:["🌸","🥚","🌷"],junina:["🔥","⭐","🎏"],namorados:["❤️","💕","💗"],halloween:["🎃","🦇","🕸️"],maes:["🌸","💐","🌷"],pais:["⭐","✨"],criancas:["⭐","🎈"],carnaval:["🎉","🎊"]};
  const confettiThemes=["carnaval","reveillon","criancas"];
  const riseThemes=["namorados","maes"];
  const g=glyphs[theme]||["✨",c.emoji||"🎉"];
- const n=theme==="natal"?18:14;
+ const n=14;
  for(let i=0;i<n;i++){
   const s=document.createElement("span");
   const isConfetti=confettiThemes.includes(theme)&&i%2===0;
