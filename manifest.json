@@ -1,0 +1,26 @@
+{
+  "name": "Caderno de Receitas",
+  "short_name": "Caderno",
+  "lang": "pt-BR",
+  "description": "O Caderno de Receitas de Luan Victor Silva Lima: receitas, menus, lista de compras e favoritos, funcionando offline.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#146c38",
+  "theme_color": "#146c38",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
