@@ -34,5 +34,15 @@
  "scope": "./",
  "short_name": "Caderno",
  "start_url": "./index.html",
- "theme_color": "#0a4529"
+ "theme_color": "#0a4529",
+ "id": "./index.html",
+ "display_override": [
+  "standalone",
+  "minimal-ui"
+ ],
+ "categories": [
+  "food",
+  "lifestyle"
+ ],
+ "dir": "ltr"
 }

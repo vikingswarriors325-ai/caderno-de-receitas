@@ -1272,6 +1272,7 @@ function openAppMenu(){
   <button type="button" data-action="menu-theme"><span class="ic">${S.settings.theme==="escuro"?"☀️":"🌙"}</span>Tema ${S.settings.theme==="escuro"?"claro":"escuro"}</button>
   <button type="button" data-action="menu-celebrations"><span class="ic">🎉</span>Comemorações</button>
   <button type="button" data-action="menu-document"><span class="ic">📜</span>Meu documento</button>
+  ${installPrompt?`<button type="button" data-action="menu-install"><span class="ic">📲</span>Instalar aplicativo</button>`:""}
  </div>`);
 }
 function openFontMenu(){
@@ -1838,7 +1839,7 @@ document.addEventListener("click",async e=>{
  if(!el)return;
  const action=el.dataset.action;
  const page=+el.dataset.page;
- if(action==="tab"){S.tab=el.dataset.tab;save();render();scrollTo({top:0})}
+ if(action==="tab"){buzz();S.tab=el.dataset.tab;save();render();scrollTo({top:0})}
  else if(action==="open-menu")openAppMenu();
  else if(action==="edit-profile"){profileDraft=null;openProfileEditor("foto")}
  else if(action==="open-menu-view")openMenuView(el.dataset.id);
@@ -1848,6 +1849,7 @@ document.addEventListener("click",async e=>{
  else if(action==="menu-theme"){S.settings.theme=S.settings.theme==="escuro"?"claro":"escuro";save();closeModal();render()}
  else if(action==="menu-celebrations")openCelebrationsMenu();
  else if(action==="menu-document")openDocument();
+ else if(action==="menu-install"){closeModal();if(installPrompt){installPrompt.prompt();installPrompt.userChoice.finally(()=>installPrompt=null)}}
  else if(action==="toggle-celebrations"){S.settings.celebrationsOn=!S.settings.celebrationsOn;save();
   el.classList.toggle("on",S.settings.celebrationsOn);renderLetter();applyCelebrationFx()}
  else if(action==="celeb-auto"){S.home.previewCeleb="";closeModal();S.tab="inicio";save();render()}
@@ -2129,10 +2131,30 @@ document.addEventListener("click",async e=>{
   openKeepMemory(item);
  }
 });
-$("#nova-btn").addEventListener("click",()=>recipeForm(null));
+
+/* ===== cara de aplicativo: voltar do Android, vibração leve, instalar ===== */
+let installPrompt=null,lastBackAt=0;
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();installPrompt=e});
+window.addEventListener("appinstalled",()=>{installPrompt=null;toast("Caderno instalado 📖")});
+function buzz(){try{navigator.vibrate&&navigator.vibrate(8)}catch(_){}}
+try{history.replaceState({caderno:1},"");history.pushState({caderno:1},"")}catch(_){}
+window.addEventListener("popstate",()=>{
+ const cr=$("#confirm-root");
+ if(cr&&cr.innerHTML){cr.innerHTML="";try{history.pushState({caderno:1},"")}catch(_){}return}
+ if($("#modal-root").innerHTML){closeModal();try{history.pushState({caderno:1},"")}catch(_){}return}
+ if(S.tab!=="inicio"){S.tab="inicio";save();render();scrollTo({top:0});try{history.pushState({caderno:1},"")}catch(_){}return}
+ const now=Date.now();
+ if(now-lastBackAt<2200){history.back();return}
+ lastBackAt=now;toast("Toque voltar de novo para sair");
+ try{history.pushState({caderno:1},"")}catch(_){}
+});
+$("#nova-btn").addEventListener("click",()=>{buzz();recipeForm(null)});
 window.addEventListener("resize",renderLetter);
 if("serviceWorker" in navigator){
  window.addEventListener("load",()=>navigator.serviceWorker.register("./service-worker.js").catch(()=>{}));
 }
 save();
 render();
+(function(){const sp=document.getElementById("splash");if(!sp)return;const t0=performance.now();
+ const hide=()=>{const wait=Math.max(0,650-(performance.now()-t0));setTimeout(()=>{sp.classList.add("hide");setTimeout(()=>sp.remove(),520)},wait)};
+ if(document.readyState==="complete")hide();else window.addEventListener("load",hide);setTimeout(hide,2600);})();

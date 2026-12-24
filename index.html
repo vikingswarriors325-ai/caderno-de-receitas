@@ -3,7 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#146c38">
+<meta name="theme-color" content="#0a4529">
+<meta name="description" content="O Caderno de Receitas de Luan Victor Silva Lima: receitas, menus, técnicas, lista de compras, conquistas e memórias.">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Caderno">
@@ -17,6 +19,8 @@
 <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
+<div id="splash" aria-hidden="true"><img src="./icon-512.png" alt=""><h1>Caderno de Receitas</h1><p>Minhas receitas mais amadas</p><div class="splash-bar"><span></span></div></div>
+<style>#splash{position:fixed;inset:0;z-index:200;background:radial-gradient(120% 90% at 50% 0%,#146c38 0%,#0a4529 55%,#062e1a 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#fff8ea;font-family:Georgia,serif;transition:opacity .45s ease}#splash img{width:min(46vw,210px);height:min(46vw,210px);object-fit:cover;border-radius:28%;box-shadow:0 24px 60px rgba(0,0,0,.45);animation:splashIn .7s cubic-bezier(.22,.9,.32,1) both}#splash h1{margin:14px 0 0;font-size:1.9rem;letter-spacing:.02em;text-align:center}#splash p{margin:0;opacity:.85;font-style:italic}.splash-bar{width:150px;height:4px;border-radius:99px;background:rgba(255,248,234,.25);overflow:hidden;margin-top:18px}.splash-bar span{display:block;height:100%;width:45%;border-radius:99px;background:#d9b45c;animation:splashBar 1s ease-in-out infinite alternate}@keyframes splashIn{from{opacity:0;transform:scale(.9) translateY(14px)}to{opacity:1;transform:none}}@keyframes splashBar{from{transform:translateX(-60%)}to{transform:translateX(190%)}}#splash.hide{opacity:0;pointer-events:none}@media(prefers-reduced-motion:reduce){#splash img,.splash-bar span{animation:none}}</style>
 <div id="wallpaper" aria-hidden="true"></div>
 <div id="celebration-fx" aria-hidden="true"></div>
 <main id="app" aria-live="polite"></main>
