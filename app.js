@@ -2155,6 +2155,13 @@ if("serviceWorker" in navigator){
 }
 save();
 render();
-(function(){const sp=document.getElementById("splash");if(!sp)return;const t0=performance.now();
- const hide=()=>{const wait=Math.max(0,650-(performance.now()-t0));setTimeout(()=>{sp.classList.add("hide");setTimeout(()=>sp.remove(),520)},wait)};
- if(document.readyState==="complete")hide();else window.addEventListener("load",hide);setTimeout(hide,2600);})();
+/* A tela de abertura já tem fechamento independente no index.html
+   (prazo máximo de 2,5 s e toque fecha). Aqui só avisamos que o app
+   renderizou, mantendo uma exibição mínima curta da capa. */
+(function(){
+ const hide=typeof window.__hideSplash==="function"?window.__hideSplash:()=>{
+  const sp=document.getElementById("splash");
+  if(sp){sp.classList.add("hide");sp.style.pointerEvents="none";setTimeout(()=>sp.remove(),500)}
+ };
+ setTimeout(hide,Math.max(0,650-performance.now()));
+})();

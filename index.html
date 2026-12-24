@@ -20,7 +20,32 @@
 </head>
 <body>
 <div id="splash" aria-hidden="true"><img src="./icon-512.png" alt=""><h1>Caderno de Receitas</h1><p>Minhas receitas mais amadas</p><div class="splash-bar"><span></span></div></div>
-<style>#splash{position:fixed;inset:0;z-index:200;background:radial-gradient(120% 90% at 50% 0%,#146c38 0%,#0a4529 55%,#062e1a 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#fff8ea;font-family:Georgia,serif;transition:opacity .45s ease}#splash img{width:min(46vw,210px);height:min(46vw,210px);object-fit:cover;border-radius:28%;box-shadow:0 24px 60px rgba(0,0,0,.45);animation:splashIn .7s cubic-bezier(.22,.9,.32,1) both}#splash h1{margin:14px 0 0;font-size:1.9rem;letter-spacing:.02em;text-align:center}#splash p{margin:0;opacity:.85;font-style:italic}.splash-bar{width:150px;height:4px;border-radius:99px;background:rgba(255,248,234,.25);overflow:hidden;margin-top:18px}.splash-bar span{display:block;height:100%;width:45%;border-radius:99px;background:#d9b45c;animation:splashBar 1s ease-in-out infinite alternate}@keyframes splashIn{from{opacity:0;transform:scale(.9) translateY(14px)}to{opacity:1;transform:none}}@keyframes splashBar{from{transform:translateX(-60%)}to{transform:translateX(190%)}}#splash.hide{opacity:0;pointer-events:none}@media(prefers-reduced-motion:reduce){#splash img,.splash-bar span{animation:none}}</style>
+<style>#splash{position:fixed;inset:0;z-index:200;background:radial-gradient(120% 90% at 50% 0%,#146c38 0%,#0a4529 55%,#062e1a 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#fff8ea;font-family:Georgia,serif;transition:opacity .45s ease,visibility 0s linear .45s;animation:splashFailsafe .45s ease 2.5s forwards}#splash img{width:min(46vw,210px);height:min(46vw,210px);object-fit:cover;border-radius:28%;box-shadow:0 24px 60px rgba(0,0,0,.45);animation:splashIn .7s cubic-bezier(.22,.9,.32,1) both}#splash h1{margin:14px 0 0;font-size:1.9rem;letter-spacing:.02em;text-align:center}#splash p{margin:0;opacity:.85;font-style:italic}.splash-bar{width:150px;height:4px;border-radius:99px;background:rgba(255,248,234,.25);overflow:hidden;margin-top:18px}.splash-bar span{display:block;height:100%;width:45%;border-radius:99px;background:#d9b45c;animation:splashBar 1s ease-in-out infinite alternate}@keyframes splashIn{from{opacity:0;transform:scale(.9) translateY(14px)}to{opacity:1;transform:none}}@keyframes splashBar{from{transform:translateX(-60%)}to{transform:translateX(190%)}}@keyframes splashFailsafe{to{opacity:0;visibility:hidden;pointer-events:none}}#splash.hide{opacity:0;visibility:hidden;pointer-events:none}@media(prefers-reduced-motion:reduce){#splash img,.splash-bar span{animation:none}}</style>
+<script>
+/* Tela de abertura: fechamento independente dos arquivos grandes do app.
+   Some sozinha em no máximo 2,5 s, fecha na hora ao tocar e nunca prende
+   o usuário — mesmo se um arquivo demorar, der erro ou vier cache antigo. */
+(function(){
+  var sp=document.getElementById("splash");
+  if(!sp)return;
+  var done=false;
+  function hide(){
+    if(done)return;
+    done=true;
+    try{sp.classList.add("hide")}catch(e){}
+    try{sp.style.pointerEvents="none"}catch(e){}
+    setTimeout(function(){
+      try{sp.style.visibility="hidden"}catch(e){}
+      try{sp.remove()}catch(e){try{sp.style.display="none"}catch(_){}}
+    },500);
+  }
+  window.__hideSplash=hide;
+  sp.addEventListener("pointerdown",hide);
+  sp.addEventListener("click",hide);
+  setTimeout(hide,2500);
+  window.addEventListener("load",function(){setTimeout(hide,650)});
+})();
+</script>
 <div id="wallpaper" aria-hidden="true"></div>
 <div id="celebration-fx" aria-hidden="true"></div>
 <main id="app" aria-live="polite"></main>
