@@ -831,13 +831,17 @@ img{-webkit-user-drag:none}
    dentro da cartinha, com respiro, tudo centralizado. Antes o selo saía
    por cima (-11px/-6px) e o "Toque para abrir" em nowrap estourava a
    largura por causa do padding esquerdo do azevinho. Vale p/ toda data. */
-.float-letter{width:136px}
-.float-letter .env{padding:8px 8px 7px;text-align:center;overflow:hidden}
-.float-letter .letter-top{display:flex;align-items:center;justify-content:center;gap:4px;margin-bottom:3px;min-width:0}
-.float-letter .holly{position:static;flex:0 0 auto;font-size:.75rem;line-height:1;letter-spacing:-5px;margin-right:2px}
-.float-letter .days{position:static;flex:0 1 auto;display:inline-block;font-size:.62rem;padding:2px 7px;border-width:1.5px;white-space:nowrap}
-.float-letter .env .nm{text-align:center;font-size:1.32rem;line-height:1.08;overflow-wrap:anywhere}
-.float-letter .open-hint{text-align:center;margin-top:3px;font-size:.64rem;white-space:nowrap}
+/* Menor e mais discreta (Vitor: "Vc aumentou a carta, deixa ela
+   menor"): 110px, com selo, nome e "abrir" centralizados dentro,
+   sem corte e legíveis. Selo longo quebra para a linha de baixo
+   dentro da cartinha em vez de estourar a largura. */
+.float-letter{width:110px}
+.float-letter .env{padding:6px 6px 6px;text-align:center;overflow:hidden;border-radius:8px}
+.float-letter .letter-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2px 3px;margin-bottom:2px;min-width:0}
+.float-letter .holly{position:static;flex:0 0 auto;font-size:.62rem;line-height:1;letter-spacing:-4px;margin-right:1px}
+.float-letter .days{position:static;flex:0 1 auto;display:inline-block;font-size:.57rem;line-height:1.25;padding:1px 6px;border-width:1.5px;white-space:nowrap}
+.float-letter .env .nm{text-align:center;font-size:1.08rem;line-height:1.05;overflow-wrap:anywhere}
+.float-letter .open-hint{text-align:center;margin-top:2px;font-size:.57rem;white-space:nowrap}
 
 /* Cartão de Natal aberto igual ao original aprovado: título em
    caligrafia vermelha, data à esquerda e selo verde à direita,

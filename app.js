@@ -464,12 +464,12 @@ function renderLetter(){
  const profileBottom=profileEl?profileEl.getBoundingClientRect().bottom:0;
  const defaultY=cardEl?Math.round(cardEl.getBoundingClientRect().top-52):Math.round(innerHeight*0.46);
  b.setAttribute("aria-label","Abrir cartão de "+c.name);
- b.innerHTML=`<span class="env" style="display:block"><span class="letter-top"><span class="holly" aria-hidden="true">🌿🍒</span><span class="days">${c.days===0?"É hoje!":c.days===1?"Falta 1 dia":"Faltam "+c.days+" dias"}</span></span><span class="nm" style="display:block">${esc(c.name)}</span><span class="open-hint">✉ Toque para abrir</span></span>`;
+ b.innerHTML=`<span class="env" style="display:block"><span class="letter-top"><span class="holly" aria-hidden="true">🌿🍒</span><span class="days">${c.days===0?"É hoje!":c.days===1?"Falta 1 dia":"Faltam "+c.days+" dias"}</span></span><span class="nm" style="display:block">${esc(c.name)}</span><span class="open-hint">Abrir</span></span>`;
  slot.appendChild(b);
  /* Limita a cartinha à tela, acima da navegação inferior e fora do
     botão Nova, usando o tamanho real dela. */
  const clampPos=(x,y)=>{
-  const wdt=b.offsetWidth||136,hgt=b.offsetHeight||76;
+  const wdt=b.offsetWidth||110,hgt=b.offsetHeight||62;
   const nav=document.querySelector("#bottom-nav");
   const navH=nav?(nav.offsetHeight||72):72;
   x=Math.max(6,Math.min(x,Math.max(6,innerWidth-wdt-6)));
