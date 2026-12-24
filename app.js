@@ -463,33 +463,78 @@ function renderLetter(){
  const cardEl=document.querySelector(".home-first");
  const profileBottom=profileEl?profileEl.getBoundingClientRect().bottom:0;
  const defaultY=cardEl?Math.round(cardEl.getBoundingClientRect().top-52):Math.round(innerHeight*0.46);
- let pos=S.settings.letterPos;
- if(!pos||typeof pos.x!=="number"||typeof pos.y!=="number"||pos.y<profileBottom-8)pos={x:4,y:defaultY};
- b.style.left=Math.max(2,Math.min(pos.x,innerWidth-136))+"px";
- b.style.top=Math.max(profileBottom-8,Math.min(pos.y,innerHeight-150))+"px";
  b.setAttribute("aria-label","Abrir cartão de "+c.name);
  b.innerHTML=`<span class="env" style="display:block"><span class="holly" aria-hidden="true">🌿🍒</span><span class="nm" style="display:block">${esc(c.name)}</span><span class="open-hint">✉ Toque para abrir</span></span><span class="days">${c.days===0?"É hoje!":c.days===1?"Falta 1 dia":"Faltam "+c.days+" dias"}</span>`;
- let drag=null;
- b.addEventListener("pointerdown",e=>{drag={x:e.clientX,y:e.clientY,left:b.offsetLeft,top:b.offsetTop,moved:false};b.setPointerCapture(e.pointerId)});
- b.addEventListener("pointermove",e=>{
+ slot.appendChild(b);
+ /* Limita a cartinha à tela, acima da navegação inferior e fora do
+    botão Nova, usando o tamanho real dela. */
+ const clampPos=(x,y)=>{
+  const wdt=b.offsetWidth||118,hgt=b.offsetHeight||64;
+  const nav=document.querySelector("#bottom-nav");
+  const navH=nav?(nav.offsetHeight||72):72;
+  x=Math.max(2,Math.min(x,Math.max(2,innerWidth-wdt-2)));
+  y=Math.max(4,Math.min(y,Math.max(4,innerHeight-navH-hgt-8)));
+  const nova=document.querySelector("#nova-btn");
+  if(nova){
+   const r=nova.getBoundingClientRect();
+   if(r.width&&x<r.right+6&&x+wdt>r.left-6&&y<r.bottom+6&&y+hgt>r.top-6){
+    const above=r.top-hgt-8;
+    if(above>=4)y=above;else x=Math.max(2,r.left-wdt-8);
+   }
+  }
+  return{x:Math.round(x),y:Math.round(y)};
+ };
+ let pos=S.settings.letterPos;
+ if(!pos||typeof pos.x!=="number"||typeof pos.y!=="number")pos={x:4,y:defaultY};
+ pos=clampPos(pos.x,pos.y);
+ b.style.left=pos.x+"px";b.style.top=pos.y+"px";
+ /* Arrastar suave: segue o dedo juntando os movimentos num desenho por
+    quadro, sem abrir ao arrastar; toque rápido abre a mensagem. A posição
+    onde ele solta fica salva, em qualquer lugar da tela. */
+ let drag=null,raf=0,pending=null;
+ const applyPending=()=>{
+  raf=0;if(!pending)return;
+  const p=clampPos(pending.x,pending.y);
+  b.style.left=p.x+"px";b.style.top=p.y+"px";
+  const tilt=Math.max(-4,Math.min(4,pending.dx*0.02));
+  b.style.transform=`rotate(${tilt.toFixed(2)}deg) scale(1.04)`;
+  pending=null;
+ };
+ const endDrag=()=>{
   if(!drag)return;
+  if(raf)cancelAnimationFrame(raf);
+  applyPending();
+  const moved=drag.moved;drag=null;
+  b.classList.remove("letter-dragging");b.style.transform="";
+  if(moved){
+   S.settings.letterPos={x:parseFloat(b.style.left)||0,y:parseFloat(b.style.top)||0};
+   save();b._justDragged=true;setTimeout(()=>b._justDragged=false,350);
+  }
+ };
+ b.addEventListener("pointerdown",e=>{
+  if(e.isPrimary===false||(e.button!=null&&e.button>0))return;
+  drag={id:e.pointerId,x:e.clientX,y:e.clientY,
+   left:parseFloat(b.style.left)||b.offsetLeft||0,
+   top:parseFloat(b.style.top)||b.offsetTop||0,moved:false};
+  try{b.setPointerCapture(e.pointerId)}catch(_){}
+ });
+ b.addEventListener("pointermove",e=>{
+  if(!drag||(drag.id!=null&&e.pointerId!==drag.id))return;
   const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
-  if(Math.abs(dx)+Math.abs(dy)>8)drag.moved=true;
+  if(!drag.moved&&Math.hypot(dx,dy)>8){drag.moved=true;b.classList.add("letter-dragging")}
   if(drag.moved){
-   b.style.left=Math.max(2,Math.min(innerWidth-136,drag.left+dx))+"px";
-   b.style.top=Math.max(4,Math.min(innerHeight-150,drag.top+dy))+"px";
+   e.preventDefault();
+   pending={x:drag.left+dx,y:drag.top+dy,dx};
+   if(!raf)raf=requestAnimationFrame(applyPending);
   }
  });
- b.addEventListener("pointerup",()=>{
-  if(!drag)return;
-  if(drag.moved){S.settings.letterPos={x:b.offsetLeft,y:b.offsetTop};save();b._justDragged=true;setTimeout(()=>b._justDragged=false,350)}
-  drag=null;
- });
+ b.addEventListener("pointerup",e=>{if(drag&&(drag.id==null||e.pointerId===drag.id))endDrag()});
  /* Toque simples, clique e teclado (Enter/Espaço) abrem o cartão;
-    arrastar move sem abrir. */
- b.addEventListener("pointercancel",()=>{drag=null;renderLetter()});
+    arrastar move sem abrir. Se o gesto for cancelado, a cartinha fica
+    onde está (não volta nem some). */
+ b.addEventListener("pointercancel",()=>endDrag());
+ b.addEventListener("dragstart",e=>e.preventDefault());
  b.addEventListener("click",()=>{if(!b._justDragged)openCelebrationCard(c)});
- slot.appendChild(b);
 }
 function openCelebrationCard(c){
  const models=A.christmas||[];

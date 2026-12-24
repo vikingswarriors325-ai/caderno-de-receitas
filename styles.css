@@ -750,7 +750,8 @@ body.dark .editor-photo-btn,body.dark .photo-mini-btn{background:rgba(44,35,24,.
 html{overscroll-behavior-y:none;-webkit-text-size-adjust:100%}
 body{overscroll-behavior-y:none;min-height:100dvh;-webkit-touch-callout:none}
 main{padding-top:calc(14px + env(safe-area-inset-top))}
-button,.chip,.card,#bottom-nav,#nova-btn,.float-letter{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation}
+button,.chip,.card,#bottom-nav,#nova-btn{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation}
+.float-letter{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 input,textarea,select,[contenteditable]{-webkit-user-select:text;user-select:text;font-size:16px}
 a{color:var(--accent);text-decoration:none}
 :focus-visible{outline:2.5px solid var(--gold);outline-offset:2px;border-radius:10px}
@@ -807,3 +808,20 @@ body.dark .cat-edit-btn{background:rgba(44,35,24,.55);color:rgba(232,220,196,.78
 .tech-card.tech-throw{animation:techThrow .38s cubic-bezier(.3,.65,.25,1) both}
 .tech-card.tech-throw-left{animation:techThrowLeft .38s cubic-bezier(.3,.65,.25,1) both}
 @media (prefers-reduced-motion:reduce){#tech-front.tech-returning,#tech-front.tech-throwing{transition:none}}
+
+
+/* Arrastar a cartinha das comemorações (Vitor: "a cartinha de Natal também
+   nem se move mais"): touch-action:none entrega o gesto inteiro ao dedo.
+   A regra de cara de app punha manipulation nela e o navegador cancelava
+   o arrasto, igual aconteceu com as cartas de técnica. */
+.float-letter{touch-action:none;cursor:grab;will-change:left,top,transform}
+.float-letter.letter-dragging{animation:none;transition:none;cursor:grabbing;filter:drop-shadow(0 16px 22px rgba(74,52,20,.42))}
+.float-letter.letter-dragging .env{animation:none;box-shadow:0 10px 24px rgba(74,52,20,.35)}
+@media (prefers-reduced-motion:reduce){.float-letter{animation:none}}
+
+/* Proteções de toque da conferência completa (publicar depois: tudo
+   funcionando): slider arrasta na horizontal e a folha rola na vertical;
+   imagem não arrasta fantasma no toque longo. */
+input[type=range]{touch-action:pan-y}
+img{-webkit-user-drag:none}
+.cat-strip,.chips,.folha-strip{-webkit-overflow-scrolling:touch}
