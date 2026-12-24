@@ -979,7 +979,7 @@ function openAchievement(id){
  <div class="btn-row">
   <button type="button" class="btn" data-action="share-achievement" data-id="${a.id}">Enviar no WhatsApp</button>
   <button type="button" class="btn soft" data-action="print-achievement" data-id="${a.id}">🖨️ Imprimir</button>
-  <button type="button" class="btn soft" data-action="edit-achievement" data-id="${a.id}">📷 ${a.photo?"Trocar foto":"Adicionar foto"}</button>
+  <button type="button" class="btn soft photo-mini-btn" data-action="edit-achievement" data-id="${a.id}">📷 ${a.photo?"Trocar foto":"Adicionar foto"}</button>
   <button type="button" class="btn soft" data-action="edit-achievement" data-id="${a.id}">✏️ Editar</button>
   <button type="button" class="btn soft" data-action="delete-achievement" data-id="${a.id}">🗑️ Apagar</button>
  </div>`);
@@ -1005,7 +1005,7 @@ function openFolder(id){
  ${f.description?`<p class="muted">${esc(f.description)}</p>`:""}
  ${(f.items||[]).length?`<div class="grid">${f.items.map(i=>memoryItemHTML(i,f.id)).join("")}</div>`:`<div class="card empty"><span class="big">🎄</span>Nenhuma memória guardada aqui ainda. Use “Guardar em Memória” numa receita.</div>`}
  <div class="btn-row">
-  <button type="button" class="btn soft" data-action="edit-folder" data-id="${f.id}">📷 ${f.cover?"Trocar foto da capa":"Adicionar foto"}</button>
+  <button type="button" class="btn soft photo-mini-btn" data-action="edit-folder" data-id="${f.id}">📷 ${f.cover?"Trocar foto":"Adicionar foto"}</button>
   <button type="button" class="btn soft" data-action="edit-folder" data-id="${f.id}">✏️ Editar pasta</button>
   <button type="button" class="btn soft" data-action="clear-folder" data-id="${f.id}">Apagar todas as memórias desta pasta</button>
   <button type="button" class="btn soft" data-action="delete-folder" data-id="${f.id}">🗑️ Apagar pasta</button>
@@ -1077,7 +1077,7 @@ function recipeForm(r){
  </div>
  <label>Foto do prato</label>
  <div id="f-photo-preview">${recipePhoto(r)?`<img src="${esc(recipePhoto(r))}" style="width:100%;height:200px;object-fit:cover;border-radius:14px;margin-bottom:10px" alt="">`:`<div style="border:2px dashed rgba(160,135,95,.55);border-radius:14px;padding:26px 12px;text-align:center;margin-bottom:10px">📷<br><small>Sem foto ainda</small></div>`}</div>
- <label class="btn soft editor-photo-btn">📷 <span id="f-photo-btn-txt">${recipePhoto(r)?"Trocar foto da galeria":"Adicionar foto da galeria"}</span><input id="f-photo" type="file" accept="image/*" hidden></label>
+ <label class="btn soft editor-photo-btn">📷 <span id="f-photo-btn-txt">${recipePhoto(r)?"Trocar foto":"Adicionar foto"}</span><input id="f-photo" type="file" accept="image/*" hidden></label>
  <label>Ingredientes (um por linha)</label><textarea id="f-ing" style="min-height:150px">${esc(r.ingredients||"")}</textarea>
  <label>Modo de preparo</label><textarea id="f-preparation" style="min-height:150px">${esc(r.preparation||"")}</textarea>
  <label>Notas</label><textarea id="f-notes">${esc(r.notes||"")}</textarea>
@@ -1086,7 +1086,7 @@ function recipeForm(r){
  let font=r.font||"classica",photo=r.photo||"";
  $$("[data-font-pick]").forEach(b=>b.addEventListener("click",()=>{font=b.dataset.fontPick;$$("[data-font-pick]").forEach(x=>x.classList.toggle("selected",x===b))}));
  $("#f-photo").addEventListener("change",async e=>{
-  if(e.target.files[0]){photo=await readPhoto(e.target.files[0]);$("#f-photo-preview").innerHTML=`<img src="${photo}" style="width:100%;height:200px;object-fit:cover;border-radius:14px;margin-bottom:10px" alt="">`;$("#f-photo-btn-txt").textContent="Trocar foto da galeria"}
+  if(e.target.files[0]){photo=await readPhoto(e.target.files[0]);$("#f-photo-preview").innerHTML=`<img src="${photo}" style="width:100%;height:200px;object-fit:cover;border-radius:14px;margin-bottom:10px" alt="">`;$("#f-photo-btn-txt").textContent="Trocar foto"}
  });
  $("#f-save").addEventListener("click",()=>{
   const name=$("#f-name").value.trim();
@@ -1116,7 +1116,7 @@ function menuForm(m){
  <label style="display:block;margin-top:14px">Frase de encerramento</label><textarea id="m-closing">${esc(m.closing||"")}</textarea>
  <h3>Imagem do menu</h3>
  <div class="opt-grid" id="m-themes">${MENU_THEMES.map(t=>`<button type="button" class="opt-card ${m.bg===t[0]?"selected":""}" data-theme="${t[0]}"><span class="swatch" style="display:block;background:${t[2]}"></span>${t[1]}</button>`).join("")}</div>
- <label style="display:block;margin-top:12px">Ou foto da galeria</label><label class="btn soft editor-photo-btn">📷 Adicionar foto da galeria<input id="m-bgimg" type="file" accept="image/*" hidden></label>
+ <label style="display:block;margin-top:12px">Ou foto da galeria</label><label class="btn soft editor-photo-btn">📷 Adicionar foto<input id="m-bgimg" type="file" accept="image/*" hidden></label>
  <div class="range-row"><span style="flex:1">Brilho do fundo</span><input type="range" id="m-bright" min="55" max="120" value="${m.brightness||100}"><b id="m-bright-v">${m.brightness||100}%</b></div>
  <div class="range-row"><span style="flex:1">Visibilidade do fundo</span><input type="range" id="m-vis" min="0" max="100" value="${m.visibility??100}"><b id="m-vis-v">${m.visibility??100}%</b></div>
  <div class="range-row"><span style="flex:1">Cor viva</span><input type="range" id="m-vivid" min="0" max="100" value="${m.vivid??50}"><b id="m-vivid-v">${m.vivid??50}%</b></div>
@@ -1194,8 +1194,8 @@ function openProfileEditor(tab="foto"){
     <span class="profile-camera" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="#fff" stroke-width="2"><path d="M4 8h3l2-2h6l2 2h3v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg></span><span class="profile-stars">★<span class="mid">★</span>★</span>
    </span>
   </div>
-  <label class="btn soft editor-photo-btn">📷 Trocar foto do celular<input id="p-photo" type="file" accept="image/*" hidden></label>
-  <div class="btn-row" style="justify-content:center;margin:0 0 8px"><button type="button" class="btn soft small" id="p-photo-remove">Remover foto</button></div>
+  <label class="btn soft editor-photo-btn">📷 Trocar foto<input id="p-photo" type="file" accept="image/*" hidden></label>
+  <div class="btn-row" style="justify-content:center;margin:0 0 8px"><button type="button" class="btn soft small photo-mini-btn" id="p-photo-remove">Remover foto</button></div>
   <label>Seu nome</label><input id="p-name" value="${esc(p.name)}">
   <label>Cargo embaixo do nome</label>
   <div class="chips wrap role-chips">
@@ -1216,7 +1216,7 @@ function openProfileEditor(tab="foto"){
    ${(A.tops||[]).map(t=>`<button type="button" class="opt-card top-card ${p.banner===t.id?"selected":""}" data-top="${esc(t.id)}"><img src="${esc(t.src)}" alt=""><span class="top-card-name">${esc(t.name)}</span></button>`).join("")}
    <button type="button" class="opt-card ${p.banner==="sem-desenho"?"selected":""}" data-top="sem-desenho"><span class="swatch" style="display:grid;place-items:center;background:var(--card)">🚫</span>Sem desenho</button>
   </div>
-  <label style="display:block;margin-top:14px">Minha foto no topo</label><label class="btn soft editor-photo-btn">📷 Adicionar foto da galeria<input id="p-banner-photo" type="file" accept="image/*" hidden></label>`;
+  <label style="display:block;margin-top:14px">Minha foto no topo</label><label class="btn soft editor-photo-btn">📷 Adicionar foto<input id="p-banner-photo" type="file" accept="image/*" hidden></label>`;
  }else if(profileTab==="degrade"){
   body=`<h3 class="editor-h">Degradê do topo</h3><p class="editor-desc">Você mesmo aumenta ou diminui o degradê do desenho do topo, até ele sumir no fundo do seu jeito.</p>
   <div class="range-row"><span>Suave</span><input type="range" id="p-fade" min="0" max="100" value="${p.bannerFade||0}"><b id="p-fade-v">${p.bannerFade||0}%</b><span>Forte</span></div>
@@ -1290,7 +1290,7 @@ function openColorMenu(){
 function openWallpaperMenu(){
  openModal(`<div class="modal-head"><h2>Papel de fundo</h2><button class="close-x" data-close aria-label="Fechar">✕</button></div>
  <div class="opt-grid">${WALLPAPERS.map(([id,name,css])=>`<button type="button" class="opt-card ${S.settings.wallpaper===id?"selected":""}" data-wall="${id}"><span class="swatch" style="display:block;background:${css||"var(--bg)"}"></span>${name}</button>`).join("")}</div>
- <label style="display:block;margin-top:14px">Minha foto de fundo</label><label class="btn soft editor-photo-btn">📷 Adicionar foto da galeria<input id="wall-img" type="file" accept="image/*" hidden></label>
+ <label style="display:block;margin-top:14px">Minha foto de fundo</label><label class="btn soft editor-photo-btn">📷 Adicionar foto<input id="wall-img" type="file" accept="image/*" hidden></label>
  <div class="range-row"><span style="flex:1">Brilho</span><input type="range" id="wall-bright" min="40" max="130" value="${S.settings.wallBrightness}"><b id="wall-bright-v">${S.settings.wallBrightness}%</b></div>
  <div class="range-row"><span style="flex:1">Visibilidade</span><input type="range" id="wall-vis" min="0" max="100" value="${S.settings.wallVisibility}"><b id="wall-vis-v">${S.settings.wallVisibility}%</b></div>
  <button type="button" class="btn soft small" id="wall-reset">Voltar ao padrão</button>`);
@@ -1360,8 +1360,8 @@ function achievementForm(a){
  </div>
  <label>Foto do momento</label>
  <div class="ach-photo-pick" id="a-photo-preview"></div>
- <label class="btn soft editor-photo-btn" id="a-photo-btn">📷 <span id="a-photo-btn-txt">Adicionar foto da galeria</span><input id="a-photo" type="file" accept="image/*" hidden></label>
- <div style="text-align:center;margin-top:8px"><button type="button" class="btn soft small" id="a-photo-remove" style="display:none">Remover foto</button></div>
+ <label class="btn soft editor-photo-btn" id="a-photo-btn">📷 <span id="a-photo-btn-txt">Adicionar foto</span><input id="a-photo" type="file" accept="image/*" hidden></label>
+ <div style="text-align:center;margin-top:8px"><button type="button" class="btn soft small photo-mini-btn" id="a-photo-remove" style="display:none">Remover foto</button></div>
  <label>História desse momento</label><textarea id="a-story">${esc(a.story||"")}</textarea>
  ${[["dificuldade","Dificuldade (1 muito fácil · 5 muito difícil)"],["sabor","Sabor"],["textura","Textura"],["historia","História"],["apresentacao","Apresentação"]].map(([k,label])=>`<div class="rate-grid"><span>${label}</span><span data-rate="${k}">${starsHTML(rates[k],"ach-rate")}</span></div>`).join("")}
  <label>Fundo da avaliação</label>
@@ -1380,7 +1380,7 @@ function achievementForm(a){
  });
  const showPhoto=()=>{
   $("#a-photo-preview").innerHTML=photo?`<img src="${esc(photo)}" alt="Foto da conquista">`:`<span class="ach-photo-empty">📷<small>Sem foto ainda</small></span>`;
-  $("#a-photo-btn-txt").textContent=photo?"Trocar foto da galeria":"Adicionar foto da galeria";
+  $("#a-photo-btn-txt").textContent=photo?"Trocar foto":"Adicionar foto";
   $("#a-photo-remove").style.display=photo?"":"none";
  };
  showPhoto();
@@ -1417,8 +1417,8 @@ function folderForm(f,keepItem){
  <label>Descrição</label><textarea id="fo-desc">${esc(f.description||"")}</textarea>
  <label>Foto de capa da pasta</label>
  <div class="folder-photo-pick" id="fo-cover-preview"></div>
- <label class="btn soft editor-photo-btn" id="fo-cover-btn">📷 <span id="fo-cover-btn-txt">Adicionar foto da galeria</span><input id="fo-cover" type="file" accept="image/*" hidden></label>
- <div style="text-align:center;margin-top:8px"><button type="button" class="btn soft small" id="fo-cover-remove" style="display:none">Remover foto</button></div>
+ <label class="btn soft editor-photo-btn" id="fo-cover-btn">📷 <span id="fo-cover-btn-txt">Adicionar foto</span><input id="fo-cover" type="file" accept="image/*" hidden></label>
+ <div style="text-align:center;margin-top:8px"><button type="button" class="btn soft small photo-mini-btn" id="fo-cover-remove" style="display:none">Remover foto</button></div>
  <label>Ou capa de uma receita sua</label><select id="fo-cover-recipe"><option value="">Sem capa de receita</option>${S.recipes.map(r=>`<option value="${r.page}">Nº ${String(r.page).padStart(2,"0")} · ${esc(r.name)}</option>`).join("")}</select>
  <div class="sticky-save"><button type="button" class="btn" id="fo-save">Salvar pasta</button></div>`);
  let emoji=f.emoji,color=f.color,cover=f.cover||"";
@@ -1426,7 +1426,7 @@ function folderForm(f,keepItem){
  $$("[data-fo-color]").forEach(b=>b.addEventListener("click",()=>{color=b.dataset.foColor;$$("[data-fo-color]").forEach(x=>x.style.borderColor=x===b?"var(--gold)":"var(--line)")}));
  const showCover=()=>{
   $("#fo-cover-preview").innerHTML=cover?`<img src="${esc(cover)}" alt="Foto de capa da pasta">`:`<span class="folder-photo-empty">📷<small>Sem foto ainda</small></span>`;
-  $("#fo-cover-btn-txt").textContent=cover?"Trocar foto da galeria":"Adicionar foto da galeria";
+  $("#fo-cover-btn-txt").textContent=cover?"Trocar foto":"Adicionar foto";
   $("#fo-cover-remove").style.display=cover?"":"none";
  };
  showCover();
@@ -1823,7 +1823,7 @@ function openTechStyle(){
   const st=S.technique.style;
   openModal(`<div class="modal-head"><h2>Carta de técnica</h2><button class="close-x" data-close aria-label="Fechar">✕</button></div>
   <h3>Fundo da carta</h3><div class="opt-grid">${TECH_BGS.map(([id,name,css])=>`<button type="button" class="opt-card ${st.background===id?"selected":""}" data-tech-bg="${id}"><span class="swatch" style="display:block;background:${css}"></span>${name}</button>`).join("")}</div>
-  <label style="display:block;margin-top:12px">Foto da galeria no fundo</label><label class="btn soft editor-photo-btn">📷 Adicionar foto da galeria<input id="tech-bgimg" type="file" accept="image/*" hidden></label>
+  <label style="display:block;margin-top:12px">Foto da galeria no fundo</label><label class="btn soft editor-photo-btn">📷 Adicionar foto<input id="tech-bgimg" type="file" accept="image/*" hidden></label>
   <h3>Borda da carta</h3><div class="opt-grid">${TECH_BORDERS.map(([id,name,color])=>`<button type="button" class="opt-card ${st.border===id?"selected":""}" data-tech-border="${id}"><span class="swatch" style="display:block;background:#fffdf7;border:5px solid ${color}"></span>${name}</button>`).join("")}</div>
   <h3>Fonte das letras</h3><div id="tech-font">${fontOptions(st.font||"classica")}</div>`);
   const pick=(sel,btn)=>$$(sel).forEach(x=>x.classList.toggle("selected",x===btn));

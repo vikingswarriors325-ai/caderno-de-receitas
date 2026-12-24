@@ -1,4 +1,4 @@
-const CACHE = "caderno-v24-foto-botoes-grandes";
+const CACHE = "caderno-v26-foto-botoes-discretos";
 const PHOTO_CACHE = "caderno-fotos-v1";
 const PHOTO_LIMIT = 400;
 const FILES = ["./index.html", "./styles.css", "./app.js", "./assets.js", "./data-user.js", "./data-content.js", "./manifest.json", "./icon-192.png", "./icon-512.png"];

@@ -737,3 +737,11 @@ body.dark .ach-photo-empty{background:var(--card)}
 .folder-photo-empty{width:min(100%,340px);height:150px;border-radius:18px;border:2.5px dashed rgba(160,135,95,.65);background:rgba(255,253,247,.7);display:grid;place-items:center;align-content:center;gap:4px;font-size:2.6rem;color:#8a6c3c}
 .folder-photo-empty small{font-size:.85rem;font-weight:700}
 body.dark .folder-photo-empty{background:var(--card)}
+
+
+/* Botões de foto menores e discretos (pedido do Vitor), ainda fáceis de achar junto à prévia */
+.editor-photo-btn,.photo-mini-btn{display:flex;width:fit-content;max-width:100%;margin:8px auto;padding:6px 14px;min-height:34px;align-items:center;justify-content:center;gap:6px;background:rgba(255,253,247,.5);color:rgba(67,48,26,.72);border:1px solid rgba(160,135,95,.32);box-shadow:none;border-radius:999px;font-size:.8rem;font-weight:600;opacity:.92;cursor:pointer}
+.btn-row .photo-mini-btn{margin:0}
+.editor-photo-btn:active,.photo-mini-btn:active{opacity:1;transform:scale(.96)}
+.ach-photo-pick,.folder-photo-pick{margin-bottom:4px}
+body.dark .editor-photo-btn,body.dark .photo-mini-btn{background:rgba(44,35,24,.55);color:rgba(232,220,196,.78);border-color:rgba(200,162,74,.3)}
