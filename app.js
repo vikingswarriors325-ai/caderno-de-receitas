@@ -1777,21 +1777,36 @@ function bindSearches(){
  });}
 }
 function bindTechDrag(){
- const card=$("#tech-front");if(!card)return;
+ const card=$("#tech-front");if(!card||card.dataset.dragBound)return;
+ card.dataset.dragBound="1";
  let start=null;
- card.addEventListener("pointerdown",e=>{start={x:e.clientX,y:e.clientY}});
+ const reset=()=>{start=null;card.classList.remove("tech-dragging");card.style.transform=""};
+ card.addEventListener("pointerdown",e=>{
+  if(e.button!==undefined&&e.button!==0)return;
+  if(e.target.closest&&e.target.closest("button,a,input,textarea,select,label"))return;
+  start={id:e.pointerId,x:e.clientX,y:e.clientY,lock:null};
+  try{card.setPointerCapture(e.pointerId)}catch(_){}
+ });
  card.addEventListener("pointermove",e=>{
-  if(!start)return;
-  const dx=e.clientX-start.x;
+  if(!start||e.pointerId!==start.id)return;
+  const dx=e.clientX-start.x,dy=e.clientY-start.y;
+  if(!start.lock){
+   if(Math.abs(dx)<8&&Math.abs(dy)<8)return;
+   // rolagem vertical continua rolando: solta o gesto sem mover a carta
+   if(Math.abs(dy)>Math.abs(dx)){reset();return}
+   start.lock="x";card.classList.add("tech-dragging");
+  }
+  if(e.cancelable)e.preventDefault();
   card.style.transform=`translateX(${dx}px) rotate(${dx/28}deg)`;
  });
  card.addEventListener("pointerup",e=>{
-  if(!start)return;
-  const dx=e.clientX-start.x;start=null;
-  if(Math.abs(dx)>80){card.dataset.throwDir=dx<0?"left":"right";techNext()}
-  else card.style.transform="";
+  if(!start||e.pointerId!==start.id)return;
+  const dx=e.clientX-start.x,wasDrag=start.lock==="x";
+  if(wasDrag&&Math.abs(dx)>80){start=null;card.classList.remove("tech-dragging");card.dataset.throwDir=dx<0?"left":"right";techNext()}
+  else reset();
  });
- card.addEventListener("pointercancel",()=>{start=null;card.style.transform=""});
+ card.addEventListener("pointercancel",reset);
+ card.addEventListener("dragstart",e=>e.preventDefault());
 }
 let techHistory=[];
 function techDeck(){

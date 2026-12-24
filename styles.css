@@ -784,3 +784,11 @@ body{scrollbar-width:thin;scrollbar-color:var(--gold) transparent}
 .cat-edit-btn:active{transform:scale(.94)}
 body.dark .cat-strip .chip.ghost{color:#b8a78d;border-color:rgba(200,162,74,.4)}
 body.dark .cat-edit-btn{background:rgba(44,35,24,.55);color:rgba(232,220,196,.78);border-color:rgba(200,162,74,.3)}
+
+/* Arrastar carta de técnica (Vitor): pan-y deixa a rolagem vertical com o
+   navegador e entrega o arrasto horizontal ao gesto. Precisa vencer a regra
+   .card{touch-action:manipulation} da cara de app, que cancelava o arrasto. */
+#tech-front{touch-action:pan-y;cursor:grab}
+#tech-front:active{cursor:grabbing}
+#tech-front img{-webkit-user-drag:none;user-select:none}
+#tech-front.tech-dragging{transition:none}
