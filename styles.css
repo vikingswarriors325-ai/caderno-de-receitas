@@ -768,3 +768,19 @@ body{scrollbar-width:thin;scrollbar-color:var(--gold) transparent}
 ::-webkit-scrollbar{width:5px;height:5px}::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--gold) 70%,transparent);border-radius:99px}
 .empty{border:1.5px dashed color-mix(in srgb,var(--gold) 65%,transparent)}
 @media(hover:none){.card:hover{transform:none}}
+
+/* Categorias organizadas: busca compacta, chips pequenos numa faixa rolável,
+   renomear/apagar só no botãozinho ⋮ (pedido do Vitor: estava poluído) */
+.searchbar.compact input{min-height:42px;margin:2px 0 4px;padding:9px 14px 9px 38px}
+.searchbar.compact span{left:13px;font-size:.9rem}
+.cat-bar{display:flex;align-items:center;gap:6px;margin:0 -14px 6px;padding:0 14px}
+.cat-strip{flex:1;min-width:0;flex-wrap:nowrap;overflow-x:auto;gap:6px;padding:4px 2px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.cat-strip::-webkit-scrollbar{display:none}
+.cat-strip .chip{flex:0 0 auto;min-height:34px;padding:6px 12px;font-size:.82rem;font-weight:650;box-shadow:0 1px 5px rgba(74,52,20,.08)}
+.cat-strip .chip.active{font-weight:800}
+.cat-strip .chip-count{opacity:.5;font-size:.78em}
+.cat-strip .chip.ghost{border:1px dashed rgba(160,135,95,.55);color:#7a6a58;background:transparent;box-shadow:none}
+.cat-edit-btn{flex:0 0 34px;width:34px;height:34px;border-radius:50%;border:1px solid rgba(160,135,95,.32);background:rgba(255,253,247,.5);color:rgba(67,48,26,.72);font-size:1.05rem;font-weight:900;line-height:1;display:grid;place-items:center;box-shadow:none}
+.cat-edit-btn:active{transform:scale(.94)}
+body.dark .cat-strip .chip.ghost{color:#b8a78d;border-color:rgba(200,162,74,.4)}
+body.dark .cat-edit-btn{background:rgba(44,35,24,.55);color:rgba(232,220,196,.78);border-color:rgba(200,162,74,.3)}

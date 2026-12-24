@@ -595,6 +595,8 @@ function updateRecipesArea(){
  const y=window.scrollY;
  area.outerHTML=recipesHTML();
  bindSearches();hydratePhotos($("#recipes-area"));
+ const strip=$("#recipes-area .cat-strip"),act=strip&&strip.querySelector(".chip.active");
+ if(strip&&act&&act.scrollIntoView)act.scrollIntoView({block:"nearest",inline:"center"});
  if(Math.abs(window.scrollY-y)>2)window.scrollTo({top:y,behavior:"instant"});
 }
 const SEA_WORDS=["peixe","salmao","atum","tilapia","bacalhau","sardinha","pescada","robalo","dourado do mar","camarao","caranguejo","siri","lagosta","lula","polvo","marisco","ostra","mexilhao","vieira","frutos do mar","pescado","tucunare","pirarucu","tambaqui","surubim","pintado","anchova","cavala","garoupa","linguado","truta","merluza"];
@@ -635,10 +637,9 @@ function recipesHTML(){
  const counts={};
  cats.forEach(c=>{counts[c]=c==="Todas"?S.recipes.length:builtins.includes(c)?S.recipes.filter(r=>r.category===c).length:S.recipes.filter(r=>categoryMatches(c,r)).length});
  return `<div id="recipes-area">${pageHead("Receitas",`Índice do caderno · ${S.recipes.length} de 200 páginas`)}
- <div class="searchbar"><span>🔍</span><input id="recipe-search" type="search" placeholder="Buscar por nome ou ingrediente..." value="${esc(S.recipeSearch)}"></div>
- <div class="chips wrap">${cats.map(c=>`<button type="button" class="chip ${S.recipeFilter===c?"active":""}" data-action="recipe-filter" data-cat="${esc(c)}">${esc(c)} <span class="chip-count">${counts[c]}</span></button>`).join("")}
- <button type="button" class="chip ghost" data-action="new-category">＋ Nova categoria</button></div>
- ${!builtins.includes(S.recipeFilter)?`<div class="btn-row" style="margin:0 0 12px"><button type="button" class="btn soft small" data-action="rename-category">✏️ Renomear “${esc(S.recipeFilter)}”</button><button type="button" class="btn soft small" data-action="delete-category">🗑️ Apagar categoria</button></div>`:""}
+ <div class="searchbar compact"><span>🔍</span><input id="recipe-search" type="search" placeholder="Buscar por nome ou ingrediente..." value="${esc(S.recipeSearch)}"></div>
+ <div class="cat-bar"><div class="chips cat-strip">${cats.map(c=>`<button type="button" class="chip ${S.recipeFilter===c?"active":""}" data-action="recipe-filter" data-cat="${esc(c)}">${esc(c)} <span class="chip-count">${counts[c]}</span></button>`).join("")}
+ <button type="button" class="chip ghost" data-action="new-category">＋ Nova</button></div>${!builtins.includes(S.recipeFilter)?`<button type="button" class="cat-edit-btn" data-action="category-options" aria-label="Editar categoria ${esc(S.recipeFilter)}" title="Editar categoria">⋮</button>`:""}</div>
  ${list.length?`<div class="grid">${list.map(recipeCardHTML).join("")}</div>`:`<div class="card empty"><span class="big">📖</span>Nenhuma receita sua aqui ainda.</div>`}
  <button type="button" class="cover-link" data-action="open-cover">Ver a capa do caderno</button>`;
 }
@@ -768,7 +769,7 @@ function techniquesHTML(){
    </div></article>`:"";
  return `<div class="menus-head"><div>${pageHead("Técnicas","")}</div>
  <button type="button" class="visual-btn" data-action="tech-style" aria-label="Visual da carta">◉ Visual</button></div>
- <div class="chips wrap">${cats.map(c=>`<button type="button" class="chip ${S.technique.filter===c?"active":""}" data-action="tech-filter" data-cat="${c}">${c} <span class="chip-count">${c==="Todas"?all.length:all.filter(t=>t.cat===c).length}</span></button>`).join("")}</div>
+ <div class="cat-bar"><div class="chips cat-strip">${cats.map(c=>`<button type="button" class="chip ${S.technique.filter===c?"active":""}" data-action="tech-filter" data-cat="${c}">${c} <span class="chip-count">${c==="Todas"?all.length:all.filter(t=>t.cat===c).length}</span></button>`).join("")}</div></div>
  <div id="tech-area">${techAreaHTML()}</div>`;
 }
 function techAreaHTML(){
@@ -1932,6 +1933,13 @@ document.addEventListener("click",async e=>{
    toast(`Categoria “${name}” criada. Encontrei ${found} receita${found===1?"":"s"} sua${found===1?"":"s"} nela.`);
   });
  }
+ else if(action==="category-options"){
+  openModal(`<div class="modal-head"><h2>“${esc(S.recipeFilter)}”</h2><button class="close-x" data-close aria-label="Fechar">✕</button></div>
+  <div class="menu-list">
+   <button type="button" data-action="rename-category"><span class="ic">✏️</span>Renomear categoria</button>
+   <button type="button" data-action="delete-category"><span class="ic">🗑️</span>Apagar categoria</button>
+  </div>`);
+ }
  else if(action==="rename-category"){
   const old=S.recipeFilter;
   openModal(`<div class="modal-head"><h2>Renomear categoria</h2><button class="close-x" data-close aria-label="Fechar">✕</button></div>
@@ -1949,7 +1957,7 @@ document.addEventListener("click",async e=>{
   confirmBox("Apagar categoria?",`A categoria “${cat}” some. Suas receitas não são apagadas.`,"Apagar categoria",()=>{
    S.categories=S.categories.filter(c=>c!==cat);
    S.recipes.forEach(r=>{if(r.category===cat)r.category="Outros"});
-   S.recipeFilter="Todas";save();render();toast("Categoria apagada");
+   S.recipeFilter="Todas";save();closeModal();render();toast("Categoria apagada");
   });
  }
  /* menus */
