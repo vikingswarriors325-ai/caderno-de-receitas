@@ -1779,33 +1779,116 @@ function bindSearches(){
 function bindTechDrag(){
  const card=$("#tech-front");if(!card||card.dataset.dragBound)return;
  card.dataset.dragBound="1";
- let start=null;
- const reset=()=>{start=null;card.classList.remove("tech-dragging");card.style.transform=""};
+ const behind=card.parentElement?card.parentElement.querySelector(".tech-card.behind"):null;
+ const reduced=()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
+ const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+ let start=null,raf=0,pending=null,returnTimer=0;
+ // pinta a carta seguindo o dedo: inclinação leve, sobe um pouquinho e a
+ // carta de trás vai se ajeitando conforme a da frente sai
+ const paint=dx=>{
+  const lift=clamp(Math.abs(dx)/160,0,1);
+  card.style.transform=`translate3d(${dx}px,${(-4*lift).toFixed(1)}px,0) rotate(${(-1.1+clamp(dx/30,-7,7)).toFixed(2)}deg) scale(${(1+0.012*lift).toFixed(3)})`;
+  if(behind){
+   const p=clamp(Math.abs(dx)/150,0,1);
+   behind.style.transform=`rotate(${(2.2-1.6*p).toFixed(2)}deg) translateY(${(10-6*p).toFixed(1)}px) scale(${(0.97+0.025*p).toFixed(3)})`;
+   behind.style.opacity=(0.65+0.3*p).toFixed(2);
+  }
+ };
+ // junta os movimentos do dedo num desenho por quadro: sem atraso nem tremida
+ const schedule=dx=>{
+  pending=dx;
+  if(!raf)raf=requestAnimationFrame(()=>{raf=0;if(pending!==null&&start&&start.lock==="x")paint(pending);pending=null});
+ };
+ const stopPaint=()=>{pending=null;if(raf){cancelAnimationFrame(raf);raf=0}};
+ const clearBehind=animate=>{
+  if(!behind)return;
+  if(animate&&!reduced()){
+   behind.style.transition="transform .5s cubic-bezier(.22,1,.36,1),opacity .5s ease";
+   behind.style.transform="";behind.style.opacity="";
+   setTimeout(()=>{behind.style.transition="";behind.style.animation=""},540);
+  }else{behind.style.transition="";behind.style.transform="";behind.style.opacity="";behind.style.animation=""}
+ };
+ // soltou antes do limite: volta macia ao lugar, com elástico leve
+ const settleBack=()=>{
+  start=null;stopPaint();
+  card.classList.remove("tech-dragging");
+  if(reduced()){card.style.transform="";clearBehind(false);return}
+  card.classList.add("tech-returning");
+  void card.offsetWidth;
+  card.style.transform="";
+  clearBehind(true);
+  clearTimeout(returnTimer);
+  returnTimer=setTimeout(()=>card.classList.remove("tech-returning"),560);
+ };
+ // soltou além do limite (ou com um flick rápido): desliza macia para trás
+ // do baralho a partir de onde o dedo soltou, sem salto
+ const throwCard=dir=>{
+  start=null;stopPaint();
+  card.classList.remove("tech-dragging");
+  if(reduced()){techAdvanceCard();return}
+  const w=card.offsetWidth||340;
+  card.classList.add("tech-throwing");
+  void card.offsetWidth;
+  card.style.transform=`translate3d(${dir*(w*1.18)}px,14px,0) rotate(${(dir*15-1.1).toFixed(1)}deg) scale(.98)`;
+  card.style.opacity=".1";
+  if(behind){
+   behind.style.transition="transform .38s cubic-bezier(.22,1,.36,1),opacity .38s ease";
+   behind.style.transform="rotate(.6deg) translateY(4px) scale(.995)";
+   behind.style.opacity=".95";
+  }
+  setTimeout(techAdvanceCard,370);
+ };
  card.addEventListener("pointerdown",e=>{
   if(e.button!==undefined&&e.button!==0)return;
+  if(card.classList.contains("tech-throwing"))return;
   if(e.target.closest&&e.target.closest("button,a,input,textarea,select,label"))return;
-  start={id:e.pointerId,x:e.clientX,y:e.clientY,lock:null};
+  // se pegar a carta no meio da volta elástica, continua de onde ela está
+  let baseX=0;
+  if(card.classList.contains("tech-returning")){
+   clearTimeout(returnTimer);
+   const m=/matrix\(([^)]+)\)/.exec(getComputedStyle(card).transform||"");
+   if(m)baseX=parseFloat(m[1].split(",")[4])||0;
+   card.classList.remove("tech-returning");
+   card.classList.add("tech-dragging");
+   if(behind){behind.style.animation="none";behind.style.transition="none"}
+   paint(baseX);
+  }
+  start={id:e.pointerId,x:e.clientX,y:e.clientY,lock:null,baseX,samples:[{x:e.clientX,t:performance.now()}]};
   try{card.setPointerCapture(e.pointerId)}catch(_){}
  });
  card.addEventListener("pointermove",e=>{
   if(!start||e.pointerId!==start.id)return;
-  const dx=e.clientX-start.x,dy=e.clientY-start.y;
+  const rawDx=e.clientX-start.x,dy=e.clientY-start.y;
   if(!start.lock){
-   if(Math.abs(dx)<8&&Math.abs(dy)<8)return;
+   if(Math.abs(rawDx)<8&&Math.abs(dy)<8)return;
    // rolagem vertical continua rolando: solta o gesto sem mover a carta
-   if(Math.abs(dy)>Math.abs(dx)){reset();return}
+   if(Math.abs(dy)>Math.abs(rawDx)){if(start.baseX)settleBack();else start=null;return}
    start.lock="x";card.classList.add("tech-dragging");
+   if(behind){behind.style.animation="none";behind.style.transition="none"}
   }
   if(e.cancelable)e.preventDefault();
-  card.style.transform=`translateX(${dx}px) rotate(${dx/28}deg)`;
+  const now=performance.now();
+  start.samples.push({x:e.clientX,t:now});
+  while(start.samples.length>2&&now-start.samples[0].t>120)start.samples.shift();
+  schedule(start.baseX+rawDx);
  });
  card.addEventListener("pointerup",e=>{
   if(!start||e.pointerId!==start.id)return;
-  const dx=e.clientX-start.x,wasDrag=start.lock==="x";
-  if(wasDrag&&Math.abs(dx)>80){start=null;card.classList.remove("tech-dragging");card.dataset.throwDir=dx<0?"left":"right";techNext()}
-  else reset();
+  const dx=start.baseX+(e.clientX-start.x),wasDrag=start.lock==="x";
+  if(!wasDrag){if(start.baseX)settleBack();else start=null;return}
+  const now=performance.now();
+  start.samples.push({x:e.clientX,t:now});
+  while(start.samples.length>1&&now-start.samples[0].t>120)start.samples.shift();
+  const s=start.samples,dt=s.length>1?s[s.length-1].t-s[0].t:0;
+  const vx=dt>0?(s[s.length-1].x-s[0].x)/dt:0;
+  const threshold=clamp((card.offsetWidth||340)*0.22,56,84);
+  const flick=Math.abs(vx)>0.45&&Math.abs(dx)>24&&Math.sign(vx)===Math.sign(dx);
+  if(Math.abs(dx)>threshold||flick)throwCard(dx<0?-1:1);
+  else settleBack();
  });
- card.addEventListener("pointercancel",reset);
+ card.addEventListener("pointercancel",()=>{
+  if(start&&(start.lock==="x"||start.baseX))settleBack();else start=null;
+ });
  card.addEventListener("dragstart",e=>e.preventDefault());
 }
 let techHistory=[];
@@ -1828,13 +1911,19 @@ function updateTechArea(){
  const restore=()=>{if(Math.abs(window.scrollY-y)>2)window.scrollTo({top:y,behavior:"instant"})};
  restore();requestAnimationFrame(restore);setTimeout(restore,60);setTimeout(restore,320);setTimeout(restore,700);
 }
+function techAdvanceCard(){
+ const deck=techDeck();if(!deck.length)return;
+ const card=$("#tech-front");
+ if(card){if(card.dataset.techAdvancing)return;card.dataset.techAdvancing="1"}
+ if(Date.now()-lastPointerAt>=3000){lastPointerScrollY=window.scrollY;lastPointerAt=Date.now()}
+ techHistory.push(S.technique.index);S.technique.index=(S.technique.index+1)%deck.length;save();updateTechArea();
+}
 function techNext(){
  const deck=techDeck();if(!deck.length)return;
- if(Date.now()-lastPointerAt>=3000){lastPointerScrollY=window.scrollY;lastPointerAt=Date.now()}
- const advance=()=>{techHistory.push(S.technique.index);S.technique.index=(S.technique.index+1)%deck.length;save();updateTechArea()};
  const card=$("#tech-front");
- if(card&&!matchMedia("(prefers-reduced-motion: reduce)").matches){card.classList.add(card.dataset.throwDir==="left"?"tech-throw-left":"tech-throw");setTimeout(advance,230)}
- else advance();
+ if(card&&card.classList.contains("tech-throwing"))return;
+ if(card&&!matchMedia("(prefers-reduced-motion: reduce)").matches){card.classList.add(card.dataset.throwDir==="left"?"tech-throw-left":"tech-throw");setTimeout(techAdvanceCard,340)}
+ else techAdvanceCard();
 }
 function openTechStyle(){
   const st=S.technique.style;

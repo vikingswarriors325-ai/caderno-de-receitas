@@ -792,3 +792,18 @@ body.dark .cat-edit-btn{background:rgba(44,35,24,.55);color:rgba(232,220,196,.78
 #tech-front:active{cursor:grabbing}
 #tech-front img{-webkit-user-drag:none;user-select:none}
 #tech-front.tech-dragging{transition:none}
+
+/* Arrastar carta de técnica suave (Vitor: "não esquece de suavizar isso"):
+   segue o dedo sem transição atrapalhando, volta com elástico leve e
+   desliza macia para trás do baralho ao passar do limite. */
+.tech-card.front{transition:transform .45s cubic-bezier(.22,1,.36,1),box-shadow .35s ease}
+#tech-front{will-change:transform;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+#tech-front.tech-dragging{transition:box-shadow .25s ease;box-shadow:0 26px 54px rgba(74,52,20,.34);cursor:grabbing}
+#tech-front.tech-dragging:after{animation:none;opacity:.25}
+#tech-front.tech-returning{transition:transform .52s cubic-bezier(.22,1.38,.36,1),box-shadow .4s ease}
+#tech-front.tech-throwing{transition:transform .38s cubic-bezier(.3,.65,.25,1),opacity .34s ease .04s;pointer-events:none}
+@keyframes techThrow{from{transform:rotate(-1.1deg);opacity:1}to{transform:translateX(118%) rotate(15deg);opacity:.1}}
+@keyframes techThrowLeft{from{transform:rotate(-1.1deg);opacity:1}to{transform:translateX(-118%) rotate(-17deg);opacity:.1}}
+.tech-card.tech-throw{animation:techThrow .38s cubic-bezier(.3,.65,.25,1) both}
+.tech-card.tech-throw-left{animation:techThrowLeft .38s cubic-bezier(.3,.65,.25,1) both}
+@media (prefers-reduced-motion:reduce){#tech-front.tech-returning,#tech-front.tech-throwing{transition:none}}
