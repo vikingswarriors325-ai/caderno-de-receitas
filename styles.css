@@ -838,3 +838,12 @@ img{-webkit-user-drag:none}
 .float-letter .days{position:static;flex:0 1 auto;display:inline-block;font-size:.62rem;padding:2px 7px;border-width:1.5px;white-space:nowrap}
 .float-letter .env .nm{text-align:center;font-size:1.32rem;line-height:1.08;overflow-wrap:anywhere}
 .float-letter .open-hint{text-align:center;margin-top:3px;font-size:.64rem;white-space:nowrap}
+
+/* Cartão de Natal aberto igual ao original aprovado: título em
+   caligrafia vermelha, data à esquerda e selo verde à direita,
+   frase em itálico direto no papel (sem caixa branca). */
+.xmas-name{font-family:"Dancing Script","Great Vibes","Playfair Display",Georgia,serif;font-style:normal;color:#a41623}
+.xmas-meta{justify-content:space-between;width:100%}
+.xmas-period{text-align:left}
+.xmas-days{margin-left:auto}
+.xmas-msg{background:transparent;box-shadow:none}

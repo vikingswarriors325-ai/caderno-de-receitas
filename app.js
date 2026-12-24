@@ -542,18 +542,21 @@ function openCelebrationCard(c){
  const model=models[S.settings.christmasModel%Math.max(1,models.length)];
  const days=c.days===0?"É hoje!":c.days===1?"Falta 1 dia":("Faltam "+c.days+" dias");
  const period=isNatal?"dezembro inteiro, até o dia 26":(c.period||"");
+ /* Frase do cartão de Natal aprovada pelo Vitor, exatamente como ele
+    aprovou — vale mesmo se o dado salvo/cache antigo trouxer outra. */
+ const message=isNatal?"Neste Natal, que cada receita vire um abraço, cada sabor conte uma história e a mesa reúna quem você ama. Feliz Natal!":(c.message||"Que esta data traga sabor, carinho e a mesa cheia de quem você ama.");
  openModal(`
   <div class="celeb-open">
    <div class="xmas-card letter-open-anim" ${isNatal&&model?`style="background-image:url('${esc(model.src)}')"`:`style="background:linear-gradient(160deg,#fdf3d8,#f3e2ba)"`}>
     <div class="xmas-inner">
      <div class="xmas-title"><span class="xmas-emoji">${c.emoji||"💌"}</span><span class="xmas-name">${esc(c.name)}</span></div>
      <div class="xmas-meta">${period?`<span class="xmas-period">${esc(period)}</span>`:""}<span class="xmas-days">${days}</span></div>
-     <p class="xmas-msg">${esc(c.message||"Que esta data traga sabor, carinho e a mesa cheia de quem você ama.")}</p>
+     <p class="xmas-msg">${esc(message)}</p>
      <div class="xmas-divider"><span></span><b>★</b><span></span></div>
     </div>
    </div>
-   ${isNatal&&models.length?`<button type="button" class="xmas-model-btn" data-action="christmas-models">🎨 Escolher modelo do cartão</button>`:""}
-   <button type="button" class="xmas-close-btn" data-close>⌃&nbsp; Fechar cartão</button>
+   ${isNatal&&models.length?`<button type="button" class="xmas-model-btn" data-action="christmas-models">Escolher modelo do cartão</button>`:""}
+   <button type="button" class="xmas-close-btn" data-close>Fechar cartão</button>
   </div>`,"celeb-sheet");
 }
 function openChristmasModels(c){
