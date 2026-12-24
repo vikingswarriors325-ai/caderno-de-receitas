@@ -464,28 +464,28 @@ function renderLetter(){
  const profileBottom=profileEl?profileEl.getBoundingClientRect().bottom:0;
  const defaultY=cardEl?Math.round(cardEl.getBoundingClientRect().top-52):Math.round(innerHeight*0.46);
  b.setAttribute("aria-label","Abrir cartão de "+c.name);
- b.innerHTML=`<span class="env" style="display:block"><span class="holly" aria-hidden="true">🌿🍒</span><span class="nm" style="display:block">${esc(c.name)}</span><span class="open-hint">✉ Toque para abrir</span></span><span class="days">${c.days===0?"É hoje!":c.days===1?"Falta 1 dia":"Faltam "+c.days+" dias"}</span>`;
+ b.innerHTML=`<span class="env" style="display:block"><span class="letter-top"><span class="holly" aria-hidden="true">🌿🍒</span><span class="days">${c.days===0?"É hoje!":c.days===1?"Falta 1 dia":"Faltam "+c.days+" dias"}</span></span><span class="nm" style="display:block">${esc(c.name)}</span><span class="open-hint">✉ Toque para abrir</span></span>`;
  slot.appendChild(b);
  /* Limita a cartinha à tela, acima da navegação inferior e fora do
     botão Nova, usando o tamanho real dela. */
  const clampPos=(x,y)=>{
-  const wdt=b.offsetWidth||118,hgt=b.offsetHeight||64;
+  const wdt=b.offsetWidth||136,hgt=b.offsetHeight||76;
   const nav=document.querySelector("#bottom-nav");
   const navH=nav?(nav.offsetHeight||72):72;
-  x=Math.max(2,Math.min(x,Math.max(2,innerWidth-wdt-2)));
-  y=Math.max(4,Math.min(y,Math.max(4,innerHeight-navH-hgt-8)));
+  x=Math.max(6,Math.min(x,Math.max(6,innerWidth-wdt-6)));
+  y=Math.max(10,Math.min(y,Math.max(10,innerHeight-navH-hgt-8)));
   const nova=document.querySelector("#nova-btn");
   if(nova){
    const r=nova.getBoundingClientRect();
    if(r.width&&x<r.right+6&&x+wdt>r.left-6&&y<r.bottom+6&&y+hgt>r.top-6){
     const above=r.top-hgt-8;
-    if(above>=4)y=above;else x=Math.max(2,r.left-wdt-8);
+    if(above>=10)y=above;else x=Math.max(6,r.left-wdt-8);
    }
   }
   return{x:Math.round(x),y:Math.round(y)};
  };
  let pos=S.settings.letterPos;
- if(!pos||typeof pos.x!=="number"||typeof pos.y!=="number")pos={x:4,y:defaultY};
+ if(!pos||typeof pos.x!=="number"||typeof pos.y!=="number")pos={x:6,y:defaultY};
  pos=clampPos(pos.x,pos.y);
  b.style.left=pos.x+"px";b.style.top=pos.y+"px";
  /* Arrastar suave: segue o dedo juntando os movimentos num desenho por
